@@ -7,6 +7,186 @@
  "description": "Noticias jurídicas de Galicia y España seleccionadas cada mañana. Cada entrada enlaza a su fuente original.",
  "items": [
   {
+   "id": "https://confilegal.com/20261129-el-domingo-a-una-mesa-electoral-y-el-lunes-en-el-trabajo-los-derechos-laborales-que-muchos-desconocen/",
+   "url": "https://confilegal.com/20261129-el-domingo-a-una-mesa-electoral-y-el-lunes-en-el-trabajo-los-derechos-laborales-que-muchos-desconocen/",
+   "title": "El domingo a una mesa electoral y el lunes en el trabajo: los derechos laborales que muchos desconocen",
+   "date_published": "2026-11-29T12:54:29Z",
+   "tags": [
+    "Laboral",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://www.economistjurist.es/actualidad-juridica/actualidad-de-los-despachos/simmons-simmons-anuncia-ser-el-primer-despacho-en-cumplir-el-estandar-mundial-de-ia-de-ltc4/",
+   "url": "https://www.economistjurist.es/actualidad-juridica/actualidad-de-los-despachos/simmons-simmons-anuncia-ser-el-primer-despacho-en-cumplir-el-estandar-mundial-de-ia-de-ltc4/",
+   "title": "Simmons & Simmons anuncia ser el primer despacho en cumplir el estándar mundial de IA de LTC4",
+   "date_published": "2026-11-29T07:00:43Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.economistjurist.es/noticias-juridicas/best-lawyers-reconoce-a-5-489-abogados-espanoles-en-su-edicion-de-2027/",
+   "url": "https://www.economistjurist.es/noticias-juridicas/best-lawyers-reconoce-a-5-489-abogados-espanoles-en-su-edicion-de-2027/",
+   "title": "Best Lawyers reconoce a 5.489 abogados españoles en su edición de 2027",
+   "date_published": "2026-11-29T07:00:43Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/el-constitucional-dice-que-la-motivacion-exigible-al-laudo-arbitral-es-menos-rigurosa-que-la-aplicable-a-las-resoluciones-judiciales/",
+   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/el-constitucional-dice-que-la-motivacion-exigible-al-laudo-arbitral-es-menos-rigurosa-que-la-aplicable-a-las-resoluciones-judiciales/",
+   "title": "El Constitucional dice que la motivación exigible al laudo arbitral es menos rigurosa que la aplicable a las resoluciones judiciales",
+   "date_published": "2026-11-29T07:00:37Z",
+   "tags": [
+    "Tributario",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 7
+  },
+  {
+   "id": "https://www.economistjurist.es/articulos-juridicos-destacados/del-permiso-por-fallecimiento-a-los-pmst-10-medidas-laborales-que-acaban-de-entrar-en-vigor-o-estan-a-punto-de-hacerlo/",
+   "url": "https://www.economistjurist.es/articulos-juridicos-destacados/del-permiso-por-fallecimiento-a-los-pmst-10-medidas-laborales-que-acaban-de-entrar-en-vigor-o-estan-a-punto-de-hacerlo/",
+   "title": "Del permiso por fallecimiento a los PMST: 10 medidas laborales que acaban de entrar en vigor o están a punto de hacerlo",
+   "date_published": "2026-11-29T07:00:04Z",
+   "tags": [
+    "Laboral",
+    "galicia"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 4
+  },
+  {
+   "id": "https://confilegal.com/20261129-tsj-madrid-despido-celador-clinica-lopez-ibor-maltrato-paciente/",
+   "url": "https://confilegal.com/20261129-tsj-madrid-despido-celador-clinica-lopez-ibor-maltrato-paciente/",
+   "title": "El TSJ de Madrid avala el despido de un celador de la Clínica López Ibor por maltratar y humillar a un paciente psiquiátrico",
+   "date_published": "2026-11-29T04:45:00Z",
+   "tags": [
+    "Laboral",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 5
+  },
+  {
+   "id": "https://confilegal.com/20261129-pucherazo-origen-termino-fraude-electoral-espana-voto-correo-29n/",
+   "url": "https://confilegal.com/20261129-pucherazo-origen-termino-fraude-electoral-espana-voto-correo-29n/",
+   "title": "Pucherazo: la palabra que la democracia no consigue enterrar",
+   "date_published": "2026-11-29T04:44:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261129-ix-premios-confilegal-2026-caras-gala/",
+   "url": "https://confilegal.com/20261129-ix-premios-confilegal-2026-caras-gala/",
+   "title": "Rostros de la Justicia y la abogacía en los IX Premios Confilegal",
+   "date_published": "2026-11-29T04:43:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 0
+  },
+  {
+   "id": "https://confilegal.com/20261129-las-estafas-web-que-simulan-ser-el-colegio-de-registradores-llegan-a-multiplicar-el-precio-por-cinco/",
+   "url": "https://confilegal.com/20261129-las-estafas-web-que-simulan-ser-el-colegio-de-registradores-llegan-a-multiplicar-el-precio-por-cinco/",
+   "title": "Las estafas web que simulan ser el Colegio de Registradores: «llegan a multiplicar el precio por cinco»",
+   "date_published": "2026-11-29T04:42:47Z",
+   "tags": [
+    "Penal",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261129-uso-inteligencia-artificial-jueces-magistrados/",
+   "url": "https://confilegal.com/20261129-uso-inteligencia-artificial-jueces-magistrados/",
+   "title": "Opinión | Sobre el uso de la Inteligencia Artificial por parte de los jueces y magistrados",
+   "date_published": "2026-11-29T04:42:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261129-caja-negra-iryo-adamuz-descarrilamiento-sin-fallos-previos/",
+   "url": "https://confilegal.com/20261129-caja-negra-iryo-adamuz-descarrilamiento-sin-fallos-previos/",
+   "title": "La caja negra del Iryo de Adamuz apunta al descarrilamiento como el hecho que desencadenó el siniestro",
+   "date_published": "2026-11-29T04:42:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261129-juicio-politico-paraguay-destitucion-santiago-pena/",
+   "url": "https://confilegal.com/20261129-juicio-politico-paraguay-destitucion-santiago-pena/",
+   "title": "Opinión | El juicio político en Paraguay: bases constitucionales y antecedentes para el análisis del caso de Santiago Peña",
+   "date_published": "2026-11-29T04:40:00Z",
+   "tags": [
+    "General",
+    "galicia"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 11
+  },
+  {
+   "id": "https://confilegal.com/20261129-contratacion-digital-clausulas-arbitrales-consentimiento-tiktok/",
+   "url": "https://confilegal.com/20261129-contratacion-digital-clausulas-arbitrales-consentimiento-tiktok/",
+   "title": "Opinión | Del clic al tribunal: los límites de una cláusula arbitral en la contratación digital cuando el adherente no es consumidor",
+   "date_published": "2026-11-29T04:40:00Z",
+   "tags": [
+    "Civil",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261129-audiencia-madrid-absuelve-joven-incendio-contenedor-protestas-ferraz/",
+   "url": "https://confilegal.com/20261129-audiencia-madrid-absuelve-joven-incendio-contenedor-protestas-ferraz/",
+   "title": "La Audiencia de Madrid absuelve a un joven condenado a más de 3 años de cárcel por prender fuego a un contenedor en las protestas de Ferraz",
+   "date_published": "2026-11-28T23:45:00Z",
+   "tags": [
+    "Penal",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRnd0Y19WeG9kUHdiV0x5RkNfNDR0dFkwT0Ywa0xLajBwY253VmtMcldsSzJWa3BpMkZUNlhUY2xCUnpidlJrXzVGX3pIbUhrN0Vmdk9nRWRUd0ZMbEIwVmJDMEl3a0JOaXFyT3Rmak56V2o4Z2dfaU9xLV9DNktrVTBYR1h2OTQ3LVVrc1ZXQ0hKUExyZ0E5WUV4Q1BoaXNnOEdMRGlXUHJyT0dndHF2SU9mUk15bHFLa0RoVXVIMG9jeW9BRFp2SER3SmZaY1pkYzdueDM4ZmV6RnZNekNTYWpUUdIB6AFBVV95cUxQa2VaUkF3eXZhcFNwWnRMamVKNGJxY2NJNm9LRzBnMnFwODVFRVNETkVHR2xyM0xIYUkwM1JQaUtkRjFTeFdaTXNlcWZuaXZSek5zbl9scFJ5MkhNczZUeUFydWpQak5BbHZEVlBOM1NDNFJvNmt6WnJYaGowOVhjUzQ3ZTd1M1F0cGpmQXduY01MRDd0R2NKUUk2Rld2b3Jraklzdl9UUnlOUW1vSF9CUmltQ2JXeHhsSExWcG0wU0d0WjVxenBYMmxobVBHdTIxZWZrNDhEM2V3TURNVXZTYTJoYjh3UExO?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRnd0Y19WeG9kUHdiV0x5RkNfNDR0dFkwT0Ywa0xLajBwY253VmtMcldsSzJWa3BpMkZUNlhUY2xCUnpidlJrXzVGX3pIbUhrN0Vmdk9nRWRUd0ZMbEIwVmJDMEl3a0JOaXFyT3Rmak56V2o4Z2dfaU9xLV9DNktrVTBYR1h2OTQ3LVVrc1ZXQ0hKUExyZ0E5WUV4Q1BoaXNnOEdMRGlXUHJyT0dndHF2SU9mUk15bHFLa0RoVXVIMG9jeW9BRFp2SER3SmZaY1pkYzdueDM4ZmV6RnZNekNTYWpUUdIB6AFBVV95cUxQa2VaUkF3eXZhcFNwWnRMamVKNGJxY2NJNm9LRzBnMnFwODVFRVNETkVHR2xyM0xIYUkwM1JQaUtkRjFTeFdaTXNlcWZuaXZSek5zbl9scFJ5MkhNczZUeUFydWpQak5BbHZEVlBOM1NDNFJvNmt6WnJYaGowOVhjUzQ3ZTd1M1F0cGpmQXduY01MRDd0R2NKUUk2Rld2b3Jraklzdl9UUnlOUW1vSF9CUmltQ2JXeHhsSExWcG0wU0d0WjVxenBYMmxobVBHdTIxZWZrNDhEM2V3TURNVXZTYTJoYjh3UExO?oc=5",
+   "title": "El TSXG confirma los 20 años de cárcel por matar a puñaladas a un vecino de Salceda de Caselas (Pontevedra)",
+   "date_published": "2026-11-28T16:00:37Z",
+   "tags": [
+    "General",
+    "galicia"
+   ],
+   "_fuente": "El Español",
+   "_importancia": 8
+  },
+  {
    "id": "https://confilegal.com/20261128-sanidad-espanoles-exterior-decretos-gobierno-limites/",
    "url": "https://confilegal.com/20261128-sanidad-espanoles-exterior-decretos-gobierno-limites/",
    "title": "Opinión | La sanidad de los españoles en el exterior: entre la propaganda y el engaño",
@@ -185,6 +365,18 @@
    ],
    "_fuente": "Infobae",
    "_importancia": 4
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTWtJNXB6VzBRZ1A4SnQyQzhrRW1uQlRoUzRlSEpacG9nSTVKZHh5YXdlbHgycGRMZE9GNHlDQUhnb2JlUkcyaW5XVE8xbEZLTUp3QVJoZjM1b0F5enhwTHp5SW1PX0NEVDhuWlN0dHJ4R0RmOWNxbDZzREFhRE5PeGhsSHcybk9QVFRXSFljRnhraEtYVmN0Q1h3U0J6SmxGcGFzZ1hGNTVLbl92U2fSAbMBQVVfeXFMTmNJV1R5LU1meDgyTEVMb05DWnJNaGRjRnlveF9mV1lIVjZGWE1Za3duTnJqUS02eVdnRzdSMUNxaVNIWWczNlAzdU1LWTdZeEk0VlVnWkxyRXVOWExzMWV6Z0Y3VUhDVHhJVG1QRHpwV2N0TTlvTzg4cWlPeC1obHV2bDdrM0JQNVAxcFlZOFJ1NmRlLS1OcW5GcHVJNkxXZzhaMnNVMy1UcXZYZG9OeGp0NFE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTWtJNXB6VzBRZ1A4SnQyQzhrRW1uQlRoUzRlSEpacG9nSTVKZHh5YXdlbHgycGRMZE9GNHlDQUhnb2JlUkcyaW5XVE8xbEZLTUp3QVJoZjM1b0F5enhwTHp5SW1PX0NEVDhuWlN0dHJ4R0RmOWNxbDZzREFhRE5PeGhsSHcybk9QVFRXSFljRnhraEtYVmN0Q1h3U0J6SmxGcGFzZ1hGNTVLbl92U2fSAbMBQVVfeXFMTmNJV1R5LU1meDgyTEVMb05DWnJNaGRjRnlveF9mV1lIVjZGWE1Za3duTnJqUS02eVdnRzdSMUNxaVNIWWczNlAzdU1LWTdZeEk0VlVnWkxyRXVOWExzMWV6Z0Y3VUhDVHhJVG1QRHpwV2N0TTlvTzg4cWlPeC1obHV2bDdrM0JQNVAxcFlZOFJ1NmRlLS1OcW5GcHVJNkxXZzhaMnNVMy1UcXZYZG9OeGp0NFE?oc=5",
+   "title": "El TSXG confirma la condena por el desfalco de 635.000 euros a un procurador de Cambados",
+   "date_published": "2026-11-27T20:38:59Z",
+   "tags": [
+    "Penal",
+    "galicia"
+   ],
+   "_fuente": "Faro de Vigo",
+   "_importancia": 8
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOY0lXVHktTWZ4ODJMRUxvTkNack1oZGNGeW94X2ZXWUhWNkZYTVlrd25OcmpRLTZ5V2dHN1IxQ3FpU0hZZzM2UDN1TUtZN1l4STRWVWdaTHJFdU5YTHMxZXpnRjdVSENUeElUbVBEenBXY3RNOW9PODhxaU94LWhsdXZsN2szQlA1UDFwWVk4UnU2ZGUtLU5xbkZwdUk2TFdnOFoyc1UzLVRxdlhkb054anQ0UdIBswFBVV95cUxOY0lXVHktTWZ4ODJMRUxvTkNack1oZGNGeW94X2ZXWUhWNkZYTVlrd25OcmpRLTZ5V2dHN1IxQ3FpU0hZZzM2UDN1TUtZN1l4STRWVWdaTHJFdU5YTHMxZXpnRjdVSENUeElUbVBEenBXY3RNOW9PODhxaU94LWhsdXZsN2szQlA1UDFwWVk4UnU2ZGUtLU5xbkZwdUk2TFdnOFoyc1UzLVRxdlhkb054anQ0UQ?oc=5",
@@ -532,198 +724,6 @@
     "galicia"
    ],
    "_fuente": "GC Diario",
-   "_importancia": 4
-  },
-  {
-   "id": "https://www.lawyerpress.com/2026/11/27/la-abogacia-de-zaragoza-aborda-el-ciberacoso-y-la-violencia-sexual-a-traves-de-las-nuevas-tecnologias/",
-   "url": "https://www.lawyerpress.com/2026/11/27/la-abogacia-de-zaragoza-aborda-el-ciberacoso-y-la-violencia-sexual-a-traves-de-las-nuevas-tecnologias/",
-   "title": "La Abogacía de Zaragoza aborda el ciberacoso y la violencia sexual a través de las nuevas tecnologías",
-   "date_published": "2026-11-27T09:56:32Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Lawyerpress",
-   "_importancia": 3
-  },
-  {
-   "id": "https://www.lawyerpress.com/2026/11/27/un-juzgado-de-palma-condena-a-bbva-a-devolver-2-938-euros-a-un-cliente-victima-de-un-fraude-por-sms/",
-   "url": "https://www.lawyerpress.com/2026/11/27/un-juzgado-de-palma-condena-a-bbva-a-devolver-2-938-euros-a-un-cliente-victima-de-un-fraude-por-sms/",
-   "title": "Un juzgado de Palma condena a BBVA a devolver 2.938 euros a un cliente víctima de un fraude por SMS",
-   "date_published": "2026-11-27T09:51:37Z",
-   "tags": [
-    "Penal",
-    "españa"
-   ],
-   "_fuente": "Lawyerpress",
-   "_importancia": 1
-  },
-  {
-   "id": "https://confilegal.com/20261127-las-brechas-de-datos-aumentan-un-153-pese-al-cierre-policial-de-los-grandes-foros-de-la-darknet/",
-   "url": "https://confilegal.com/20261127-las-brechas-de-datos-aumentan-un-153-pese-al-cierre-policial-de-los-grandes-foros-de-la-darknet/",
-   "title": "Las brechas de datos aumentan un 15,3 % pese al cierre policial de los grandes foros de la «darknet»",
-   "date_published": "2026-11-27T09:41:37Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://confilegal.com/20261127-maia-roman-fernandez-primera-decana-colegio-abogados-alcala-de-henares/",
-   "url": "https://confilegal.com/20261127-maia-roman-fernandez-primera-decana-colegio-abogados-alcala-de-henares/",
-   "title": "Maia Román, nueva decana del Colegio de Abogados de Alcalá de Henares al no haber concurrido otra candidatura",
-   "date_published": "2026-11-27T07:30:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 4
-  },
-  {
-   "id": "https://confilegal.com/20261127-gestores-administrativos-iva-franquiciado-autonomos/",
-   "url": "https://confilegal.com/20261127-gestores-administrativos-iva-franquiciado-autonomos/",
-   "title": "Los gestores administrativos denuncian que España sigue cerrando la puerta al IVA franquiciado: pierden los autónomos y los consumidores",
-   "date_published": "2026-11-27T04:44:00Z",
-   "tags": [
-    "Tributario",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://confilegal.com/20261127-iii-premios-inkietos-2026-innovacion-transformacion-abogacia/",
-   "url": "https://confilegal.com/20261127-iii-premios-inkietos-2026-innovacion-transformacion-abogacia/",
-   "title": "Inkietos premia a Rosalina Díaz, Hugo Écija, Santander y EY-Fundación Integra: «No os deseo tranquilidad, os deseo inquietud»",
-   "date_published": "2026-11-27T04:43:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://confilegal.com/20261127-el-icam-renueva-su-portal-de-empleo-tras-15-anos-para-facilitar-la-contratacion-de-abogados-y-la-captacion-de-talento-juridico/",
-   "url": "https://confilegal.com/20261127-el-icam-renueva-su-portal-de-empleo-tras-15-anos-para-facilitar-la-contratacion-de-abogados-y-la-captacion-de-talento-juridico/",
-   "title": "El ICAM renueva su Portal de Empleo tras 15 años para facilitar la contratación de abogados y la captación de talento jurídico",
-   "date_published": "2026-11-27T04:42:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://confilegal.com/20261127-aecid-condenada-a-pagar-mas-de-100-000-euros-a-7-trabajadores-por-no-abonarles-sus-complementos-salariales/",
-   "url": "https://confilegal.com/20261127-aecid-condenada-a-pagar-mas-de-100-000-euros-a-7-trabajadores-por-no-abonarles-sus-complementos-salariales/",
-   "title": "AECID, condenada a pagar más de 100.000 euros a 7 trabajadores por no abonarles sus complementos salariales",
-   "date_published": "2026-11-27T04:42:00Z",
-   "tags": [
-    "Penal",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://www.iberley.es/noticias/gases-refrigerantes-nuevas-reglas-venta-e-instalacion-37306",
-   "url": "https://www.iberley.es/noticias/gases-refrigerantes-nuevas-reglas-venta-e-instalacion-37306",
-   "title": "Gases refrigerantes: nuevas reglas de venta e instalación",
-   "date_published": "2026-11-27T00:00:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Iberley",
-   "_importancia": 2
-  },
-  {
-   "id": "https://www.iberley.es/noticias/el-supremo-limita-agravacion-sanciones-tributarias-facturas-falseadas-37204",
-   "url": "https://www.iberley.es/noticias/el-supremo-limita-agravacion-sanciones-tributarias-facturas-falseadas-37204",
-   "title": "El Supremo limita la agravación de sanciones tributarias por facturas falseadas",
-   "date_published": "2026-11-27T00:00:00Z",
-   "tags": [
-    "Tributario",
-    "españa"
-   ],
-   "_fuente": "Iberley",
-   "_importancia": 2
-  },
-  {
-   "id": "https://www.iberley.es/noticias/rd-1037-2026-informacion-comite-clinico-aborto-37304",
-   "url": "https://www.iberley.es/noticias/rd-1037-2026-informacion-comite-clinico-aborto-37304",
-   "title": "RD 1037/2026: información y comité clínico en el aborto",
-   "date_published": "2026-11-27T00:00:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Iberley",
-   "_importancia": 2
-  },
-  {
-   "id": "https://www.iberley.es/noticias/seguridad-social-acogimiento-dedicacion-exclusiva-37303",
-   "url": "https://www.iberley.es/noticias/seguridad-social-acogimiento-dedicacion-exclusiva-37303",
-   "title": "Seguridad Social para el acogimiento a dedicación exclusiva",
-   "date_published": "2026-11-27T00:00:00Z",
-   "tags": [
-    "Tributario",
-    "españa"
-   ],
-   "_fuente": "Iberley",
-   "_importancia": 5
-  },
-  {
-   "id": "https://www.iberley.es/noticias/la-indemnizacion-despido-cuenta-perder-imv-37253",
-   "url": "https://www.iberley.es/noticias/la-indemnizacion-despido-cuenta-perder-imv-37253",
-   "title": "La indemnización por despido cuenta para perder el IMV",
-   "date_published": "2026-11-27T00:00:00Z",
-   "tags": [
-    "Civil",
-    "españa"
-   ],
-   "_fuente": "Iberley",
-   "_importancia": 5
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQdUtvU05pYlRvaTRqSUJTYmNrdE1vajBkck9HOUdEbE5qWWVFMXlfUnVJRDhZSlEtbXN1TnVHZGhTM3IwZ3VZRXI5WTdpVmliUTBFRWVzbXBfSnd2b0pkakl6U3RPREl6NjhSQkYtYnpCT2V1QWtBY3ZEcERCcjBoUDBLRkxiYUZJMTY2RUpFR25WdnJBSk4zVmpocjFMSTVKNndVYVRwc0ZaOXp0eXBjektvTS11WnFGTGJHRG94WTdHc29GSGIxMUpMZlZzdldnbWlqMmRuSmZmVGNpVjhTQWxzQmMzeWVob3Z5b1dsTdIBiwJBVV95cUxQZ1Y4MkduREEwZkx2WVFvRG5OV3BpODFpSDlQUXo4ajVGbG9LTHExNmdzUnFPaHRlb0tqMnQ0LXZkOWp5T0xhYjV4M2xxOE9CcTAtVzVXVDVfVWppRVRUS3JmQXZfcWl4QmtmWkdOM1VNX1hpM2pNZVJyMzJvdV9fV01xMGZpVVNIaldBeEFyU0RzMXhxbzlPbjJwbl9oNzRmd05KT1NVa2JaRWZBZVRpUURlaDhJYzBYSURld3I0VGZaVVkwM2Y0dzN1RGwyNlpPUmRMV2FxSWc1ellwWGtuZkxTa3NDVnlaRkhQSXp2Mjk5bm9ScDVHR292cDNuN0R3c2F4eWVmLUs1SVk?oc=5",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQdUtvU05pYlRvaTRqSUJTYmNrdE1vajBkck9HOUdEbE5qWWVFMXlfUnVJRDhZSlEtbXN1TnVHZGhTM3IwZ3VZRXI5WTdpVmliUTBFRWVzbXBfSnd2b0pkakl6U3RPREl6NjhSQkYtYnpCT2V1QWtBY3ZEcERCcjBoUDBLRkxiYUZJMTY2RUpFR25WdnJBSk4zVmpocjFMSTVKNndVYVRwc0ZaOXp0eXBjektvTS11WnFGTGJHRG94WTdHc29GSGIxMUpMZlZzdldnbWlqMmRuSmZmVGNpVjhTQWxzQmMzeWVob3Z5b1dsTdIBiwJBVV95cUxQZ1Y4MkduREEwZkx2WVFvRG5OV3BpODFpSDlQUXo4ajVGbG9LTHExNmdzUnFPaHRlb0tqMnQ0LXZkOWp5T0xhYjV4M2xxOE9CcTAtVzVXVDVfVWppRVRUS3JmQXZfcWl4QmtmWkdOM1VNX1hpM2pNZVJyMzJvdV9fV01xMGZpVVNIaldBeEFyU0RzMXhxbzlPbjJwbl9oNzRmd05KT1NVa2JaRWZBZVRpUURlaDhJYzBYSURld3I0VGZaVVkwM2Y0dzN1RGwyNlpPUmRMV2FxSWc1ellwWGtuZkxTa3NDVnlaRkhQSXp2Mjk5bm9ScDVHR292cDNuN0R3c2F4eWVmLUs1SVk?oc=5",
-   "title": "El TSXG avala la extinción de una baja médica por no acudir a las citas de la mutua comunicadas mediante SMS",
-   "date_published": "2026-11-26T19:55:27Z",
-   "tags": [
-    "General",
-    "galicia"
-   ],
-   "_fuente": "La Voz de Galicia",
-   "_importancia": 8
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdURtV1BPdHYwTjcyQjZfZTZQU0dvdmt6Q1dWQlZHRVg3RWxOdVE3OXRrMzI2a3BCWFFHZVlhWnFRSUd6eXFvb0hqRnJmWDlqT3A3VGgyRmdFNU5rRkdmYTRIMWhtT25Kcm9Qa3JFWnBBdm5kVjlaelNnNDdLQ3dkdkprZXdLNjFFM1VFampQY0hjNW5NT1BRQVZodFZYb2JhQ0psSVFoONIBrAFBVV95cUxOUnEyN0ZWT0laOEZoSkpPYUc2WUJWdFZ3OXZzbk9iUHh4N0ZocDVTaElEeGh1a0d4c194TjdPVU05bnkyT09pd0pRSWxzQTlHZF9KMzJ3aHlBR09uamYwYjJJRk1zazZqVUlvWHBiQjRYX3ZUQTc2UnJFUWRzQ28wSHpZV01MSGxveDEyNTJhMGxfOGc2ckNIeTh0LVlPN2RLai1LSUI0NGpvNnVa?oc=5",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdURtV1BPdHYwTjcyQjZfZTZQU0dvdmt6Q1dWQlZHRVg3RWxOdVE3OXRrMzI2a3BCWFFHZVlhWnFRSUd6eXFvb0hqRnJmWDlqT3A3VGgyRmdFNU5rRkdmYTRIMWhtT25Kcm9Qa3JFWnBBdm5kVjlaelNnNDdLQ3dkdkprZXdLNjFFM1VFampQY0hjNW5NT1BRQVZodFZYb2JhQ0psSVFoONIBrAFBVV95cUxOUnEyN0ZWT0laOEZoSkpPYUc2WUJWdFZ3OXZzbk9iUHh4N0ZocDVTaElEeGh1a0d4c194TjdPVU05bnkyT09pd0pRSWxzQTlHZF9KMzJ3aHlBR09uamYwYjJJRk1zazZqVUlvWHBiQjRYX3ZUQTc2UnJFUWRzQ28wSHpZV01MSGxveDEyNTJhMGxfOGc2ckNIeTh0LVlPN2RLai1LSUI0NGpvNnVa?oc=5",
-   "title": "El TSXG avala la demolición de una edificación auxiliar junto a la playa de Rodeira",
-   "date_published": "2026-11-26T19:30:35Z",
-   "tags": [
-    "General",
-    "galicia"
-   ],
-   "_fuente": "Faro de Vigo",
-   "_importancia": 8
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeGVSS3dCNUZxbXczc1Z5Q2cwUzFOT3FyRlNYczdhTkJtSmRpVlUxb2p4WGdpNUFBa0NldW9xc1MtRlBmR1NNcjlzNW5KbHg1bGptYkxCbXV1LUZJV3RGWjg3NEM1RWFaSU9XX3BSREpVQjBzeUluOUpYWEhnQWc2T3hta2tNNTlaMTNGLWxSQS1QQ2REU0ZSSnhJY2NqOVlYX1Jqa1htNGt3QkpsRDBTbk1WcHFieDIzV3N5QVpiV1RmUl9OTmh5Yg?oc=5",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeGVSS3dCNUZxbXczc1Z5Q2cwUzFOT3FyRlNYczdhTkJtSmRpVlUxb2p4WGdpNUFBa0NldW9xc1MtRlBmR1NNcjlzNW5KbHg1bGptYkxCbXV1LUZJV3RGWjg3NEM1RWFaSU9XX3BSREpVQjBzeUluOUpYWEhnQWc2T3hta2tNNTlaMTNGLWxSQS1QQ2REU0ZSSnhJY2NqOVlYX1Jqa1htNGt3QkpsRDBTbk1WcHFieDIzV3N5QVpiV1RmUl9OTmh5Yg?oc=5",
-   "title": "El actor y empresario francés Gérard Depardieu será juzgado por un caso de violación",
-   "date_published": "2026-11-26T17:23:09Z",
-   "tags": [
-    "Mercantil",
-    "galicia"
-   ],
-   "_fuente": "Europa Press",
    "_importancia": 4
   }
  ]
