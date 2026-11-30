@@ -7,6 +7,414 @@
  "description": "Noticias jurídicas de Galicia y España seleccionadas cada mañana. Cada entrada enlaza a su fuente original.",
  "items": [
   {
+   "id": "https://www.lawyerpress.com/2026/11/30/el-compromiso-de-terceros-en-los-planes-de-reestructuracion-de-la-prevision-a-la-viabilidad/",
+   "url": "https://www.lawyerpress.com/2026/11/30/el-compromiso-de-terceros-en-los-planes-de-reestructuracion-de-la-prevision-a-la-viabilidad/",
+   "title": "El compromiso de terceros en los planes de reestructuración: de la previsión a la viabilidad",
+   "date_published": "2026-11-30T16:16:55Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Lawyerpress",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.lawyerpress.com/2026/11/30/narcolanchas-con-droga-y-migrantes-un-viaje-varios-delitos/",
+   "url": "https://www.lawyerpress.com/2026/11/30/narcolanchas-con-droga-y-migrantes-un-viaje-varios-delitos/",
+   "title": "Narcolanchas con droga y migrantes: un viaje, varios delitos",
+   "date_published": "2026-11-30T16:12:10Z",
+   "tags": [
+    "Penal",
+    "españa"
+   ],
+   "_fuente": "Lawyerpress",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.lawyerpress.com/2026/11/30/premian-a-abg-intellectual-property-por-sus-buenas-practicas-en-experiencia-de-empleado/",
+   "url": "https://www.lawyerpress.com/2026/11/30/premian-a-abg-intellectual-property-por-sus-buenas-practicas-en-experiencia-de-empleado/",
+   "title": "Premian a ABG Intellectual Property por sus buenas prácticas en experiencia de empleado",
+   "date_published": "2026-11-30T16:08:07Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Lawyerpress",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.lawyerpress.com/2026/11/30/legora-nombra-a-javier-anguiano-responsable-de-iberia-y-latinoamerica-y-abre-oficina-en-madrid/",
+   "url": "https://www.lawyerpress.com/2026/11/30/legora-nombra-a-javier-anguiano-responsable-de-iberia-y-latinoamerica-y-abre-oficina-en-madrid/",
+   "title": "Legora nombra a Javier Anguiano responsable de Iberia y Latinoamérica y abre oficina en Madrid",
+   "date_published": "2026-11-30T16:03:48Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Lawyerpress",
+   "_importancia": -3
+  },
+  {
+   "id": "https://www.economistjurist.es/articulos-juridicos-destacados/contratar-profesionales-residentes-fuera-de-espana-marco-juridico/",
+   "url": "https://www.economistjurist.es/articulos-juridicos-destacados/contratar-profesionales-residentes-fuera-de-espana-marco-juridico/",
+   "title": "Contratar profesionales residentes fuera de España: marco jurídico",
+   "date_published": "2026-11-30T15:00:18Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.economistjurist.es/articulos-juridicos-destacados/cuando-una-multa-te-deja-sin-carnet-firmeza-calendario-de-puntos-y-conductor-profesional/",
+   "url": "https://www.economistjurist.es/articulos-juridicos-destacados/cuando-una-multa-te-deja-sin-carnet-firmeza-calendario-de-puntos-y-conductor-profesional/",
+   "title": "¿Cuándo una multa te deja sin carnet? Firmeza, calendario de puntos y conductor profesional",
+   "date_published": "2026-11-30T15:00:18Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.economistjurist.es/articulos-juridicos-destacados/lo-que-el-proximo-gobierno-no-va-a-poder-elegir/",
+   "url": "https://www.economistjurist.es/articulos-juridicos-destacados/lo-que-el-proximo-gobierno-no-va-a-poder-elegir/",
+   "title": "Lo que el próximo Gobierno no va a poder elegir",
+   "date_published": "2026-11-30T15:00:04Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/la-justicia-perdona-a-una-mujer-26-500-euros-de-deudas-contraidas-tras-solicitar-prestamos-para-poder-mantener-a-su-hijo/",
+   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/la-justicia-perdona-a-una-mujer-26-500-euros-de-deudas-contraidas-tras-solicitar-prestamos-para-poder-mantener-a-su-hijo/",
+   "title": "La justicia perdona a una mujer 26.500 euros de deudas contraídas tras solicitar préstamos para poder mantener a su hijo",
+   "date_published": "2026-11-30T15:00:03Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://confilegal.com/20261130-hazte-oir-pide-retirar-el-pasaporte-a-begona-gomez-al-considerar-que-existe-riesgo-de-fuga-tras-la-derrota-electoral/",
+   "url": "https://confilegal.com/20261130-hazte-oir-pide-retirar-el-pasaporte-a-begona-gomez-al-considerar-que-existe-riesgo-de-fuga-tras-la-derrota-electoral/",
+   "title": "Hazte Oír pide retirar el pasaporte a Begoña Gómez al considerar que existe riesgo de fuga tras la derrota electoral",
+   "date_published": "2026-11-30T14:48:45Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://www.economistjurist.es/premium/sala-2-0/demanda-de-devolucion-de-efectos-intervenidos/",
+   "url": "https://www.economistjurist.es/premium/sala-2-0/demanda-de-devolucion-de-efectos-intervenidos/",
+   "title": "Demanda de devolución de efectos intervenidos",
+   "date_published": "2026-11-30T14:18:27Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://confilegal.com/20261130-el-estatuto-marco-la-ley-de-medicamentos-o-la-de-organizaciones-de-pacientes-las-reformas-sanitarias-pendientes/",
+   "url": "https://confilegal.com/20261130-el-estatuto-marco-la-ley-de-medicamentos-o-la-de-organizaciones-de-pacientes-las-reformas-sanitarias-pendientes/",
+   "title": "El Estatuto Marco, la ley de medicamentos, o la de organizaciones de pacientes: las reformas sanitarias pendientes",
+   "date_published": "2026-11-30T13:53:31Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 7
+  },
+  {
+   "id": "https://confilegal.com/20261130-jordi-pujol-ferrusola-condena-16-anos-prision/",
+   "url": "https://confilegal.com/20261130-jordi-pujol-ferrusola-condena-16-anos-prision/",
+   "title": "La Audiencia Nacional condena a 16 años de cárcel a Jordi Pujol Ferrusola, pero descarta que su familia fuera una asociación ilícita",
+   "date_published": "2026-11-30T13:27:16Z",
+   "tags": [
+    "Penal",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 8
+  },
+  {
+   "id": "https://confilegal.com/20261130-ejaso-fichaje-francisco-javier-orduna-exmagistrado-supremo/",
+   "url": "https://confilegal.com/20261130-ejaso-fichaje-francisco-javier-orduna-exmagistrado-supremo/",
+   "title": "EJASO ficha al exmagistrado del Supremo Francisco Javier Orduña, renovador de la doctrina de la cláusula «rebus sic stantibus»",
+   "date_published": "2026-11-30T13:02:45Z",
+   "tags": [
+    "Civil",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 1
+  },
+  {
+   "id": "https://confilegal.com/20261130-la-hija-mayor-de-zapatero-declara-que-su-padre-le-recomendo-trabajar-con-las-dos-empresas-investigadas-en-el-caso-plus-ultra/",
+   "url": "https://confilegal.com/20261130-la-hija-mayor-de-zapatero-declara-que-su-padre-le-recomendo-trabajar-con-las-dos-empresas-investigadas-en-el-caso-plus-ultra/",
+   "title": "La hija mayor de Zapatero declara que su padre le recomendó trabajar con las dos empresas investigadas en el caso Plus Ultra",
+   "date_published": "2026-11-30T12:25:41Z",
+   "tags": [
+    "Penal",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261130-wolters-kluwer-lanza-libra-en-espana-su-espacio-de-trabajo-juridico-basado-en-inteligencia-artificial/",
+   "url": "https://confilegal.com/20261130-wolters-kluwer-lanza-libra-en-espana-su-espacio-de-trabajo-juridico-basado-en-inteligencia-artificial/",
+   "title": "Wolters Kluwer lanza Libra en España, su espacio de trabajo jurídico basado en inteligencia artificial",
+   "date_published": "2026-11-30T11:42:10Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261130-pedro-sanchez-anuncia-que-deja-la-politica/",
+   "url": "https://confilegal.com/20261130-pedro-sanchez-anuncia-que-deja-la-politica/",
+   "title": "Pedro Sánchez anuncia que deja la política",
+   "date_published": "2026-11-30T11:02:07Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://www.economistjurist.es/zbloque-1/francisco-jose-rodriguez-marin-academico-que-denuncia-suplantacion-de-identidad-obtener-documentacion-sensible-de-otra-persona-es-algo-relativamente-facil/",
+   "url": "https://www.economistjurist.es/zbloque-1/francisco-jose-rodriguez-marin-academico-que-denuncia-suplantacion-de-identidad-obtener-documentacion-sensible-de-otra-persona-es-algo-relativamente-facil/",
+   "title": "Francisco José Rodríguez Marín, académico que denuncia suplantación de identidad: «Obtener documentación sensible de otra persona es algo relativamente fácil»",
+   "date_published": "2026-11-30T11:00:21Z",
+   "tags": [
+    "Tributario",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/una-comunidad-puede-ocupar-parte-de-un-local-para-instalar-un-ascensor-aunque-su-dueno-se-oponga/",
+   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/una-comunidad-puede-ocupar-parte-de-un-local-para-instalar-un-ascensor-aunque-su-dueno-se-oponga/",
+   "title": "Una comunidad puede ocupar parte de un local para instalar un ascensor, aunque su dueño se oponga",
+   "date_published": "2026-11-30T11:00:16Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.economistjurist.es/noticias-juridicas/condenan-a-un-procurador-de-los-tribunales-con-manos-largas/",
+   "url": "https://www.economistjurist.es/noticias-juridicas/condenan-a-un-procurador-de-los-tribunales-con-manos-largas/",
+   "title": "Condenan a un procurador de los tribunales con “manos largas”",
+   "date_published": "2026-11-30T11:00:08Z",
+   "tags": [
+    "Penal",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.economistjurist.es/noticias-juridicas/pedro-sanchez-dimite-como-secretario-general-del-psoe/",
+   "url": "https://www.economistjurist.es/noticias-juridicas/pedro-sanchez-dimite-como-secretario-general-del-psoe/",
+   "title": "Pedro Sánchez dimite como secretario general del PSOE",
+   "date_published": "2026-11-30T10:56:50Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.lawyerpress.com/2026/11/30/ignacio-mendoza-regresa-a-coca-cola-europacific-partners-como-head-of-legal-de-iberia/",
+   "url": "https://www.lawyerpress.com/2026/11/30/ignacio-mendoza-regresa-a-coca-cola-europacific-partners-como-head-of-legal-de-iberia/",
+   "title": "Ignacio Mendoza regresa a Coca-Cola Europacific Partners como Head of Legal de Iberia",
+   "date_published": "2026-11-30T10:23:16Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Lawyerpress",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.lawyerpress.com/2026/11/30/la-abogada-general-del-tjue-propone-que-facebook-no-pueda-anunciarse-como-gratuito-si-exige-datos-para-uso-comercial/",
+   "url": "https://www.lawyerpress.com/2026/11/30/la-abogada-general-del-tjue-propone-que-facebook-no-pueda-anunciarse-como-gratuito-si-exige-datos-para-uso-comercial/",
+   "title": "La abogada general del TJUE propone que Facebook no pueda anunciarse como gratuito si exige datos para uso comercial",
+   "date_published": "2026-11-30T10:10:25Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Lawyerpress",
+   "_importancia": 7
+  },
+  {
+   "id": "https://www.lawyerpress.com/2026/11/30/perez-llorca-reconocido-como-despacho-del-ano-en-iberia-en-los-the-lawyer-european-awards-2026/",
+   "url": "https://www.lawyerpress.com/2026/11/30/perez-llorca-reconocido-como-despacho-del-ano-en-iberia-en-los-the-lawyer-european-awards-2026/",
+   "title": "Pérez-Llorca, reconocido como despacho del año en Iberia en los The Lawyer European Awards 2026",
+   "date_published": "2026-11-30T08:51:38Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Lawyerpress",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.lawyerpress.com/2026/11/30/la-fundacion-icam-cortina-destinara-mas-de-dos-millones-de-euros-a-apoyo-social-y-bienestar-de-la-abogacia-en-2027/",
+   "url": "https://www.lawyerpress.com/2026/11/30/la-fundacion-icam-cortina-destinara-mas-de-dos-millones-de-euros-a-apoyo-social-y-bienestar-de-la-abogacia-en-2027/",
+   "title": "La Fundación ICAM Cortina destinará más de dos millones de euros a apoyo social y bienestar de la abogacía en 2027",
+   "date_published": "2026-11-30T08:46:15Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Lawyerpress",
+   "_importancia": 3
+  },
+  {
+   "id": "https://www.lawyerpress.com/2026/11/30/cnlaj-y-upsj-abordan-en-tenerife-la-proteccion-de-las-victimas-de-violencia-de-genero-desde-una-perspectiva-multidisciplinar/",
+   "url": "https://www.lawyerpress.com/2026/11/30/cnlaj-y-upsj-abordan-en-tenerife-la-proteccion-de-las-victimas-de-violencia-de-genero-desde-una-perspectiva-multidisciplinar/",
+   "title": "CNLAJ y UPSJ abordan en Tenerife la protección de las víctimas de violencia de género desde una perspectiva multidisciplinar",
+   "date_published": "2026-11-30T08:41:38Z",
+   "tags": [
+    "Tributario",
+    "españa"
+   ],
+   "_fuente": "Lawyerpress",
+   "_importancia": 1
+  },
+  {
+   "id": "https://confilegal.com/20261130-regeneracion-democratica-fin-etapa-pedro-sanchez/",
+   "url": "https://confilegal.com/20261130-regeneracion-democratica-fin-etapa-pedro-sanchez/",
+   "title": "Opinión | ¡Por fin!",
+   "date_published": "2026-11-30T04:45:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261130-hijas-zapatero-declaracion-investigadas-caso-plus-ultra/",
+   "url": "https://confilegal.com/20261130-hijas-zapatero-declaracion-investigadas-caso-plus-ultra/",
+   "title": "Las hijas de Zapatero declaran hoy como investigadas en la Audiencia Nacional por el «caso Plus Ultra»",
+   "date_published": "2026-11-30T04:44:00Z",
+   "tags": [
+    "Penal",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 8
+  },
+  {
+   "id": "https://confilegal.com/20261130-pp-vox-reformas-justicia-cgpj-fiscalia-constitucional/",
+   "url": "https://confilegal.com/20261130-pp-vox-reformas-justicia-cgpj-fiscalia-constitucional/",
+   "title": "La Justicia tras el 29N: lo que PP y Vox pueden hacer solos, y lo que no",
+   "date_published": "2026-11-30T04:44:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://www.iberley.es/noticias/ipt-extincion-exige-acreditar-que-no-adaptacion-37258",
+   "url": "https://www.iberley.es/noticias/ipt-extincion-exige-acreditar-que-no-adaptacion-37258",
+   "title": "IPT: la extinción exige acreditar que no cabe adaptación",
+   "date_published": "2026-11-30T00:00:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Iberley",
+   "_importancia": 2
+  },
+  {
+   "id": "https://www.iberley.es/noticias/en-vigor-nuevo-marco-sociolaboral-espanoles-exterior-37249",
+   "url": "https://www.iberley.es/noticias/en-vigor-nuevo-marco-sociolaboral-espanoles-exterior-37249",
+   "title": "En vigor el nuevo marco sociolaboral para españoles en el exterior",
+   "date_published": "2026-11-30T00:00:00Z",
+   "tags": [
+    "Laboral",
+    "galicia"
+   ],
+   "_fuente": "Iberley",
+   "_importancia": 5
+  },
+  {
+   "id": "https://www.iberley.es/noticias/el-tjue-precisa-cuando-gestionar-taquillas-es-servicio-postal-37309",
+   "url": "https://www.iberley.es/noticias/el-tjue-precisa-cuando-gestionar-taquillas-es-servicio-postal-37309",
+   "title": "El TJUE precisa cuándo gestionar taquillas es servicio postal",
+   "date_published": "2026-11-30T00:00:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Iberley",
+   "_importancia": 8
+  },
+  {
+   "id": "https://www.iberley.es/noticias/el-tc-rechaza-amparo-existir-prueba-valida-ilicita-37307",
+   "url": "https://www.iberley.es/noticias/el-tc-rechaza-amparo-existir-prueba-valida-ilicita-37307",
+   "title": "El TC rechaza el amparo por existir prueba válida tras la ilícita",
+   "date_published": "2026-11-30T00:00:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Iberley",
+   "_importancia": 2
+  },
+  {
+   "id": "https://www.iberley.es/noticias/calendario-contribuyente-mes-diciembre-2026-37302",
+   "url": "https://www.iberley.es/noticias/calendario-contribuyente-mes-diciembre-2026-37302",
+   "title": "Calendario del contribuyente del mes de diciembre de 2026",
+   "date_published": "2026-11-30T00:00:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Iberley",
+   "_importancia": 2
+  },
+  {
+   "id": "https://www.iberley.es/noticias/la-dgt-precisa-iva-venta-viviendas-creadas-reformar-un-local-37293",
+   "url": "https://www.iberley.es/noticias/la-dgt-precisa-iva-venta-viviendas-creadas-reformar-un-local-37293",
+   "title": "La DGT precisa el IVA en la venta de viviendas creadas al reformar un local",
+   "date_published": "2026-11-30T00:00:00Z",
+   "tags": [
+    "Tributario",
+    "españa"
+   ],
+   "_fuente": "Iberley",
+   "_importancia": 7
+  },
+  {
    "id": "https://confilegal.com/20261129-el-domingo-a-una-mesa-electoral-y-el-lunes-en-el-trabajo-los-derechos-laborales-que-muchos-desconocen/",
    "url": "https://confilegal.com/20261129-el-domingo-a-una-mesa-electoral-y-el-lunes-en-el-trabajo-los-derechos-laborales-que-muchos-desconocen/",
    "title": "El domingo a una mesa electoral y el lunes en el trabajo: los derechos laborales que muchos desconocen",
@@ -317,414 +725,6 @@
    ],
    "_fuente": "Confilegal",
    "_importancia": 2
-  },
-  {
-   "id": "https://confilegal.com/20261128-youtube-podcast-campana-electoral-2026-derecho-electoral/",
-   "url": "https://confilegal.com/20261128-youtube-podcast-campana-electoral-2026-derecho-electoral/",
-   "title": "Opinión | Ni un solo pixel",
-   "date_published": "2026-11-28T04:40:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQmNTcEVDN05FYVA0T0xLM18zSjlRd3kzMVI0YjlQVEpOYXNnRThoNlFaTFM3bVhZMUNmUVQwZmxNUm9lZWoyemRPeEc0TDJnRzVMQVRVR1hqS3RyMjVwalJnWTRyQ0dKUVhBeUJtY1dqQU9HMTQ3SlNfRXYyNThXWExXSFE4ZDdQNVlFMlRQazhfUEFiS3d4c25JWVVGZ2llTGcxU0M0NlpZT1BTa0dhQlE3V2VzbnJfZF9TOGo2bERFOFJMWDNEd2QzMlhLQmtiY3Q2TA?oc=5",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQmNTcEVDN05FYVA0T0xLM18zSjlRd3kzMVI0YjlQVEpOYXNnRThoNlFaTFM3bVhZMUNmUVQwZmxNUm9lZWoyemRPeEc0TDJnRzVMQVRVR1hqS3RyMjVwalJnWTRyQ0dKUVhBeUJtY1dqQU9HMTQ3SlNfRXYyNThXWExXSFE4ZDdQNVlFMlRQazhfUEFiS3d4c25JWVVGZ2llTGcxU0M0NlpZT1BTa0dhQlE3V2VzbnJfZF9TOGo2bERFOFJMWDNEd2QzMlhLQmtiY3Q2TA?oc=5",
-   "title": "Expediente contra el Comité Olímpico Guatemalteco: el juzgado amplía los delitos investigados",
-   "date_published": "2026-11-28T03:41:00Z",
-   "tags": [
-    "Penal",
-    "galicia"
-   ],
-   "_fuente": "Infobae",
-   "_importancia": 4
-  },
-  {
-   "id": "https://confilegal.com/20261128-borja-adsuara-v-premio-abogacia-humanista/",
-   "url": "https://confilegal.com/20261128-borja-adsuara-v-premio-abogacia-humanista/",
-   "title": "Borja Adsuara, V Premio Abogacía Humanista: «No hay que temer a la tecnología, hay que temer a la maldad humana»",
-   "date_published": "2026-11-27T23:45:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 0
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQR2MwM0JFcHJVUlRkOExUTF96a3R6WkNOcUdSOTFLYUdFX3dadHp4Z2hMWldCSzlvU3RVMWpwOEtzdzhjemRxX2R5aXF3S2pxNmJDSnl6WGxrU2VJYkRxRDduQkdXN01HMWJFcW51eWE5UHJRZ3M2OWltUFRScS1PTG02eHhHWjA1ZHExOG9YcjkxTVIzcWlFRktyWVBFNVp1dnJleTRUV1dYZnI2N0JoU1czQm9nQlNQYXFERnlKMm1ydGd6Q2ppUV95OXlYdDZncDRmX3BfNGZtSFdPMWkwNGZRalpnbFJBVm54ctIBhwJBVV95cUxNUnVFZ1VzQ1REOGZzc2JIM3lRWlAxV3Z0VlhsSm5xZVc1M2xsMHJ3TjFNWndxZG95Y1luM3BUazdkNnhjSmN0RjNGeEt4bTlyd1NxMFQ4RTJySmYzcENyX2xCMEdzSHFNZm1WVUFvWDhoR3phR01OaThNd3JPVEZOTThmbFRqd1VsUlBsUzFtRVljZ0M1eFU0Tk01aG93UDVHVWNiei1BTFpPZUYzRTNoUlF4ZVdsUTFwam4wOWt0Q0NVOG03QjlRdWs0RnZ2VEdZYjVocEZ5LVJSY3oydnhLRmNGQVFXRExoeElPYTFsdGRGVXZsWmo4M19JdFE5c05xZzBVbWlMWQ?oc=5",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQR2MwM0JFcHJVUlRkOExUTF96a3R6WkNOcUdSOTFLYUdFX3dadHp4Z2hMWldCSzlvU3RVMWpwOEtzdzhjemRxX2R5aXF3S2pxNmJDSnl6WGxrU2VJYkRxRDduQkdXN01HMWJFcW51eWE5UHJRZ3M2OWltUFRScS1PTG02eHhHWjA1ZHExOG9YcjkxTVIzcWlFRktyWVBFNVp1dnJleTRUV1dYZnI2N0JoU1czQm9nQlNQYXFERnlKMm1ydGd6Q2ppUV95OXlYdDZncDRmX3BfNGZtSFdPMWkwNGZRalpnbFJBVm54ctIBhwJBVV95cUxNUnVFZ1VzQ1REOGZzc2JIM3lRWlAxV3Z0VlhsSm5xZVc1M2xsMHJ3TjFNWndxZG95Y1luM3BUazdkNnhjSmN0RjNGeEt4bTlyd1NxMFQ4RTJySmYzcENyX2xCMEdzSHFNZm1WVUFvWDhoR3phR01OaThNd3JPVEZOTThmbFRqd1VsUlBsUzFtRVljZ0M1eFU0Tk01aG93UDVHVWNiei1BTFpPZUYzRTNoUlF4ZVdsUTFwam4wOWt0Q0NVOG03QjlRdWs0RnZ2VEdZYjVocEZ5LVJSY3oydnhLRmNGQVFXRExoeElPYTFsdGRGVXZsWmo4M19JdFE5c05xZzBVbWlMWQ?oc=5",
-   "title": "Guatemala: El juzgado reprograma para el 2 de diciembre la audiencia de aceptación de cargos de Roxana Baldetti",
-   "date_published": "2026-11-27T22:18:00Z",
-   "tags": [
-    "General",
-    "galicia"
-   ],
-   "_fuente": "Infobae",
-   "_importancia": 4
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTWtJNXB6VzBRZ1A4SnQyQzhrRW1uQlRoUzRlSEpacG9nSTVKZHh5YXdlbHgycGRMZE9GNHlDQUhnb2JlUkcyaW5XVE8xbEZLTUp3QVJoZjM1b0F5enhwTHp5SW1PX0NEVDhuWlN0dHJ4R0RmOWNxbDZzREFhRE5PeGhsSHcybk9QVFRXSFljRnhraEtYVmN0Q1h3U0J6SmxGcGFzZ1hGNTVLbl92U2fSAbMBQVVfeXFMTmNJV1R5LU1meDgyTEVMb05DWnJNaGRjRnlveF9mV1lIVjZGWE1Za3duTnJqUS02eVdnRzdSMUNxaVNIWWczNlAzdU1LWTdZeEk0VlVnWkxyRXVOWExzMWV6Z0Y3VUhDVHhJVG1QRHpwV2N0TTlvTzg4cWlPeC1obHV2bDdrM0JQNVAxcFlZOFJ1NmRlLS1OcW5GcHVJNkxXZzhaMnNVMy1UcXZYZG9OeGp0NFE?oc=5",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTWtJNXB6VzBRZ1A4SnQyQzhrRW1uQlRoUzRlSEpacG9nSTVKZHh5YXdlbHgycGRMZE9GNHlDQUhnb2JlUkcyaW5XVE8xbEZLTUp3QVJoZjM1b0F5enhwTHp5SW1PX0NEVDhuWlN0dHJ4R0RmOWNxbDZzREFhRE5PeGhsSHcybk9QVFRXSFljRnhraEtYVmN0Q1h3U0J6SmxGcGFzZ1hGNTVLbl92U2fSAbMBQVVfeXFMTmNJV1R5LU1meDgyTEVMb05DWnJNaGRjRnlveF9mV1lIVjZGWE1Za3duTnJqUS02eVdnRzdSMUNxaVNIWWczNlAzdU1LWTdZeEk0VlVnWkxyRXVOWExzMWV6Z0Y3VUhDVHhJVG1QRHpwV2N0TTlvTzg4cWlPeC1obHV2bDdrM0JQNVAxcFlZOFJ1NmRlLS1OcW5GcHVJNkxXZzhaMnNVMy1UcXZYZG9OeGp0NFE?oc=5",
-   "title": "El TSXG confirma la condena por el desfalco de 635.000 euros a un procurador de Cambados",
-   "date_published": "2026-11-27T20:38:59Z",
-   "tags": [
-    "Penal",
-    "galicia"
-   ],
-   "_fuente": "Faro de Vigo",
-   "_importancia": 8
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOY0lXVHktTWZ4ODJMRUxvTkNack1oZGNGeW94X2ZXWUhWNkZYTVlrd25OcmpRLTZ5V2dHN1IxQ3FpU0hZZzM2UDN1TUtZN1l4STRWVWdaTHJFdU5YTHMxZXpnRjdVSENUeElUbVBEenBXY3RNOW9PODhxaU94LWhsdXZsN2szQlA1UDFwWVk4UnU2ZGUtLU5xbkZwdUk2TFdnOFoyc1UzLVRxdlhkb054anQ0UdIBswFBVV95cUxOY0lXVHktTWZ4ODJMRUxvTkNack1oZGNGeW94X2ZXWUhWNkZYTVlrd25OcmpRLTZ5V2dHN1IxQ3FpU0hZZzM2UDN1TUtZN1l4STRWVWdaTHJFdU5YTHMxZXpnRjdVSENUeElUbVBEenBXY3RNOW9PODhxaU94LWhsdXZsN2szQlA1UDFwWVk4UnU2ZGUtLU5xbkZwdUk2TFdnOFoyc1UzLVRxdlhkb054anQ0UQ?oc=5",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOY0lXVHktTWZ4ODJMRUxvTkNack1oZGNGeW94X2ZXWUhWNkZYTVlrd25OcmpRLTZ5V2dHN1IxQ3FpU0hZZzM2UDN1TUtZN1l4STRWVWdaTHJFdU5YTHMxZXpnRjdVSENUeElUbVBEenBXY3RNOW9PODhxaU94LWhsdXZsN2szQlA1UDFwWVk4UnU2ZGUtLU5xbkZwdUk2TFdnOFoyc1UzLVRxdlhkb054anQ0UdIBswFBVV95cUxOY0lXVHktTWZ4ODJMRUxvTkNack1oZGNGeW94X2ZXWUhWNkZYTVlrd25OcmpRLTZ5V2dHN1IxQ3FpU0hZZzM2UDN1TUtZN1l4STRWVWdaTHJFdU5YTHMxZXpnRjdVSENUeElUbVBEenBXY3RNOW9PODhxaU94LWhsdXZsN2szQlA1UDFwWVk4UnU2ZGUtLU5xbkZwdUk2TFdnOFoyc1UzLVRxdlhkb054anQ0UQ?oc=5",
-   "title": "El TSXG confirma la condena por el desfalco de 635.000 euros a un procurador",
-   "date_published": "2026-11-27T20:38:59Z",
-   "tags": [
-    "Penal",
-    "galicia"
-   ],
-   "_fuente": "Faro de Vigo",
-   "_importancia": 8
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdmpkdUpNcV8xWkVMYmZtZUVieVRNT2pDLVBKeUNwVWpzMDhwTWMwWFNkRS1zbEtkT0RBeU1US3JIbnJkRWZYNFdpZkRxdi1ha3RfLTVCMDlkeGM5SXdXX1FicFVpM1Npb1Bzd1c1TFI1anNkUTVfVERWb2p5dzAtNXk0WjV3R2tpejdhMnhrdWY5T0xPZ25QRzdYOHQ4b2RTX0NkaVlIbERkeTlyWFFMWmY4Z3ZaTVVzLXQtcVBBb1AtSE9ZUy1tXzVqOXJtOUlqbkR30gHYAUFVX3lxTE56b1dGTWZoMXZsZkpoZW5PeXlxNWJoVngzLVlkZU4tT0hON1IzZzBMTERKamVHWk5OYnJsSlR0RnRmZk91VnloaGJ6aVNEN2FPNGRrQWJKb2h0YXlweC1ZV1FpbGY2a2dJTnhWU05QVTVBeGZBMVhmQTNqci1WVllyV3UyZEJ4UjJBTlpOeVJxelEyNC1LbFBhV1FPSEYwZi0xTmx2emhyNnV3d2pDWWRnMHJEWkNqODBnSWF1VnlGWTBOcTk2T2Nab0NQZldRSGZfUThYXzJ4Vw?oc=5",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdmpkdUpNcV8xWkVMYmZtZUVieVRNT2pDLVBKeUNwVWpzMDhwTWMwWFNkRS1zbEtkT0RBeU1US3JIbnJkRWZYNFdpZkRxdi1ha3RfLTVCMDlkeGM5SXdXX1FicFVpM1Npb1Bzd1c1TFI1anNkUTVfVERWb2p5dzAtNXk0WjV3R2tpejdhMnhrdWY5T0xPZ25QRzdYOHQ4b2RTX0NkaVlIbERkeTlyWFFMWmY4Z3ZaTVVzLXQtcVBBb1AtSE9ZUy1tXzVqOXJtOUlqbkR30gHYAUFVX3lxTE56b1dGTWZoMXZsZkpoZW5PeXlxNWJoVngzLVlkZU4tT0hON1IzZzBMTERKamVHWk5OYnJsSlR0RnRmZk91VnloaGJ6aVNEN2FPNGRrQWJKb2h0YXlweC1ZV1FpbGY2a2dJTnhWU05QVTVBeGZBMVhmQTNqci1WVllyV3UyZEJ4UjJBTlpOeVJxelEyNC1LbFBhV1FPSEYwZi0xTmx2emhyNnV3d2pDWWRnMHJEWkNqODBnSWF1VnlGWTBOcTk2T2Nab0NQZldRSGZfUThYXzJ4Vw?oc=5",
-   "title": "El TSXG ratifica los 20 años de cárcel al narco albanés que mató a Soufian en Salceda",
-   "date_published": "2026-11-27T20:27:48Z",
-   "tags": [
-    "General",
-    "galicia"
-   ],
-   "_fuente": "Diario de Pontevedra",
-   "_importancia": 8
-  },
-  {
-   "id": "https://confilegal.com/20261127-acuerdo-petrolero-estados-unidos-venezuela-alejandro-betancourt/",
-   "url": "https://confilegal.com/20261127-acuerdo-petrolero-estados-unidos-venezuela-alejandro-betancourt/",
-   "title": "The Washington Post revisa el pacto petrolero de Betancourt con Washington: «Venezuela cobra primero»",
-   "date_published": "2026-11-27T19:54:31Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQN2tNZWt1aW5PUjBibl9mQWxMenJXN3U1b01nRW9Cb2NQLVhoZGJfZ1QyNDA0SlQ5VlVETzlUaUNEeDMycmxxXzNKa2N3ZzNySlFpV2dyLVdWT1dRWjJVWHJFeWhPWW5BalFwRTNyZEw1VTdKTl9HTmtnRmV5U2ZaUU55ZnRiaVpPXy1aU242V0FrWm9GRFF1bXNKemJUZFYtVDlKX2ZPVk1sMVhJYnBpczJSMXNwbWFjeF96cmg5VEt4UjFPbElnTzkzZ0pMVEnSAdQBQVVfeXFMTjdDTlpIZGsteEJFeUtNOFZfTVZURUdMZldnOE95aE9YLWtkTXVOaHNZRnp0VDZEbF9RZ3RlaHJrbWEwNzd2eVFFVkVWUkJjVThlU0hvMEE2M2JxNTJkTkFraU8xRGluX3lmRzB3aVZ5cjdUd1liQ0lxVW5XMXpMU3FaZHlKR2pOOWQwWE1jOTJ2cDBpTlBJbXp6NnMtNV8tS3dMaEpwd1ByRHljdl9ZT2RhZi03UnpsSG94bHhNaHhrdmxCQXY0c0JMQnAzeFpMYUF0bTY?oc=5",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQN2tNZWt1aW5PUjBibl9mQWxMenJXN3U1b01nRW9Cb2NQLVhoZGJfZ1QyNDA0SlQ5VlVETzlUaUNEeDMycmxxXzNKa2N3ZzNySlFpV2dyLVdWT1dRWjJVWHJFeWhPWW5BalFwRTNyZEw1VTdKTl9HTmtnRmV5U2ZaUU55ZnRiaVpPXy1aU242V0FrWm9GRFF1bXNKemJUZFYtVDlKX2ZPVk1sMVhJYnBpczJSMXNwbWFjeF96cmg5VEt4UjFPbElnTzkzZ0pMVEnSAdQBQVVfeXFMTjdDTlpIZGsteEJFeUtNOFZfTVZURUdMZldnOE95aE9YLWtkTXVOaHNZRnp0VDZEbF9RZ3RlaHJrbWEwNzd2eVFFVkVWUkJjVThlU0hvMEE2M2JxNTJkTkFraU8xRGluX3lmRzB3aVZ5cjdUd1liQ0lxVW5XMXpMU3FaZHlKR2pOOWQwWE1jOTJ2cDBpTlBJbXp6NnMtNV8tS3dMaEpwd1ByRHljdl9ZT2RhZi03UnpsSG94bHhNaHhrdmxCQXY0c0JMQnAzeFpMYUF0bTY?oc=5",
-   "title": "El TSXG confirma 20 años de cárcel para el asesino de Soufian",
-   "date_published": "2026-11-27T18:20:30Z",
-   "tags": [
-    "General",
-    "galicia"
-   ],
-   "_fuente": "Faro de Vigo",
-   "_importancia": 8
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOMlF6MnJUeWt4dzBtejhsUlkzb3lFWVBQeFFRQ0FHZVpQdklfVFE4UjBYYXZHY1Jjd0ZsMThtSVdGb3pDMS1HVDhobk1obUdxdmVnLXVSV19kaGpyM3dIanlzTHM1MDVkbXpIaWo4R0NUVDJCbk1NV2RGeWVFQS02UUNUSUk0bkNINHJ3dDF1bkw1aWxPRnRHZGxHYnJOY0dNNWROb1NLQnE0QURLWTY2X3Z5cWl3bXFBbEc2TVYtQkc0YmN2X0FwVkF2aktaTVJsdWRPQnhkallZelhTLWF1ZG16N1YzUUNXUjJSeTZqaUZrcmp2VXQ0TVFBVkzSAYICQVVfeXFMTks0UGQ3dW9IVWQ0U0w3am5Gc2I3THVmZVRrMHVSeFRSTHhLZE55WHd5dUFJTGdzMnhpbUN6S1ZWZDhTS3BlNzRtWEpFQUF2cFJSY2FrMGZYbXg2dUNmMjZKRTJsZ3lvS09oemJXNjBFbXJaYzU2aUtXdjFFTGptZFZtVTR5QTlXUjdDX3NRc2lhOUU0UTU2Y2ZNMUVWdlN2SEJWaGNiUHRsM3Y1RFR6cndmamVYaTYxbFM2Zmk0QktmUFhRZ050RE5pZXBsSFBybmN0SW1nNmNnWVlzVnNqZ3FRaHUwUmZrb1ZhYzVmWmk2eVJqdlVmaDM4N1lndmp0WnFn?oc=5",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOMlF6MnJUeWt4dzBtejhsUlkzb3lFWVBQeFFRQ0FHZVpQdklfVFE4UjBYYXZHY1Jjd0ZsMThtSVdGb3pDMS1HVDhobk1obUdxdmVnLXVSV19kaGpyM3dIanlzTHM1MDVkbXpIaWo4R0NUVDJCbk1NV2RGeWVFQS02UUNUSUk0bkNINHJ3dDF1bkw1aWxPRnRHZGxHYnJOY0dNNWROb1NLQnE0QURLWTY2X3Z5cWl3bXFBbEc2TVYtQkc0YmN2X0FwVkF2aktaTVJsdWRPQnhkallZelhTLWF1ZG16N1YzUUNXUjJSeTZqaUZrcmp2VXQ0TVFBVkzSAYICQVVfeXFMTks0UGQ3dW9IVWQ0U0w3am5Gc2I3THVmZVRrMHVSeFRSTHhLZE55WHd5dUFJTGdzMnhpbUN6S1ZWZDhTS3BlNzRtWEpFQUF2cFJSY2FrMGZYbXg2dUNmMjZKRTJsZ3lvS09oemJXNjBFbXJaYzU2aUtXdjFFTGptZFZtVTR5QTlXUjdDX3NRc2lhOUU0UTU2Y2ZNMUVWdlN2SEJWaGNiUHRsM3Y1RFR6cndmamVYaTYxbFM2Zmk0QktmUFhRZ050RE5pZXBsSFBybmN0SW1nNmNnWVlzVnNqZ3FRaHUwUmZrb1ZhYzVmWmk2eVJqdlVmaDM4N1lndmp0WnFn?oc=5",
-   "title": "Condenan al Sergas a indemnizar con 1,15 millones de euros a una embarazada que quedó tetrapléjica por una negligencia médica",
-   "date_published": "2026-11-27T17:51:01Z",
-   "tags": [
-    "Penal",
-    "galicia"
-   ],
-   "_fuente": "El Español",
-   "_importancia": 4
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNa05rbkZ0UGZOV3BJWm9pdTF1dTN1TmlUVVE4OFNScjFCcE9CdHJFdzlVSC15VUI0ZkVwWngyRGVhUkNEN20yMmZSZmxsb1RpckJkZ2RHTmtQMnVZdWJCTHJPSTV2ZkJKTnNNZVUzNFhScGJiT3ZHbDBaOGlmUW1lQkpfeHdXaXl1VWx0OHY4a3gyb05yUVhuMUgzN0lQbl9KSUQ1NUJXbzAxbjFXZTBEeHZjckJENWJoRTRncl92VVIxY0EtWGsydDEtSlpMTjNqYTZoTEtBZHdFcVF4MGxsOTRfRnF6a0kxYVpxRnVJOWFNc3J2MkpQQVJ3SzHSAfwBQVVfeXFMTWtOa25GdFBmTldwSVpvaXUxdXUzdU5pVFVRODhTUnIxQnBPQnRyRXc5VUgteVVCNGZFcFp4MkRlYVJDRDdtMjJmUmZsbG9UaXJCZGdkR05rUDJ1WXViQkxyT0k1dmZCSk5zTWVVMzRYUnBiYk92R2wwWjhpZlFtZUJKX3h3V2l5dVVsdDh2OGt4Mm9OclFYbjFIMzdJUG5fSklENTVCV28wMW4xV2UwRHh2Y3JCRDViaEU0Z3JfdlVSMWNBLVhrMnQxLUpaTE4zamE2aExLQWR3RXFReDBsbDk0X0ZxemtJMWFacUZ1STlhTXNydjJKUEFSd0sx?oc=5",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNa05rbkZ0UGZOV3BJWm9pdTF1dTN1TmlUVVE4OFNScjFCcE9CdHJFdzlVSC15VUI0ZkVwWngyRGVhUkNEN20yMmZSZmxsb1RpckJkZ2RHTmtQMnVZdWJCTHJPSTV2ZkJKTnNNZVUzNFhScGJiT3ZHbDBaOGlmUW1lQkpfeHdXaXl1VWx0OHY4a3gyb05yUVhuMUgzN0lQbl9KSUQ1NUJXbzAxbjFXZTBEeHZjckJENWJoRTRncl92VVIxY0EtWGsydDEtSlpMTjNqYTZoTEtBZHdFcVF4MGxsOTRfRnF6a0kxYVpxRnVJOWFNc3J2MkpQQVJ3SzHSAfwBQVVfeXFMTWtOa25GdFBmTldwSVpvaXUxdXUzdU5pVFVRODhTUnIxQnBPQnRyRXc5VUgteVVCNGZFcFp4MkRlYVJDRDdtMjJmUmZsbG9UaXJCZGdkR05rUDJ1WXViQkxyT0k1dmZCSk5zTWVVMzRYUnBiYk92R2wwWjhpZlFtZUJKX3h3V2l5dVVsdDh2OGt4Mm9OclFYbjFIMzdJUG5fSklENTVCV28wMW4xV2UwRHh2Y3JCRDViaEU0Z3JfdlVSMWNBLVhrMnQxLUpaTE4zamE2aExLQWR3RXFReDBsbDk0X0ZxemtJMWFacUZ1STlhTXNydjJKUEFSd0sx?oc=5",
-   "title": "El TSXG ratifica la condena a las dos mujeres que estafaron 635.000 euros a un procurador de Cambados",
-   "date_published": "2026-11-27T17:09:00Z",
-   "tags": [
-    "Penal",
-    "galicia"
-   ],
-   "_fuente": "La Voz de Galicia",
-   "_importancia": 8
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObWdXUm5vbXBnVnI5RnlJVzZ4LXk3YmxCd1Y1R2Mzd2RPZzRwSEw0ODdSb1BxNFVyUDBueC1hWS1HQy1FVkRUNm95X2VSQWUtd01QNzBBb0VuX2lYUFFMcXNpT0JjOVNDX0ZVNWFLS1RTQlBNaDRsZzRicnFhV2o4OXEzNEJrNVV6V2R2ZGszLWpSaVhMdDdsRDI3TFZOZzktWWxRZW5YeWlHYy01c1EyV1BjSmlMSHdnYm9ld0Q1eUtiTkhTMHfSAcsBQVVfeXFMUGF6ck5Pa1ZaSDkzV1ltYWhadjI4b2JHR2pJLU8wVko2eHlrWm9KU05uRUU1RXIwak1CRjVtWUxmT0VYbWppRENyeFZQZkNEcC1PSGZkSGVURzJHZHM2Y0VNNXBlV0U1aDJNaWZSWWZZenNSYk1Ma3owN08tQUZVSU5ZckRMSUdQZUY4RVpvRnJvSlVvdmRkbjFnOEx5MkhKa3FMckhxR2V5MDc3ajlwbUhLeGxzSnZMclhBTDZCaFhGQWUxNVhmT2dESXc?oc=5",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObWdXUm5vbXBnVnI5RnlJVzZ4LXk3YmxCd1Y1R2Mzd2RPZzRwSEw0ODdSb1BxNFVyUDBueC1hWS1HQy1FVkRUNm95X2VSQWUtd01QNzBBb0VuX2lYUFFMcXNpT0JjOVNDX0ZVNWFLS1RTQlBNaDRsZzRicnFhV2o4OXEzNEJrNVV6V2R2ZGszLWpSaVhMdDdsRDI3TFZOZzktWWxRZW5YeWlHYy01c1EyV1BjSmlMSHdnYm9ld0Q1eUtiTkhTMHfSAcsBQVVfeXFMUGF6ck5Pa1ZaSDkzV1ltYWhadjI4b2JHR2pJLU8wVko2eHlrWm9KU05uRUU1RXIwak1CRjVtWUxmT0VYbWppRENyeFZQZkNEcC1PSGZkSGVURzJHZHM2Y0VNNXBlV0U1aDJNaWZSWWZZenNSYk1Ma3owN08tQUZVSU5ZckRMSUdQZUY4RVpvRnJvSlVvdmRkbjFnOEx5MkhKa3FMckhxR2V5MDc3ajlwbUhLeGxzSnZMclhBTDZCaFhGQWUxNVhmT2dESXc?oc=5",
-   "title": "El TSXG condena al Sergas a pagar 1,15 millones por dejar tetrapléjica a una embarazada",
-   "date_published": "2026-11-27T16:48:34Z",
-   "tags": [
-    "Penal",
-    "galicia"
-   ],
-   "_fuente": "Galiciae",
-   "_importancia": 8
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUnV1MjFVa0NabThZcVVLRmxIaGoxY1RrYlUwQW1ySHU0N1AwdGd3OG95dHlBdUVDWUFZMkUtQ0ZJXzFSZkxZZVVvVnBGS2kxSjlXdHliRUh6dHRUdmVFSHltVlVUVnR6OEx3dEhHa3VnS1hYT0dKU2tsaDhOTUlsMTJhbDFyU2x4YW5WYlllQ0lEYjJhdWNSdHBCemVXNElfQ2RjX0FhbllKVGgxei03MmZLMHJyeDl6eVdOOEZ1QlhPMTRSUEtYc2tTR3F4UUdRTDFTOXhB0gHbAUFVX3lxTE9vLVY1Wk10WFNhb1IxbnkydE1aamY4VndYYUppU0M5NGlUbjdaaHdqYnlaQlMzOXlkTk8zWjI4bVp6elQ2aXNYR0NMdl9faVFxd3R3cnlTSGREMWhQVF9qQU1wcHJKbFJBWEo1TG9SYks4bG01UU5Ndk41eEtPTUQ5S0R0dl9aWGN5Q2NNaVF1dXdoVWt6cEJXTzF3bmIyRUZMdWJNdFlidEpvQWFJV2VjdGpQNkI2bFBIQ2Q4QnZlSm9DeVAyUVBJYXI1MmVjQmo0VE5MNzRHajhabw?oc=5",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUnV1MjFVa0NabThZcVVLRmxIaGoxY1RrYlUwQW1ySHU0N1AwdGd3OG95dHlBdUVDWUFZMkUtQ0ZJXzFSZkxZZVVvVnBGS2kxSjlXdHliRUh6dHRUdmVFSHltVlVUVnR6OEx3dEhHa3VnS1hYT0dKU2tsaDhOTUlsMTJhbDFyU2x4YW5WYlllQ0lEYjJhdWNSdHBCemVXNElfQ2RjX0FhbllKVGgxei03MmZLMHJyeDl6eVdOOEZ1QlhPMTRSUEtYc2tTR3F4UUdRTDFTOXhB0gHbAUFVX3lxTE9vLVY1Wk10WFNhb1IxbnkydE1aamY4VndYYUppU0M5NGlUbjdaaHdqYnlaQlMzOXlkTk8zWjI4bVp6elQ2aXNYR0NMdl9faVFxd3R3cnlTSGREMWhQVF9qQU1wcHJKbFJBWEo1TG9SYks4bG01UU5Ndk41eEtPTUQ5S0R0dl9aWGN5Q2NNaVF1dXdoVWt6cEJXTzF3bmIyRUZMdWJNdFlidEpvQWFJV2VjdGpQNkI2bFBIQ2Q4QnZlSm9DeVAyUVBJYXI1MmVjQmo0VE5MNzRHajhabw?oc=5",
-   "title": "Condenan al Sergas a pagar una indemnización millonaria a una paciente que quedó tetrapléjica",
-   "date_published": "2026-11-27T16:42:28Z",
-   "tags": [
-    "Penal",
-    "galicia"
-   ],
-   "_fuente": "El Progreso de Lugo",
-   "_importancia": 4
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQjVVbzM4UEVIYzJoT0NIbmRyRktOdDJMN0FwNUFMV056cExtdXVEZ0N4SUNLdklRR0pfVEpfZ0tvLVBmeDVjUWs1NFZVZjRBVjBqRlVJc2RJSGFsdnE1cXZHRzNqUzEyRzlGVjFqWWxyWHV1VndjVFVNYWlMZ1NIZW5pZk9Genh2SWtJWjdWZFJpazlKT3ZITzdaMlJIMjZqQXVodUlkZEFVaUZTdGZCaHdTZkxmOTcyTHhYdE9hUFTSAcYBQVVfeXFMUFpkZmwzWXpPd1RXYjNRWXNDV3ZOU0dpQWlMcUtSZktLdDA0ZlpqdmxvTVltUklXUXJkMzhuNDlwck9hUU1USjB4QnBYUXBSLUdSMWEyM3ZxYURyak1BUjBOZFZ1eDJ4X3NVOUpPeWxPQ1FpMTJ4dXR4d3BMNlJBRHdKLUJWSFdxU2szS29kWk1YTEEwSVlKUVFjcURHU1U2Z1RRdkR4S3VwbklLNzhBclpXREh0OWFLVndjM0g5aDZuME0zcDBR?oc=5",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQjVVbzM4UEVIYzJoT0NIbmRyRktOdDJMN0FwNUFMV056cExtdXVEZ0N4SUNLdklRR0pfVEpfZ0tvLVBmeDVjUWs1NFZVZjRBVjBqRlVJc2RJSGFsdnE1cXZHRzNqUzEyRzlGVjFqWWxyWHV1VndjVFVNYWlMZ1NIZW5pZk9Genh2SWtJWjdWZFJpazlKT3ZITzdaMlJIMjZqQXVodUlkZEFVaUZTdGZCaHdTZkxmOTcyTHhYdE9hUFTSAcYBQVVfeXFMUFpkZmwzWXpPd1RXYjNRWXNDV3ZOU0dpQWlMcUtSZktLdDA0ZlpqdmxvTVltUklXUXJkMzhuNDlwck9hUU1USjB4QnBYUXBSLUdSMWEyM3ZxYURyak1BUjBOZFZ1eDJ4X3NVOUpPeWxPQ1FpMTJ4dXR4d3BMNlJBRHdKLUJWSFdxU2szS29kWk1YTEEwSVlKUVFjcURHU1U2Z1RRdkR4S3VwbklLNzhBclpXREh0OWFLVndjM0g5aDZuME0zcDBR?oc=5",
-   "title": "El TSXG ratifica los 20 años de cárcel para el acusado de matar a otro hombre en Salceda",
-   "date_published": "2026-11-27T15:44:29Z",
-   "tags": [
-    "General",
-    "galicia"
-   ],
-   "_fuente": "Metropolitano.gal",
-   "_importancia": 8
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaGNlQnBXdXBmazhOSTRmRnlLTFFCVVg4cFBXVTc4bjc5aUpzR3A1dl8tQm5KRFc0eUFfNWlVcV9yN045U1plTElneDVoNmdYM0FHcWFfTU9CQUdJNXRjTTk1OFRRQ0tfOUNVV0VPUmZaaHNHOVYwTmQ1Z09MMGpGOWhNTFlWOFN1TFpRYktGUEI0SjgzdkJBd2pBaldNQUtscm9GVkNnVUxqVklyU3VpV2xGbkhZdw?oc=5",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaGNlQnBXdXBmazhOSTRmRnlLTFFCVVg4cFBXVTc4bjc5aUpzR3A1dl8tQm5KRFc0eUFfNWlVcV9yN045U1plTElneDVoNmdYM0FHcWFfTU9CQUdJNXRjTTk1OFRRQ0tfOUNVV0VPUmZaaHNHOVYwTmQ1Z09MMGpGOWhNTFlWOFN1TFpRYktGUEI0SjgzdkJBd2pBaldNQUtscm9GVkNnVUxqVklyU3VpV2xGbkhZdw?oc=5",
-   "title": "El TSXG confirma los 20 años de cárcel para el autor del crimen de Salceda",
-   "date_published": "2026-11-27T15:07:47Z",
-   "tags": [
-    "General",
-    "galicia"
-   ],
-   "_fuente": "Diario de Santiago",
-   "_importancia": 8
-  },
-  {
-   "id": "https://confilegal.com/20261127-el-tsjcv-rebaja-a-siete-anos-la-condena-de-rafa-mir-por-agresion-sexual-al-absolverle-del-delito-de-lesiones/",
-   "url": "https://confilegal.com/20261127-el-tsjcv-rebaja-a-siete-anos-la-condena-de-rafa-mir-por-agresion-sexual-al-absolverle-del-delito-de-lesiones/",
-   "title": "El TSJCV rebaja a siete años la condena de Rafa Mir por agresión sexual al absolverle del delito de lesiones",
-   "date_published": "2026-11-27T15:01:45Z",
-   "tags": [
-    "Penal",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://www.economistjurist.es/?p=261333",
-   "url": "https://www.economistjurist.es/?p=261333",
-   "title": "Diez años peleando 35.000 euros contra Hacienda: el fallo que vuelve a tumbar el Modelo 720",
-   "date_published": "2026-11-27T15:00:23Z",
-   "tags": [
-    "Tributario",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": 4
-  },
-  {
-   "id": "https://www.economistjurist.es/?p=261336",
-   "url": "https://www.economistjurist.es/?p=261336",
-   "title": "Si no localizas a tu cliente, avisa por escrito: la sentencia que frena el archivo automático de recursos",
-   "date_published": "2026-11-27T15:00:14Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": 4
-  },
-  {
-   "id": "https://www.economistjurist.es/?p=259726",
-   "url": "https://www.economistjurist.es/?p=259726",
-   "title": "Mar Posada, de Hidalgo Abogados y Asesores: «Es necesario distinguir los gastos derivados de la constitución de la hipoteca»",
-   "date_published": "2026-11-27T15:00:02Z",
-   "tags": [
-    "Tributario",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.economistjurist.es/?p=261105",
-   "url": "https://www.economistjurist.es/?p=261105",
-   "title": "Preocupación preventiva por el secreto profesional ante la creación del Consejo Nacional de Prevención del Blanqueo de Capitales",
-   "date_published": "2026-11-27T15:00:01Z",
-   "tags": [
-    "Penal",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.economistjurist.es/premium/sala-2-0/demanda-de-reclamacion-de-cantidad-por-incumplimiento-de-contrato-de-prestacion-de-servicios/",
-   "url": "https://www.economistjurist.es/premium/sala-2-0/demanda-de-reclamacion-de-cantidad-por-incumplimiento-de-contrato-de-prestacion-de-servicios/",
-   "title": "Demanda de reclamación de cantidad por incumplimiento de contrato de prestación de servicios",
-   "date_published": "2026-11-27T14:54:24Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": 1
-  },
-  {
-   "id": "https://confilegal.com/20261127-los-jueces-sustitutos-decepcionados-con-el-gobierno-por-dejar-pendiente-la-mejora-de-sus-condiciones-laborales/",
-   "url": "https://confilegal.com/20261127-los-jueces-sustitutos-decepcionados-con-el-gobierno-por-dejar-pendiente-la-mejora-de-sus-condiciones-laborales/",
-   "title": "Los jueces sustitutos, decepcionados con el Gobierno por dejar pendiente la mejora de sus condiciones laborales",
-   "date_published": "2026-11-27T14:02:49Z",
-   "tags": [
-    "Laboral",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://confilegal.com/20261127-la-fundacion-icam-destinara-mas-de-dos-millones-de-euros-en-2027-a-reforzar-la-proteccion-social-de-los-abogados-y-unir-generaciones/",
-   "url": "https://confilegal.com/20261127-la-fundacion-icam-destinara-mas-de-dos-millones-de-euros-en-2027-a-reforzar-la-proteccion-social-de-los-abogados-y-unir-generaciones/",
-   "title": "La Fundación ICAM destinará más de dos millones de euros en 2027 a reforzar la protección social de los abogados y unir generaciones",
-   "date_published": "2026-11-27T13:39:30Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQNjVnUWNuSjlpaTBxOHY1cUtYS0JmUWx1TFhKZHBrWjRfVUpobDBEMWIyUUZsN3JBRTJaUTJLUTFIQ1FWUWFjRHBobnQtSi1NZE14N1B1MjFEcmFsb0xmaUMyTEgyQ1NHMUtVMGtOVG1ycVhfSkhia0lsRlVjNUxKLUxfRDVoN0tiRUxyWUhBYXQ5ZnJNbFk2dXFwdGxBRERGRmlwa042VmxLUzZDUW9Dcy1Ha3FrT19VNHpiWGZmRzA2UnpfdWg0MU1odjFFMy1aZEtLMUQteHk0Zm5VWnZV0gHkAUFVX3lxTE9NVDk4bUhMZGhQSHBLM3NhMUZPZDduNTN2Mmpsd1BqMTAyVjVuYUFXUE1vSERDVUoyZTZmVHhJb3l3Z001Mk1yX2FHMklfWlRjMnJYb3FPdS1jaU5jak5wSmdmNERMZUE0TlpEYW1DMmZQUkswQXpmZnIzQktTbVM0UDU5elVQM0k3MnpZR0huNVlnVW4tVzNzaVdnNEZqQ2NxVG1XOWlJN0hmeWJNbTI0cDA2VFJlcW5WOFRKU3hGdkZSTVVfTGc2cEoyVGN2VWtIY2hOS2lLbmJNSWItSkhBYzBLYQ?oc=5",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQNjVnUWNuSjlpaTBxOHY1cUtYS0JmUWx1TFhKZHBrWjRfVUpobDBEMWIyUUZsN3JBRTJaUTJLUTFIQ1FWUWFjRHBobnQtSi1NZE14N1B1MjFEcmFsb0xmaUMyTEgyQ1NHMUtVMGtOVG1ycVhfSkhia0lsRlVjNUxKLUxfRDVoN0tiRUxyWUhBYXQ5ZnJNbFk2dXFwdGxBRERGRmlwa042VmxLUzZDUW9Dcy1Ha3FrT19VNHpiWGZmRzA2UnpfdWg0MU1odjFFMy1aZEtLMUQteHk0Zm5VWnZV0gHkAUFVX3lxTE9NVDk4bUhMZGhQSHBLM3NhMUZPZDduNTN2Mmpsd1BqMTAyVjVuYUFXUE1vSERDVUoyZTZmVHhJb3l3Z001Mk1yX2FHMklfWlRjMnJYb3FPdS1jaU5jak5wSmdmNERMZUE0TlpEYW1DMmZQUkswQXpmZnIzQktTbVM0UDU5elVQM0k3MnpZR0huNVlnVW4tVzNzaVdnNEZqQ2NxVG1XOWlJN0hmeWJNbTI0cDA2VFJlcW5WOFRKU3hGdkZSTVVfTGc2cEoyVGN2VWtIY2hOS2lLbmJNSWItSkhBYzBLYQ?oc=5",
-   "title": "El TSXG ratifica 20 años de prisión para el autor del asesinato a puñaladas de un joven en Salceda de Caselas",
-   "date_published": "2026-11-27T13:36:42Z",
-   "tags": [
-    "Penal",
-    "galicia"
-   ],
-   "_fuente": "Demócrata",
-   "_importancia": 8
-  },
-  {
-   "id": "https://www.economistjurist.es/hemeroteca-revista-derecho/revista-nro-297-diciembre-2026-enero-2027/",
-   "url": "https://www.economistjurist.es/hemeroteca-revista-derecho/revista-nro-297-diciembre-2026-enero-2027/",
-   "title": "Revista Nro. 297 Diciembre 2026 – Enero 2027",
-   "date_published": "2026-11-27T13:06:47Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": 1
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPeFVrZUVDZUsxa3RFYWdKV29vRXU3UXRvYlUwNTh2X0lhcm1DWUFtVGI4OTNraHdta05QY3VzTnJIZnJwa1hlU3BRajRMTFZidGNzQXZIV204U0dkd2NmcTNfNzRVUm5RX3FHTEl3dldCSlN2c0QxZHBLY3BseVF2dWtiMzJUSTFtN1lXLVlRbGVDcmdwWExXVE9CZm9OOTJDU2pjUVBnaVpkNzZzUHdaeHNOU2VWaVJ3MHpUdVVnUUhHR0xxd0ZwdEhqX2I0V29rcXZVWGdIVUxtWFpKemZHSndYeXFSY0xITUNnMm5XYXJGcVnSAY8CQVVfeXFMTVZEVy1xTnhvLTJBSG1WaDN4VDdTSEY5d0doM0dUeXhkamk2aGdWY3FJLUJqcUtDYjRKRkZCZm0zOUVnejNSVS0xN3Q0SDRSYmpfN0FIcDBLWVVnZXJBSGJVRlZ1QUVKMUdBdDhHZlJXakJpajlrQlIwUXRNTFNuYkpkOFNKNXFvQ0RaNnc5dTRQVDE2dllDYTNFVVotOFhqdmd1clRJUXhSSGNPbHQ0MVJEOWF2MFhralRlM0xNZGVDVnZQUk50REVoNDNJSVlnbVNzcTdDeGRYV01MekJiX2hKcjJ3RkhWTmNkOHZyeUNxY3pzcGY4eGZZTlRDUUxKRDE3bWlrNS1wSGhocm55RQ?oc=5",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPeFVrZUVDZUsxa3RFYWdKV29vRXU3UXRvYlUwNTh2X0lhcm1DWUFtVGI4OTNraHdta05QY3VzTnJIZnJwa1hlU3BRajRMTFZidGNzQXZIV204U0dkd2NmcTNfNzRVUm5RX3FHTEl3dldCSlN2c0QxZHBLY3BseVF2dWtiMzJUSTFtN1lXLVlRbGVDcmdwWExXVE9CZm9OOTJDU2pjUVBnaVpkNzZzUHdaeHNOU2VWaVJ3MHpUdVVnUUhHR0xxd0ZwdEhqX2I0V29rcXZVWGdIVUxtWFpKemZHSndYeXFSY0xITUNnMm5XYXJGcVnSAY8CQVVfeXFMTVZEVy1xTnhvLTJBSG1WaDN4VDdTSEY5d0doM0dUeXhkamk2aGdWY3FJLUJqcUtDYjRKRkZCZm0zOUVnejNSVS0xN3Q0SDRSYmpfN0FIcDBLWVVnZXJBSGJVRlZ1QUVKMUdBdDhHZlJXakJpajlrQlIwUXRNTFNuYkpkOFNKNXFvQ0RaNnc5dTRQVDE2dllDYTNFVVotOFhqdmd1clRJUXhSSGNPbHQ0MVJEOWF2MFhralRlM0xNZGVDVnZQUk50REVoNDNJSVlnbVNzcTdDeGRYV01MekJiX2hKcjJ3RkhWTmNkOHZyeUNxY3pzcGY4eGZZTlRDUUxKRDE3bWlrNS1wSGhocm55RQ?oc=5",
-   "title": "Indemnizarán con 4.800 euros a una intérprete de lengua de signos por casi doce años de abuso de temporalidad",
-   "date_published": "2026-11-27T12:54:23Z",
-   "tags": [
-    "General",
-    "galicia"
-   ],
-   "_fuente": "La Voz de Galicia",
-   "_importancia": 4
-  },
-  {
-   "id": "https://confilegal.com/20261127-perez-llorca-conquista-cuatro-premios-internacionales-y-se-corona-como-mejor-despacho-de-la-peninsula-iberica/",
-   "url": "https://confilegal.com/20261127-perez-llorca-conquista-cuatro-premios-internacionales-y-se-corona-como-mejor-despacho-de-la-peninsula-iberica/",
-   "title": "Pérez-Llorca conquista cuatro premios internacionales y se corona como mejor despacho de la península ibérica",
-   "date_published": "2026-11-27T12:19:56Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": -2
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNHctU3V2dlgwaldZVFpRZU9VbWliNVZYTDQ1YllEeGhRRl9XT0JOeXRMWURrWXIwN2pZWE1xNFY2UV9HWEFDbVd0Tl9weFQwMEpSdzhITHdHdy1UWjlrSmt5b2tGTXBPMUNHUnBSaEk1djB1WGpQbzhxMFZkOWE0cF9hak1ySHoybFNWUlQzOUVLRnJuYlVrTlBIVQ?oc=5",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNHctU3V2dlgwaldZVFpRZU9VbWliNVZYTDQ1YllEeGhRRl9XT0JOeXRMWURrWXIwN2pZWE1xNFY2UV9HWEFDbVd0Tl9weFQwMEpSdzhITHdHdy1UWjlrSmt5b2tGTXBPMUNHUnBSaEk1djB1WGpQbzhxMFZkOWE0cF9hak1ySHoybFNWUlQzOUVLRnJuYlVrTlBIVQ?oc=5",
-   "title": "El Gobierno vuelve a nombrar a Eladio Santos subdelegado en Ourense tras un informe motivado y la comparación de méritos exigida por el TSXG",
-   "date_published": "2026-11-27T11:39:00Z",
-   "tags": [
-    "Tributario",
-    "galicia"
-   ],
-   "_fuente": "La Región",
-   "_importancia": 4
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNHctU3V2dlgwaldZVFpRZU9VbWliNVZYTDQ1YllEeGhRRl9XT0JOeXRMWURrWXIwN2pZWE1xNFY2UV9HWEFDbVd0Tl9weFQwMEpSdzhITHdHdy1UWjlrSmt5b2tGTXBPMUNHUnBSaEk1djB1WGpQbzhxMFZkOWE0cF9hak1ySHoybFNWUlQzOUVLRnJuYlVrTlBIVQ?oc=5",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNHctU3V2dlgwaldZVFpRZU9VbWliNVZYTDQ1YllEeGhRRl9XT0JOeXRMWURrWXIwN2pZWE1xNFY2UV9HWEFDbVd0Tl9weFQwMEpSdzhITHdHdy1UWjlrSmt5b2tGTXBPMUNHUnBSaEk1djB1WGpQbzhxMFZkOWE0cF9hak1ySHoybFNWUlQzOUVLRnJuYlVrTlBIVQ?oc=5",
-   "title": "El Gobierno vuelve a nombrar a Eladio Santos subdelegado en Ourense tras la anulación del TSXG",
-   "date_published": "2026-11-27T11:39:00Z",
-   "tags": [
-    "General",
-    "galicia"
-   ],
-   "_fuente": "La Región",
-   "_importancia": 4
-  },
-  {
-   "id": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/allianz-condenada-a-pagar-148-000-euros-a-un-asegurado-que-no-declaro-una-enfermedad-ocular-sobre-la-que-nunca-le-preguntaron/",
-   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/allianz-condenada-a-pagar-148-000-euros-a-un-asegurado-que-no-declaro-una-enfermedad-ocular-sobre-la-que-nunca-le-preguntaron/",
-   "title": "Allianz, condenada a pagar 148.000 euros a un asegurado que no declaró una enfermedad ocular sobre la que no le preguntaron",
-   "date_published": "2026-11-27T11:00:50Z",
-   "tags": [
-    "Penal",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/condenados-a-retirar-dos-ventanas-velux-abiertas-en-el-tejado-comunitario-sin-permiso-de-la-comunidad/",
-   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/condenados-a-retirar-dos-ventanas-velux-abiertas-en-el-tejado-comunitario-sin-permiso-de-la-comunidad/",
-   "title": "Condenados a retirar dos ventanas velux abiertas en el tejado comunitario sin permiso de la comunidad",
-   "date_published": "2026-11-27T11:00:19Z",
-   "tags": [
-    "Penal",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/dieron-de-comer-a-los-mayores-31-meses-con-el-contrato-caducado-y-ahora-ganan-el-pulso-a-la-generalitat/",
-   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/dieron-de-comer-a-los-mayores-31-meses-con-el-contrato-caducado-y-ahora-ganan-el-pulso-a-la-generalitat/",
-   "title": "Dieron de comer a los mayores 31 meses con el contrato caducado y ahora ganan el pulso a la Generalitat",
-   "date_published": "2026-11-27T11:00:18Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.economistjurist.es/articulos-juridicos-destacados/el-abuso-del-decreto-ley-seguridad-juridica-deliberacion-parlamentaria-y-expansion-reciente-en-materia-de-vivienda-parte-ii/",
-   "url": "https://www.economistjurist.es/articulos-juridicos-destacados/el-abuso-del-decreto-ley-seguridad-juridica-deliberacion-parlamentaria-y-expansion-reciente-en-materia-de-vivienda-parte-ii/",
-   "title": "El abuso del decreto-ley: seguridad jurídica, deliberación parlamentaria y expansión reciente en materia de vivienda (parte II)",
-   "date_published": "2026-11-27T11:00:18Z",
-   "tags": [
-    "Civil",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": 1
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPMlRpZGpxaTdHQzhhLUJWZkVEeFVWT2ZBYnpkX0NWUDJ1bnJ6a2hvNjh2bms5bzktWkM4d19BNUxVMXNmQ1FuRXdNekZjY0I5QnFORTBrUld6ODdIUFVDMDY5bkhSNDJXRUdMdGZneVUzX1lDWmVPa0tGLVN5WWZXSXRfNVFqVFFCTzNmQ0NEWlF5ZTNLd3U2SWVEeVYwek5ka2VPV1NjZXFWa1JUczlCbEZIMnRWekJ6bTVkTUlZZ0lqTEQ1MnplRWF6dnNXbjN0eFQzcjVvN3l1WnlnRzJuMTVTWG5XT0MtOVkwaA?oc=5",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPMlRpZGpxaTdHQzhhLUJWZkVEeFVWT2ZBYnpkX0NWUDJ1bnJ6a2hvNjh2bms5bzktWkM4d19BNUxVMXNmQ1FuRXdNekZjY0I5QnFORTBrUld6ODdIUFVDMDY5bkhSNDJXRUdMdGZneVUzX1lDWmVPa0tGLVN5WWZXSXRfNVFqVFFCTzNmQ0NEWlF5ZTNLd3U2SWVEeVYwek5ka2VPV1NjZXFWa1JUczlCbEZIMnRWekJ6bTVkTUlZZ0lqTEQ1MnplRWF6dnNXbjN0eFQzcjVvN3l1WnlnRzJuMTVTWG5XT0MtOVkwaA?oc=5",
-   "title": "El Gobierno vuelve a nombrar a Eladio Santos como subdelegado en Ourense después de que el TSXG anulase su designación",
-   "date_published": "2026-11-27T10:25:20Z",
-   "tags": [
-    "General",
-    "galicia"
-   ],
-   "_fuente": "GC Diario",
-   "_importancia": 4
   }
  ]
 }
