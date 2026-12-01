@@ -7,6 +7,402 @@
  "description": "Noticias jurídicas de Galicia y España seleccionadas cada mañana. Cada entrada enlaza a su fuente original.",
  "items": [
   {
+   "id": "https://confilegal.com/20261201-audiencia-nacional-maersk-corte-penal-internacional-genocidio-gaza/",
+   "url": "https://confilegal.com/20261201-audiencia-nacional-maersk-corte-penal-internacional-genocidio-gaza/",
+   "title": "La Audiencia Nacional remite a la Corte Penal Internacional el caso la naviera danesa Maersk por su posible participación en el genocidio en Gaza",
+   "date_published": "2026-12-01T17:21:36Z",
+   "tags": [
+    "Penal",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 8
+  },
+  {
+   "id": "https://www.lawyerpress.com/2026/12/01/registradores-y-la-urjc-analizan-la-actualizacion-del-codigo-de-buen-gobierno-de-las-cotizadas/",
+   "url": "https://www.lawyerpress.com/2026/12/01/registradores-y-la-urjc-analizan-la-actualizacion-del-codigo-de-buen-gobierno-de-las-cotizadas/",
+   "title": "Registradores y la URJC analizan la actualización del Código de Buen Gobierno de las cotizadas",
+   "date_published": "2026-12-01T17:18:19Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Lawyerpress",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.lawyerpress.com/2026/12/01/abogacia-espanola-y-el-cgpj-impulsan-una-jornada-sobre-delitos-de-odio-y-libertad-de-expresion/",
+   "url": "https://www.lawyerpress.com/2026/12/01/abogacia-espanola-y-el-cgpj-impulsan-una-jornada-sobre-delitos-de-odio-y-libertad-de-expresion/",
+   "title": "Abogacía Española y el CGPJ impulsan una jornada sobre delitos de odio y libertad de expresión",
+   "date_published": "2026-12-01T17:11:29Z",
+   "tags": [
+    "Penal",
+    "españa"
+   ],
+   "_fuente": "Lawyerpress",
+   "_importancia": 3
+  },
+  {
+   "id": "https://www.lawyerpress.com/2026/12/01/dentons-asesora-a-abanca-en-una-financiacion-de-1545-millones-para-la-entrada-de-ithaka-en-exolum/",
+   "url": "https://www.lawyerpress.com/2026/12/01/dentons-asesora-a-abanca-en-una-financiacion-de-1545-millones-para-la-entrada-de-ithaka-en-exolum/",
+   "title": "Dentons asesora a Abanca en una financiación de 154,5 millones para la entrada de Ithaka en Exolum",
+   "date_published": "2026-12-01T17:04:55Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Lawyerpress",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.lawyerpress.com/2026/12/01/casi-tres-de-cada-cuatro-asesorias-encuestadas-por-aecem-tienen-dificultades-para-encontrar-profesionales-cualificados/",
+   "url": "https://www.lawyerpress.com/2026/12/01/casi-tres-de-cada-cuatro-asesorias-encuestadas-por-aecem-tienen-dificultades-para-encontrar-profesionales-cualificados/",
+   "title": "Casi tres de cada cuatro asesorías encuestadas por AECEM tienen dificultades para encontrar profesionales cualificados",
+   "date_published": "2026-12-01T16:45:43Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Lawyerpress",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.economistjurist.es/actualidad-juridica/legislacion/los-vtc-sin-licencia-urbana-en-aragon-sin-margen-llegan-las-inmovilizaciones-expres-y-multas-desde-4-001-euros/",
+   "url": "https://www.economistjurist.es/actualidad-juridica/legislacion/los-vtc-sin-licencia-urbana-en-aragon-sin-margen-llegan-las-inmovilizaciones-expres-y-multas-desde-4-001-euros/",
+   "title": "Los VTC sin licencia urbana en Aragón, sin margen: llegan las inmovilizaciones exprés y multas desde 4.001 euros",
+   "date_published": "2026-12-01T15:00:35Z",
+   "tags": [
+    "Administrativo",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/improcedente-el-despido-de-un-trabajador-acusado-de-absentismo-porque-el-sistema-de-fichajes-que-lo-incriminaba-no-era-fiable/",
+   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/improcedente-el-despido-de-un-trabajador-acusado-de-absentismo-porque-el-sistema-de-fichajes-que-lo-incriminaba-no-era-fiable/",
+   "title": "Improcedente el despido de un trabajador acusado de absentismo porque el sistema de fichajes que lo incriminaba no era fiable",
+   "date_published": "2026-12-01T15:00:09Z",
+   "tags": [
+    "Laboral",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 0
+  },
+  {
+   "id": "https://www.economistjurist.es/entrevistas/el-cohecho-es-en-esencia-la-compraventa-de-la-funcion-publica-senala-victor-m-soriano-i-piqueras-socio-director-de-soriano-i-piqueras/",
+   "url": "https://www.economistjurist.es/entrevistas/el-cohecho-es-en-esencia-la-compraventa-de-la-funcion-publica-senala-victor-m-soriano-i-piqueras-socio-director-de-soriano-i-piqueras/",
+   "title": "«El cohecho es, en esencia, la compraventa de la función pública», señala Víctor M. Soriano i Piqueras, socio director de Soriano i Piqueras",
+   "date_published": "2026-12-01T15:00:06Z",
+   "tags": [
+    "Administrativo",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.economistjurist.es/articulos-juridicos-destacados/la-generacion-de-confianza-la-gran-ventaja-competitiva-del-abogado/",
+   "url": "https://www.economistjurist.es/articulos-juridicos-destacados/la-generacion-de-confianza-la-gran-ventaja-competitiva-del-abogado/",
+   "title": "La generación de confianza: la gran ventaja competitiva del abogado",
+   "date_published": "2026-12-01T15:00:05Z",
+   "tags": [
+    "Tributario",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.economistjurist.es/premium/sala-2-0/demanda-de-declaracion-de-concurso-voluntario/",
+   "url": "https://www.economistjurist.es/premium/sala-2-0/demanda-de-declaracion-de-concurso-voluntario/",
+   "title": "Demanda de declaración de concurso voluntario",
+   "date_published": "2026-12-01T14:09:10Z",
+   "tags": [
+    "Mercantil",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 4
+  },
+  {
+   "id": "https://confilegal.com/20261201-perez-triano-asegura-ante-la-an-que-alerto-a-moncloa-semanas-antes-de-la-entrada-de-inmigrantes-en-ceuta/",
+   "url": "https://confilegal.com/20261201-perez-triano-asegura-ante-la-an-que-alerto-a-moncloa-semanas-antes-de-la-entrada-de-inmigrantes-en-ceuta/",
+   "title": "Pérez Triano asegura ante la AN que alertó a Moncloa semanas antes de la entrada de inmigrantes en Ceuta",
+   "date_published": "2026-12-01T13:27:41Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261201-marlaska-peramato-violencia-machista-negacionismo-vox/",
+   "url": "https://confilegal.com/20261201-marlaska-peramato-violencia-machista-negacionismo-vox/",
+   "title": "Marlaska y Peramato advierten de que negar la violencia machista pone en riesgo los derechos fundamentales de las mujeres",
+   "date_published": "2026-12-01T13:22:34Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261201-la-policia-desaloja-una-planta-de-la-audiencia-nacional-tras-detectar-un-paquete-sospechoso/",
+   "url": "https://confilegal.com/20261201-la-policia-desaloja-una-planta-de-la-audiencia-nacional-tras-detectar-un-paquete-sospechoso/",
+   "title": "La Policía desaloja una planta de la Audiencia Nacional tras detectar un paquete sospechoso",
+   "date_published": "2026-12-01T12:44:33Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 8
+  },
+  {
+   "id": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/que-el-jefe-piense-que-otros-lo-merecen-mas-no-basta-para-recortar-el-bonus-el-caso-de-abanca/",
+   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/que-el-jefe-piense-que-otros-lo-merecen-mas-no-basta-para-recortar-el-bonus-el-caso-de-abanca/",
+   "title": "Que el jefe piense que «otros lo merecen más» no basta para recortar el bonus: el caso de Abanca",
+   "date_published": "2026-12-01T11:00:27Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.economistjurist.es/articulos-juridicos-destacados/asesorar-con-nombre-y-apellidos-lo-que-supone-ser-una-eafn-persona-fisica/",
+   "url": "https://www.economistjurist.es/articulos-juridicos-destacados/asesorar-con-nombre-y-apellidos-lo-que-supone-ser-una-eafn-persona-fisica/",
+   "title": "Asesorar con nombre y apellidos: lo que supone ser una EAFN persona física",
+   "date_published": "2026-12-01T11:00:27Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/entro-voluntariamente-en-una-residencia-para-curarse-y-su-hija-se-opuso-a-su-salida-un-octogenario-recupera-su-libertad/",
+   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/entro-voluntariamente-en-una-residencia-para-curarse-y-su-hija-se-opuso-a-su-salida-un-octogenario-recupera-su-libertad/",
+   "title": "Entró voluntariamente en una residencia para curarse y su hija se opuso a su salida: un octogenario recupera su libertad",
+   "date_published": "2026-12-01T11:00:19Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/condenado-un-propietario-a-reabrir-el-pasillo-comun-que-cerro-ampliar-su-vivienda/",
+   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/condenado-un-propietario-a-reabrir-el-pasillo-comun-que-cerro-ampliar-su-vivienda/",
+   "title": "Condenado un propietario a reabrir el pasillo común que cerró para ampliar su vivienda",
+   "date_published": "2026-12-01T11:00:02Z",
+   "tags": [
+    "Penal",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.lawyerpress.com/2026/12/01/ana-peyro-llopis-primera-jueza-espanola-de-la-corte-penal-internacional/",
+   "url": "https://www.lawyerpress.com/2026/12/01/ana-peyro-llopis-primera-jueza-espanola-de-la-corte-penal-internacional/",
+   "title": "Ana Peyró Llopis, primera jueza española de la Corte Penal Internacional",
+   "date_published": "2026-12-01T10:35:15Z",
+   "tags": [
+    "Penal",
+    "españa"
+   ],
+   "_fuente": "Lawyerpress",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.lawyerpress.com/2026/12/01/cuatrecasas-nombra-a-antonio-baena-executive-partner-y-lo-incorpora-a-su-direccion-general/",
+   "url": "https://www.lawyerpress.com/2026/12/01/cuatrecasas-nombra-a-antonio-baena-executive-partner-y-lo-incorpora-a-su-direccion-general/",
+   "title": "Cuatrecasas nombra a Antonio Baena Executive Partner y lo incorpora a su Dirección General",
+   "date_published": "2026-12-01T09:46:14Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Lawyerpress",
+   "_importancia": -3
+  },
+  {
+   "id": "https://www.economistjurist.es/premium/la-firma/el-reto-de-la-factura-electronica-b2b-empieza-cuando-llega-al-comprador/",
+   "url": "https://www.economistjurist.es/premium/la-firma/el-reto-de-la-factura-electronica-b2b-empieza-cuando-llega-al-comprador/",
+   "title": "El reto de la factura electrónica B2B empieza cuando llega al comprador",
+   "date_published": "2026-12-01T08:55:36Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://confilegal.com/20261201-carrera-profesional-horizontal-jueces/",
+   "url": "https://confilegal.com/20261201-carrera-profesional-horizontal-jueces/",
+   "title": "Opinión | Una carrera que merezca su nombre",
+   "date_published": "2026-12-01T08:38:47Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://www.lawyerpress.com/2026/12/01/madrid-acogera-el-mundial-de-rugby-de-abogados-en-mayo-de-2027/",
+   "url": "https://www.lawyerpress.com/2026/12/01/madrid-acogera-el-mundial-de-rugby-de-abogados-en-mayo-de-2027/",
+   "title": "Madrid acogerá el Mundial de Rugby de Abogados en mayo de 2027",
+   "date_published": "2026-12-01T08:26:51Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Lawyerpress",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.lawyerpress.com/2026/12/01/ignacio-nagele-nuevo-socio-de-andersen-de-corporate-real-estate/",
+   "url": "https://www.lawyerpress.com/2026/12/01/ignacio-nagele-nuevo-socio-de-andersen-de-corporate-real-estate/",
+   "title": "Ignacio Nägele, nuevo socio de Andersen de corporate real estate",
+   "date_published": "2026-12-01T08:16:21Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Lawyerpress",
+   "_importancia": -3
+  },
+  {
+   "id": "https://confilegal.com/20261201-carmenes-del-mar-supremo-intereses-articulo-20-lcs/",
+   "url": "https://confilegal.com/20261201-carmenes-del-mar-supremo-intereses-articulo-20-lcs/",
+   "title": "El drama de Cármenes del Mar: De la tragedia constructiva a la tragedia judicial (I)",
+   "date_published": "2026-12-01T04:45:00Z",
+   "tags": [
+    "Tributario",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261201-fumo-en-su-horario-de-trabajo-se-llevo-productos-del-mercadona-y-lleva-su-despido-ante-los-tribunales-por-desproporcionado/",
+   "url": "https://confilegal.com/20261201-fumo-en-su-horario-de-trabajo-se-llevo-productos-del-mercadona-y-lleva-su-despido-ante-los-tribunales-por-desproporcionado/",
+   "title": "Fumó en su horario de trabajo, se llevó productos del Mercadona, y lleva su despido ante los tribunales por «desproporcionado»",
+   "date_published": "2026-12-01T04:44:00Z",
+   "tags": [
+    "Laboral",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 5
+  },
+  {
+   "id": "https://confilegal.com/20261201-ana-peyro-llopis-se-convierte-en-la-primera-jueza-espanola-del-tribunal-penal-internacional/",
+   "url": "https://confilegal.com/20261201-ana-peyro-llopis-se-convierte-en-la-primera-jueza-espanola-del-tribunal-penal-internacional/",
+   "title": "Ana Peyró Llopis se convierte en la primera jueza española del Tribunal Penal Internacional",
+   "date_published": "2026-12-01T04:43:00Z",
+   "tags": [
+    "Penal",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261201-el-supremo-limita-los-carteles-publicitarios-en-carretera-la-marca-si-el-eslogan-no/",
+   "url": "https://confilegal.com/20261201-el-supremo-limita-los-carteles-publicitarios-en-carretera-la-marca-si-el-eslogan-no/",
+   "title": "El Supremo limita los carteles publicitarios en carretera: la marca sí, el eslogan, no",
+   "date_published": "2026-12-01T04:42:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261201-egora-desembarca-espana-javier-anguiano-rival-harvey/",
+   "url": "https://confilegal.com/20261201-egora-desembarca-espana-javier-anguiano-rival-harvey/",
+   "title": "Legora desembarca oficialmente en España con 170 clientes, 8.000 profesionales jurídicos y Javier Anguiano al frente",
+   "date_published": "2026-12-01T04:41:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://www.iberley.es/noticias/la-an-condena-delitos-fiscales-dos-hijos-jordi-pujol-37313",
+   "url": "https://www.iberley.es/noticias/la-an-condena-delitos-fiscales-dos-hijos-jordi-pujol-37313",
+   "title": "La AN condena por delitos fiscales a dos hijos de Jordi Pujol",
+   "date_published": "2026-12-01T00:00:00Z",
+   "tags": [
+    "Penal",
+    "españa"
+   ],
+   "_fuente": "Iberley",
+   "_importancia": 2
+  },
+  {
+   "id": "https://www.iberley.es/noticias/la-direccion-general-tributos-aclara-exencion-irpf-las-ayudas-pree-5000-37292",
+   "url": "https://www.iberley.es/noticias/la-direccion-general-tributos-aclara-exencion-irpf-las-ayudas-pree-5000-37292",
+   "title": "La Dirección General de Tributos aclara la exención en IRPF de las ayudas PREE 5000",
+   "date_published": "2026-12-01T00:00:00Z",
+   "tags": [
+    "Tributario",
+    "españa"
+   ],
+   "_fuente": "Iberley",
+   "_importancia": 2
+  },
+  {
+   "id": "https://www.iberley.es/noticias/el-supremo-rechaza-paternidad-posesion-estado-37311",
+   "url": "https://www.iberley.es/noticias/el-supremo-rechaza-paternidad-posesion-estado-37311",
+   "title": "El Supremo rechaza la paternidad sin posesión de estado",
+   "date_published": "2026-12-01T00:00:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Iberley",
+   "_importancia": 2
+  },
+  {
+   "id": "https://www.iberley.es/noticias/despido-procedente-imputar-horas-forma-irregular-pero-lesion-honor-difusion-interna-motivo-despido-37254",
+   "url": "https://www.iberley.es/noticias/despido-procedente-imputar-horas-forma-irregular-pero-lesion-honor-difusion-interna-motivo-despido-37254",
+   "title": "Despido procedente por imputar horas de forma irregular pero lesión del honor por difusión interna del motivo del despido",
+   "date_published": "2026-12-01T00:00:00Z",
+   "tags": [
+    "Laboral",
+    "españa"
+   ],
+   "_fuente": "Iberley",
+   "_importancia": 5
+  },
+  {
+   "id": "https://www.iberley.es/noticias/el-supremo-rechaza-elegir-unilateralmente-descanso-exceso-jornada-si-pacto-exige-acuerdo-37300",
+   "url": "https://www.iberley.es/noticias/el-supremo-rechaza-elegir-unilateralmente-descanso-exceso-jornada-si-pacto-exige-acuerdo-37300",
+   "title": "El Supremo rechaza elegir unilateralmente el descanso por exceso de jornada si el pacto exige acuerdo",
+   "date_published": "2026-12-01T00:00:00Z",
+   "tags": [
+    "Laboral",
+    "españa"
+   ],
+   "_fuente": "Iberley",
+   "_importancia": 2
+  },
+  {
    "id": "https://www.lawyerpress.com/2026/11/30/el-compromiso-de-terceros-en-los-planes-de-reestructuracion-de-la-prevision-a-la-viabilidad/",
    "url": "https://www.lawyerpress.com/2026/11/30/el-compromiso-de-terceros-en-los-planes-de-reestructuracion-de-la-prevision-a-la-viabilidad/",
    "title": "El compromiso de terceros en los planes de reestructuración: de la previsión a la viabilidad",
@@ -329,402 +725,6 @@
    ],
    "_fuente": "Confilegal",
    "_importancia": 8
-  },
-  {
-   "id": "https://confilegal.com/20261130-pp-vox-reformas-justicia-cgpj-fiscalia-constitucional/",
-   "url": "https://confilegal.com/20261130-pp-vox-reformas-justicia-cgpj-fiscalia-constitucional/",
-   "title": "La Justicia tras el 29N: lo que PP y Vox pueden hacer solos, y lo que no",
-   "date_published": "2026-11-30T04:44:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://www.iberley.es/noticias/ipt-extincion-exige-acreditar-que-no-adaptacion-37258",
-   "url": "https://www.iberley.es/noticias/ipt-extincion-exige-acreditar-que-no-adaptacion-37258",
-   "title": "IPT: la extinción exige acreditar que no cabe adaptación",
-   "date_published": "2026-11-30T00:00:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Iberley",
-   "_importancia": 2
-  },
-  {
-   "id": "https://www.iberley.es/noticias/en-vigor-nuevo-marco-sociolaboral-espanoles-exterior-37249",
-   "url": "https://www.iberley.es/noticias/en-vigor-nuevo-marco-sociolaboral-espanoles-exterior-37249",
-   "title": "En vigor el nuevo marco sociolaboral para españoles en el exterior",
-   "date_published": "2026-11-30T00:00:00Z",
-   "tags": [
-    "Laboral",
-    "galicia"
-   ],
-   "_fuente": "Iberley",
-   "_importancia": 5
-  },
-  {
-   "id": "https://www.iberley.es/noticias/el-tjue-precisa-cuando-gestionar-taquillas-es-servicio-postal-37309",
-   "url": "https://www.iberley.es/noticias/el-tjue-precisa-cuando-gestionar-taquillas-es-servicio-postal-37309",
-   "title": "El TJUE precisa cuándo gestionar taquillas es servicio postal",
-   "date_published": "2026-11-30T00:00:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Iberley",
-   "_importancia": 8
-  },
-  {
-   "id": "https://www.iberley.es/noticias/el-tc-rechaza-amparo-existir-prueba-valida-ilicita-37307",
-   "url": "https://www.iberley.es/noticias/el-tc-rechaza-amparo-existir-prueba-valida-ilicita-37307",
-   "title": "El TC rechaza el amparo por existir prueba válida tras la ilícita",
-   "date_published": "2026-11-30T00:00:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Iberley",
-   "_importancia": 2
-  },
-  {
-   "id": "https://www.iberley.es/noticias/calendario-contribuyente-mes-diciembre-2026-37302",
-   "url": "https://www.iberley.es/noticias/calendario-contribuyente-mes-diciembre-2026-37302",
-   "title": "Calendario del contribuyente del mes de diciembre de 2026",
-   "date_published": "2026-11-30T00:00:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Iberley",
-   "_importancia": 2
-  },
-  {
-   "id": "https://www.iberley.es/noticias/la-dgt-precisa-iva-venta-viviendas-creadas-reformar-un-local-37293",
-   "url": "https://www.iberley.es/noticias/la-dgt-precisa-iva-venta-viviendas-creadas-reformar-un-local-37293",
-   "title": "La DGT precisa el IVA en la venta de viviendas creadas al reformar un local",
-   "date_published": "2026-11-30T00:00:00Z",
-   "tags": [
-    "Tributario",
-    "españa"
-   ],
-   "_fuente": "Iberley",
-   "_importancia": 7
-  },
-  {
-   "id": "https://confilegal.com/20261129-el-domingo-a-una-mesa-electoral-y-el-lunes-en-el-trabajo-los-derechos-laborales-que-muchos-desconocen/",
-   "url": "https://confilegal.com/20261129-el-domingo-a-una-mesa-electoral-y-el-lunes-en-el-trabajo-los-derechos-laborales-que-muchos-desconocen/",
-   "title": "El domingo a una mesa electoral y el lunes en el trabajo: los derechos laborales que muchos desconocen",
-   "date_published": "2026-11-29T12:54:29Z",
-   "tags": [
-    "Laboral",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://www.economistjurist.es/actualidad-juridica/actualidad-de-los-despachos/simmons-simmons-anuncia-ser-el-primer-despacho-en-cumplir-el-estandar-mundial-de-ia-de-ltc4/",
-   "url": "https://www.economistjurist.es/actualidad-juridica/actualidad-de-los-despachos/simmons-simmons-anuncia-ser-el-primer-despacho-en-cumplir-el-estandar-mundial-de-ia-de-ltc4/",
-   "title": "Simmons & Simmons anuncia ser el primer despacho en cumplir el estándar mundial de IA de LTC4",
-   "date_published": "2026-11-29T07:00:43Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.economistjurist.es/noticias-juridicas/best-lawyers-reconoce-a-5-489-abogados-espanoles-en-su-edicion-de-2027/",
-   "url": "https://www.economistjurist.es/noticias-juridicas/best-lawyers-reconoce-a-5-489-abogados-espanoles-en-su-edicion-de-2027/",
-   "title": "Best Lawyers reconoce a 5.489 abogados españoles en su edición de 2027",
-   "date_published": "2026-11-29T07:00:43Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/el-constitucional-dice-que-la-motivacion-exigible-al-laudo-arbitral-es-menos-rigurosa-que-la-aplicable-a-las-resoluciones-judiciales/",
-   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/el-constitucional-dice-que-la-motivacion-exigible-al-laudo-arbitral-es-menos-rigurosa-que-la-aplicable-a-las-resoluciones-judiciales/",
-   "title": "El Constitucional dice que la motivación exigible al laudo arbitral es menos rigurosa que la aplicable a las resoluciones judiciales",
-   "date_published": "2026-11-29T07:00:37Z",
-   "tags": [
-    "Tributario",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": 7
-  },
-  {
-   "id": "https://www.economistjurist.es/articulos-juridicos-destacados/del-permiso-por-fallecimiento-a-los-pmst-10-medidas-laborales-que-acaban-de-entrar-en-vigor-o-estan-a-punto-de-hacerlo/",
-   "url": "https://www.economistjurist.es/articulos-juridicos-destacados/del-permiso-por-fallecimiento-a-los-pmst-10-medidas-laborales-que-acaban-de-entrar-en-vigor-o-estan-a-punto-de-hacerlo/",
-   "title": "Del permiso por fallecimiento a los PMST: 10 medidas laborales que acaban de entrar en vigor o están a punto de hacerlo",
-   "date_published": "2026-11-29T07:00:04Z",
-   "tags": [
-    "Laboral",
-    "galicia"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": 4
-  },
-  {
-   "id": "https://confilegal.com/20261129-tsj-madrid-despido-celador-clinica-lopez-ibor-maltrato-paciente/",
-   "url": "https://confilegal.com/20261129-tsj-madrid-despido-celador-clinica-lopez-ibor-maltrato-paciente/",
-   "title": "El TSJ de Madrid avala el despido de un celador de la Clínica López Ibor por maltratar y humillar a un paciente psiquiátrico",
-   "date_published": "2026-11-29T04:45:00Z",
-   "tags": [
-    "Laboral",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 5
-  },
-  {
-   "id": "https://confilegal.com/20261129-pucherazo-origen-termino-fraude-electoral-espana-voto-correo-29n/",
-   "url": "https://confilegal.com/20261129-pucherazo-origen-termino-fraude-electoral-espana-voto-correo-29n/",
-   "title": "Pucherazo: la palabra que la democracia no consigue enterrar",
-   "date_published": "2026-11-29T04:44:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://confilegal.com/20261129-ix-premios-confilegal-2026-caras-gala/",
-   "url": "https://confilegal.com/20261129-ix-premios-confilegal-2026-caras-gala/",
-   "title": "Rostros de la Justicia y la abogacía en los IX Premios Confilegal",
-   "date_published": "2026-11-29T04:43:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 0
-  },
-  {
-   "id": "https://confilegal.com/20261129-las-estafas-web-que-simulan-ser-el-colegio-de-registradores-llegan-a-multiplicar-el-precio-por-cinco/",
-   "url": "https://confilegal.com/20261129-las-estafas-web-que-simulan-ser-el-colegio-de-registradores-llegan-a-multiplicar-el-precio-por-cinco/",
-   "title": "Las estafas web que simulan ser el Colegio de Registradores: «llegan a multiplicar el precio por cinco»",
-   "date_published": "2026-11-29T04:42:47Z",
-   "tags": [
-    "Penal",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://confilegal.com/20261129-uso-inteligencia-artificial-jueces-magistrados/",
-   "url": "https://confilegal.com/20261129-uso-inteligencia-artificial-jueces-magistrados/",
-   "title": "Opinión | Sobre el uso de la Inteligencia Artificial por parte de los jueces y magistrados",
-   "date_published": "2026-11-29T04:42:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://confilegal.com/20261129-caja-negra-iryo-adamuz-descarrilamiento-sin-fallos-previos/",
-   "url": "https://confilegal.com/20261129-caja-negra-iryo-adamuz-descarrilamiento-sin-fallos-previos/",
-   "title": "La caja negra del Iryo de Adamuz apunta al descarrilamiento como el hecho que desencadenó el siniestro",
-   "date_published": "2026-11-29T04:42:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://confilegal.com/20261129-juicio-politico-paraguay-destitucion-santiago-pena/",
-   "url": "https://confilegal.com/20261129-juicio-politico-paraguay-destitucion-santiago-pena/",
-   "title": "Opinión | El juicio político en Paraguay: bases constitucionales y antecedentes para el análisis del caso de Santiago Peña",
-   "date_published": "2026-11-29T04:40:00Z",
-   "tags": [
-    "General",
-    "galicia"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 11
-  },
-  {
-   "id": "https://confilegal.com/20261129-contratacion-digital-clausulas-arbitrales-consentimiento-tiktok/",
-   "url": "https://confilegal.com/20261129-contratacion-digital-clausulas-arbitrales-consentimiento-tiktok/",
-   "title": "Opinión | Del clic al tribunal: los límites de una cláusula arbitral en la contratación digital cuando el adherente no es consumidor",
-   "date_published": "2026-11-29T04:40:00Z",
-   "tags": [
-    "Civil",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://confilegal.com/20261129-audiencia-madrid-absuelve-joven-incendio-contenedor-protestas-ferraz/",
-   "url": "https://confilegal.com/20261129-audiencia-madrid-absuelve-joven-incendio-contenedor-protestas-ferraz/",
-   "title": "La Audiencia de Madrid absuelve a un joven condenado a más de 3 años de cárcel por prender fuego a un contenedor en las protestas de Ferraz",
-   "date_published": "2026-11-28T23:45:00Z",
-   "tags": [
-    "Penal",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRnd0Y19WeG9kUHdiV0x5RkNfNDR0dFkwT0Ywa0xLajBwY253VmtMcldsSzJWa3BpMkZUNlhUY2xCUnpidlJrXzVGX3pIbUhrN0Vmdk9nRWRUd0ZMbEIwVmJDMEl3a0JOaXFyT3Rmak56V2o4Z2dfaU9xLV9DNktrVTBYR1h2OTQ3LVVrc1ZXQ0hKUExyZ0E5WUV4Q1BoaXNnOEdMRGlXUHJyT0dndHF2SU9mUk15bHFLa0RoVXVIMG9jeW9BRFp2SER3SmZaY1pkYzdueDM4ZmV6RnZNekNTYWpUUdIB6AFBVV95cUxQa2VaUkF3eXZhcFNwWnRMamVKNGJxY2NJNm9LRzBnMnFwODVFRVNETkVHR2xyM0xIYUkwM1JQaUtkRjFTeFdaTXNlcWZuaXZSek5zbl9scFJ5MkhNczZUeUFydWpQak5BbHZEVlBOM1NDNFJvNmt6WnJYaGowOVhjUzQ3ZTd1M1F0cGpmQXduY01MRDd0R2NKUUk2Rld2b3Jraklzdl9UUnlOUW1vSF9CUmltQ2JXeHhsSExWcG0wU0d0WjVxenBYMmxobVBHdTIxZWZrNDhEM2V3TURNVXZTYTJoYjh3UExO?oc=5",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRnd0Y19WeG9kUHdiV0x5RkNfNDR0dFkwT0Ywa0xLajBwY253VmtMcldsSzJWa3BpMkZUNlhUY2xCUnpidlJrXzVGX3pIbUhrN0Vmdk9nRWRUd0ZMbEIwVmJDMEl3a0JOaXFyT3Rmak56V2o4Z2dfaU9xLV9DNktrVTBYR1h2OTQ3LVVrc1ZXQ0hKUExyZ0E5WUV4Q1BoaXNnOEdMRGlXUHJyT0dndHF2SU9mUk15bHFLa0RoVXVIMG9jeW9BRFp2SER3SmZaY1pkYzdueDM4ZmV6RnZNekNTYWpUUdIB6AFBVV95cUxQa2VaUkF3eXZhcFNwWnRMamVKNGJxY2NJNm9LRzBnMnFwODVFRVNETkVHR2xyM0xIYUkwM1JQaUtkRjFTeFdaTXNlcWZuaXZSek5zbl9scFJ5MkhNczZUeUFydWpQak5BbHZEVlBOM1NDNFJvNmt6WnJYaGowOVhjUzQ3ZTd1M1F0cGpmQXduY01MRDd0R2NKUUk2Rld2b3Jraklzdl9UUnlOUW1vSF9CUmltQ2JXeHhsSExWcG0wU0d0WjVxenBYMmxobVBHdTIxZWZrNDhEM2V3TURNVXZTYTJoYjh3UExO?oc=5",
-   "title": "El TSXG confirma los 20 años de cárcel por matar a puñaladas a un vecino de Salceda de Caselas (Pontevedra)",
-   "date_published": "2026-11-28T16:00:37Z",
-   "tags": [
-    "General",
-    "galicia"
-   ],
-   "_fuente": "El Español",
-   "_importancia": 8
-  },
-  {
-   "id": "https://confilegal.com/20261128-sanidad-espanoles-exterior-decretos-gobierno-limites/",
-   "url": "https://confilegal.com/20261128-sanidad-espanoles-exterior-decretos-gobierno-limites/",
-   "title": "Opinión | La sanidad de los españoles en el exterior: entre la propaganda y el engaño",
-   "date_published": "2026-11-28T13:03:46Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/solo-fue-un-tortazo-lo-que-decide-la-audiencia-cuando-dos-perros-y-sus-duenos-se-pelean/",
-   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/solo-fue-un-tortazo-lo-que-decide-la-audiencia-cuando-dos-perros-y-sus-duenos-se-pelean/",
-   "title": "«Solo fue un tortazo»: lo que decide la Audiencia cuando dos perros y sus dueños se pelean",
-   "date_published": "2026-11-28T07:00:51Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.economistjurist.es/articulos-juridicos-destacados/el-reseteo-legislativo-que-llega-con-el-final-de-cada-legislatura/",
-   "url": "https://www.economistjurist.es/articulos-juridicos-destacados/el-reseteo-legislativo-que-llega-con-el-final-de-cada-legislatura/",
-   "title": "El reseteo legislativo que llega con el final de cada legislatura",
-   "date_published": "2026-11-28T07:00:40Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/reclamo-su-bono-de-27-000-euros-y-lo-despidieron-seis-dias-antes-de-cumplir-el-ano-que-dice-el-tribunal/",
-   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/reclamo-su-bono-de-27-000-euros-y-lo-despidieron-seis-dias-antes-de-cumplir-el-ano-que-dice-el-tribunal/",
-   "title": "Reclamó su bono de 27.000 euros y lo despidieron seis días antes de cumplir el año: qué dice el tribunal",
-   "date_published": "2026-11-28T07:00:28Z",
-   "tags": [
-    "Laboral",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.economistjurist.es/actualidad-juridica/actualidad-de-los-despachos/herrero-asociados-analizara-el-dano-en-los-procesos-de-propiedad-industrial-en-el-iv-foro-europeo-organizado-por-andema-en-barcelona/",
-   "url": "https://www.economistjurist.es/actualidad-juridica/actualidad-de-los-despachos/herrero-asociados-analizara-el-dano-en-los-procesos-de-propiedad-industrial-en-el-iv-foro-europeo-organizado-por-andema-en-barcelona/",
-   "title": "Herrero & Asociados analiza el daño en los procesos de propiedad industrial en el IV Foro Europeo organizado por Andema en Barcelona",
-   "date_published": "2026-11-28T07:00:13Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": 1
-  },
-  {
-   "id": "https://confilegal.com/20261128-ix-premios-confilegal-todos-los-premiados-y-los-entregantes-en-imagenes/",
-   "url": "https://confilegal.com/20261128-ix-premios-confilegal-todos-los-premiados-y-los-entregantes-en-imagenes/",
-   "title": "IX Premios Confilegal: todos los premiados, y los entregantes, en imágenes",
-   "date_published": "2026-11-28T04:45:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": -2
-  },
-  {
-   "id": "https://confilegal.com/20261128-violencia-genero-tenerife-coordinacion-proteccion-victimas/",
-   "url": "https://confilegal.com/20261128-violencia-genero-tenerife-coordinacion-proteccion-victimas/",
-   "title": "Del primer aviso a la sentencia: Tenerife reúne a todos los eslabones de la cadena que protege a las víctimas de violencia de género",
-   "date_published": "2026-11-28T04:43:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 5
-  },
-  {
-   "id": "https://confilegal.com/20261128-marchena-niega-politizacion-justicia-reformas-pactadas/",
-   "url": "https://confilegal.com/20261128-marchena-niega-politizacion-justicia-reformas-pactadas/",
-   "title": "Marchena niega la politización de la justicia: «Se toma la parte por el todo»",
-   "date_published": "2026-11-28T04:41:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://confilegal.com/20261128-la-trampa-de-las-suscripciones-digitales-cuando-cancelar-un-servicio-resulta-mucho-mas-dificil-que-contratarlo/",
-   "url": "https://confilegal.com/20261128-la-trampa-de-las-suscripciones-digitales-cuando-cancelar-un-servicio-resulta-mucho-mas-dificil-que-contratarlo/",
-   "title": "La trampa de las suscripciones digitales: cuando cancelar un servicio resulta mucho más difícil que contratarlo",
-   "date_published": "2026-11-28T04:41:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://confilegal.com/20261128-felipe-gonzalez-parlamentarismo-separacion-poderes/",
-   "url": "https://confilegal.com/20261128-felipe-gonzalez-parlamentarismo-separacion-poderes/",
-   "title": "Opinión | Crónica desde el basural",
-   "date_published": "2026-11-28T04:40:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://confilegal.com/20261128-fuster-fabra-puigdemont-ley-amnistia/",
-   "url": "https://confilegal.com/20261128-fuster-fabra-puigdemont-ley-amnistia/",
-   "title": "Opinión | El bodrio de la Ley de Amnistía",
-   "date_published": "2026-11-28T04:40:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
   }
  ]
 }
