@@ -1,6 +1,141 @@
 {
- "updated": "2026-12-05T14:27:39Z",
+ "updated": "2026-12-06T14:29:35Z",
  "items": [
+  {
+   "title": "¿Seguro que está claro qué significar consignar el salario en las ofertas de empleo?",
+   "url": "https://www.economistjurist.es/articulos-juridicos-destacados/seguro-que-esta-claro-que-significar-consignar-el-salario-en-las-ofertas-de-empleo/",
+   "source": "Economist & Jurist",
+   "date": "2026-12-06T07:00:42Z",
+   "area": "laboral",
+   "scope": "españa",
+   "score": 1
+  },
+  {
+   "title": "Bécquer Abogados refuerza su posicionamiento en Sevilla con una nueva sede estratégica junto a Palmas Altas",
+   "url": "https://www.economistjurist.es/actualidad-juridica/actualidad-de-los-despachos/becquer-abogados-refuerza-su-posicionamiento-en-sevilla-con-una-nueva-sede-estrategica-junto-a-palmas-altas/",
+   "source": "Economist & Jurist",
+   "date": "2026-12-06T07:00:42Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 1
+  },
+  {
+   "title": "Prestó su cuenta bancaria para recibir 2.619 euros: quince meses de cárcel",
+   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/presto-su-cuenta-bancaria-para-recibir-2-619-euros-quince-meses-de-carcel/",
+   "source": "Economist & Jurist",
+   "date": "2026-12-06T07:00:33Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 1
+  },
+  {
+   "title": "Perdió pareja, casa y empleo tras una ruptura sin boda: la Justicia le da un año en la vivienda de su ex",
+   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/perdio-pareja-casa-y-empleo-tras-una-ruptura-sin-boda-la-justicia-le-da-un-ano-en-la-vivienda-de-su-ex/",
+   "source": "Economist & Jurist",
+   "date": "2026-12-06T07:00:06Z",
+   "area": "civil",
+   "scope": "españa",
+   "score": 1
+  },
+  {
+   "title": "El TSJ del País Vasco ordena repetir un juicio por incapacidad permanente archivado el día del gran apagón",
+   "url": "https://confilegal.com/20261206-tsj-pais-vasco-incomparecencia-abogada-apagon-electrico/",
+   "source": "Confilegal",
+   "date": "2026-12-06T04:45:00Z",
+   "area": "tributario",
+   "scope": "españa",
+   "score": 2
+  },
+  {
+   "title": "Condenados a 15 años de cárcel dos hombres por asesinar a patadas a una persona con discapacidad en Alcobendas",
+   "url": "https://confilegal.com/20261206-condena-asesinato-alevosia-discapacidad-alcobendas/",
+   "source": "Confilegal",
+   "date": "2026-12-06T04:44:00Z",
+   "area": "penal",
+   "scope": "españa",
+   "score": 2
+  },
+  {
+   "title": "Bufete Osuna lanza Blue Raibon, una boutique de Compliance para detectar riesgos empresariales antes de que lleguen a los tribunales",
+   "url": "https://confilegal.com/20261206-bufete-osuna-blue-raibon-boutique-compliance/",
+   "source": "Confilegal",
+   "date": "2026-12-06T04:43:00Z",
+   "area": "penal",
+   "scope": "españa",
+   "score": 2
+  },
+  {
+   "title": "TikTok retira contenidos que alientan la inmigración irregular hacia Canarias a petición de la Policía de Senegal",
+   "url": "https://confilegal.com/20261206-tiktok-retira-contenidos-inmigracion-irregular-canarias-senegal/",
+   "source": "Confilegal",
+   "date": "2026-12-06T04:42:00Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 2
+  },
+  {
+   "title": "El PSOE se inclina por aplazar la sucesión de Pedro Sánchez hasta después de las elecciones de mayo de 2027",
+   "url": "https://confilegal.com/20261206-psoe-sucesion-pedro-sanchez-elecciones-mayo-2027/",
+   "source": "Confilegal",
+   "date": "2026-12-06T04:41:00Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 2
+  },
+  {
+   "title": "Opinión | El ultimo pasante: Seniorizar o cómo evitar que la inteligencia artificial devore a la abogacía",
+   "url": "https://confilegal.com/20261206-inteligencia-artificial-formacion-jovenes-abogados/",
+   "source": "Confilegal",
+   "date": "2026-12-06T04:40:00Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 4
+  },
+  {
+   "title": "Opinión | La función de la Constitución",
+   "url": "https://confilegal.com/20261206-la-funcion-de-la-constitucion/",
+   "source": "Confilegal",
+   "date": "2026-12-06T04:40:00Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 2
+  },
+  {
+   "title": "El TSXG sentencia que Dixardín debe repartir más de 30.000 euros entre su plantilla por los beneficios del 2024",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNc0V3WUxXc1VYSHFlaHA5TXlGZllRaDZvY3RUY1lRdVgwdGt1eWMwRWVQM3NJQTR6c0Rwa1Nlb0ZRR1BJcWhEd3k4bnVzUnlRbjNYU2p5cjhiOU5QTWozaDJKbFg2aEd0UjIxNWFvdGFOTGsxcVYxU2ZkU3l4MngtTkFSZ2xqMnQ1cmxyYTFteGRiMmVOWm9TY1hKc2hnWURHRkJISXM0RzF5YmdyMkZKRGQ3VVktSndHXzVSSzMyWUMyU2x2ZzFicTlfRjFGRWM5czZPbGVpTUdvdFpzQUh6X3FOV3Y1eGhESjZxQUNheGdkOWhpbW5CdXpzenI1TTl4VU5IN1RJVk3SAYgCQVVfeXFMTXNFd1lMV3NVWEhxZWhwOU15RmZZUWg2b2N0VGNZUXVYMHRrdXljMEVlUDNzSUE0enNEcGtTZW9GUUdQSXFoRHd5OG51c1J5UW4zWFNqeXI4YjlOUE1qM2gySmxYNmhHdFIyMTVhb3RhTkxrMXFWMVNmZFN5eDJ4LU5BUmdsajJ0NXJscmExbXhkYjJlTlpvU2NYSnNoZ1lER0ZCSElzNEcxeWJncjJGSkRkN1VZLUp3R181UkszMllDMlNsdmcxYnE5X0YxRkVjOXM2T2xlaU1Hb3Rac0FIel9xTld2NXhoREo2cUFDYXhnZDloaW1uQnV6c3pyNU05eFVOSDdUSVZN?oc=5",
+   "source": "La Voz de Galicia",
+   "date": "2026-12-06T04:05:00Z",
+   "area": "general",
+   "scope": "galicia",
+   "score": 11
+  },
+  {
+   "title": "Una celadora pierde su pensión de incapacidad porque al TSXG no le queda claro de qué trabaja",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeXpCTUFkVFNvQndrNG9xOWF4N3RVVmNpUGtReUhabmR2QmROQUpHVTYtMGdkZC1CLTlJb2lueDVUSDFYeWhpT1pwakRsY3U2NWliX0NSZmZnakdldlhXb3Jwb2pSQ0hMZUlGa0V1T1l2SWxGTEJ5NTYyQnp6cHBQRkd2MFY1T2RYLXl2N1VJNnJYSmpLNi02a2otUU8zdllWMDNCdndlN3p1Rmlya3JYNUFRbko5LUJwZ1FlZTllOW9rcTItbVQxcExDMGNKcWpPOFNTeUFuSE5JUQ?oc=5",
+   "source": "La Voz de Galicia",
+   "date": "2026-12-06T04:01:29Z",
+   "area": "laboral",
+   "scope": "galicia",
+   "score": 8
+  },
+  {
+   "title": "Vicente Magro publica «¿Qué harías el último día de tu vida?», una novela sobre el fin del planeta en la que aparecen sus compañeros del Supremo",
+   "url": "https://confilegal.com/20261206-vicente-magro-novela-que-harias-ultimo-dia-de-tu-vida/",
+   "source": "Confilegal",
+   "date": "2026-12-05T23:45:00Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 2
+  },
+  {
+   "title": "El Juzgado de Lugo y Cruz Roja preparan la séptima campaña solidaria para atender a bebés de familias vulnerables",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWXFXcjhERV9xM0RFNDYxdWxRMkpRSmNxRURfdlZhQ3dyQjJJUVdGYksxT0pOSUtEU09sRnNPZlVHYm5VWjRrbk9NdGNZUmk5YVIxSk5GdUdabmc4V2dwZ2Q1dXk2MWFJUk9iTlU1aVpGTTdzNEwwNFZJeVBYaHVGWWNvTHJVS1BqS1hmeTdOOFdkZk1tUWxRWkdsdXl5TWg0VXU0cXh1VW53UGZUUEkyTE5lLWlSeC1BUV8wakpuMlZ5dVBfc1U0MkZ2TFZaOHRvM3R6anEzYkxZenF4eUhTOW1n?oc=5",
+   "source": "LugoXa",
+   "date": "2026-12-05T11:12:01Z",
+   "area": "civil",
+   "scope": "galicia",
+   "score": 8
+  },
   {
    "title": "Cáceres acogerá unas jornadas sobre la respuesta judicial y sanitaria a la violencia vicaria",
    "url": "https://www.lawyerpress.com/2026/12/05/caceres-acogera-unas-jornadas-sobre-la-respuesta-judicial-y-sanitaria-a-la-violencia-vicaria/",
@@ -1215,141 +1350,6 @@
    "area": "general",
    "scope": "españa",
    "score": 1
-  },
-  {
-   "title": "El Constitucional mantiene la suspensión de la ley que habilita a la Comunidad de Madrid para ejercer la acción popular",
-   "url": "https://www.legaltoday.com/practica-juridica/derecho-publico/derecho-constitucional/el-constitucional-mantiene-la-suspension-de-la-ley-que-habilita-a-la-comunidad-de-madrid-para-ejercer-la-accion-popular-2026-12-02/",
-   "source": "Legal Today",
-   "date": "2026-12-02T08:28:04Z",
-   "area": "laboral",
-   "scope": "españa",
-   "score": 7
-  },
-  {
-   "title": "Un hombre será juzgado este viernes en la Audiencia de Lugo por intentar matar a su compañero de casa con un cuchillo de cocina",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOWXphdGl1VW1YTHJUR3dXS2o5Y1hhem04bDE5LXZ3ZUZ3VlQ0Z3hJdjZjZVltYzFyUk92T2I4WHNUWnlhMWVnbzJVVHpjUGRhX0JyMXJvN01lX1VXeTlMbEx1bTVRVXBiTk1lZVNKTG51VHFjY1oyajFoajg4WXU5eUNKQVRjcXpDaG5Nam5xSkJOVUg1TlNFSkNsa3VEbUtCRXdIN2xCMmpHOXRUdW9Wd3l3QzJrMjk5NmNGOTd1NG5QeUx1clIwdzdSclpuUHFUYU9rSmdhd19uNkVtLW15enRnWW5UTU1TM0lJeVlvamJPMTIwbGVXSnkyWdIBgAJBVV95cUxOM0d4Rzl2NGhXSW9weXY1YXpLdlY5WnBkVmF2bVN2ZDJqUWFXOVh5MW1iUi1lU0Z0WjBXRnpUTzhoLS10VVR5TGs0aGJfNWw4ZVJ4alAzV1FRYWRncWxMNTZLekR0QmY1SWpGOS1ONjlKY1VBS01hQWRfR2dXZlFYNEFwZEptRUh0OTJnYnFZbmxWVXFsU3Nqam5LRHJ0UUl4ZU5GT0lOYUZzS0dMOVBnb1BMeVVnWTFrUEZ1NHRUdXFEMHVvUjNjOUpIaC1IN2F6aVhvS0xUZDI0RkJndC1pNERMdVdyajBvWGE4TzJaR2dBZVhNcmNuVXpEVmRnekZr?oc=5",
-   "source": "COPE",
-   "date": "2026-12-02T07:50:19Z",
-   "area": "general",
-   "scope": "galicia",
-   "score": 8
-  },
-  {
-   "title": "Aranzadi LA LEY Exprés: Muchas novedades normativas en temas laborales, fiscales y de energía",
-   "url": "https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/aranzadi-la-ley-expres-muchas-novedades-normativas-en-temas-laborales-fiscales-y-de-energia-2026-12-02/",
-   "source": "Legal Today",
-   "date": "2026-12-02T07:02:00Z",
-   "area": "tributario",
-   "scope": "españa",
-   "score": 1
-  },
-  {
-   "title": "«El asesor jurídico-laboral debe ayudar con eficacia a su cliente en un escenario de constantes cambios normativos, tecnológicos y sociales»",
-   "url": "https://www.legaltoday.com/actualidad-juridica/entrevistas/el-asesor-juridico-laboral-debe-ayudar-con-eficacia-a-su-cliente-en-un-escenario-de-constantes-cambios-normativos-tecnologicos-y-sociales-2026-12-02/",
-   "source": "Legal Today",
-   "date": "2026-12-02T06:50:00Z",
-   "area": "laboral",
-   "scope": "españa",
-   "score": 1
-  },
-  {
-   "title": "Casa nido tras el divorcio: por qué la custodia compartida no significa que los hijos deban quedarse siempre en la misma vivienda",
-   "url": "https://www.legaltoday.com/practica-juridica/derecho-civil/casa-nido-tras-el-divorcio-por-que-la-custodia-compartida-no-significa-que-los-hijos-deban-quedarse-siempre-en-la-misma-vivienda-2026-12-02/",
-   "source": "Legal Today",
-   "date": "2026-12-02T06:41:00Z",
-   "area": "civil",
-   "scope": "españa",
-   "score": 1
-  },
-  {
-   "title": "La transparencia como principio general del ordenamiento",
-   "url": "https://www.legaltoday.com/opinion/articulos-de-opinion/la-transparencia-como-principio-general-del-ordenamiento-2026-12-02/",
-   "source": "Legal Today",
-   "date": "2026-12-02T06:35:00Z",
-   "area": "general",
-   "scope": "españa",
-   "score": 1
-  },
-  {
-   "title": "Ignacio Nägele García de Fuentes, nuevo socio de ‘corporate real estate’ de Andersen",
-   "url": "https://www.economistjurist.es/actualidad-juridica/actualidad-de-los-despachos/ignacio-nagele-garcia-de-fuentes-nuevo-socio-de-corporate-real-estate-de-andersen/",
-   "source": "Economist & Jurist",
-   "date": "2026-12-02T06:00:41Z",
-   "area": "general",
-   "scope": "españa",
-   "score": -3
-  },
-  {
-   "title": "BNR 14/2026: La TGSS aclara las novedades de cotización y afiliación tras los diversos cambios normativos",
-   "url": "https://www.iberley.es/noticias/bnr-14-2026-la-tgss-aclara-las-novedades-cotizacion-afiliacion-los-diversos-cambios-normativos-37340",
-   "source": "Iberley",
-   "date": "2026-12-02T00:00:00Z",
-   "area": "general",
-   "scope": "españa",
-   "score": 2
-  },
-  {
-   "title": "El TC corrige al Supremo por cerrar un litigio sobre una concesión",
-   "url": "https://www.iberley.es/noticias/el-tc-corrige-supremo-cerrar-un-litigio-una-concesion-37324",
-   "source": "Iberley",
-   "date": "2026-12-02T00:00:00Z",
-   "area": "general",
-   "scope": "españa",
-   "score": 2
-  },
-  {
-   "title": "El TC mantiene suspendida la ley madrileña de acción popular contra determinados delitos",
-   "url": "https://www.iberley.es/noticias/el-tc-mantiene-suspendida-ley-madrilena-accion-popular-determinados-delitos-37325",
-   "source": "Iberley",
-   "date": "2026-12-02T00:00:00Z",
-   "area": "penal",
-   "scope": "españa",
-   "score": 2
-  },
-  {
-   "title": "El TEAC aclara la imputación en Sociedades de la indemnización del Estado por el IVMDH",
-   "url": "https://www.iberley.es/noticias/el-teac-aclara-imputacion-sociedades-indemnizacion-estado-ivmdh-37308",
-   "source": "Iberley",
-   "date": "2026-12-02T00:00:00Z",
-   "area": "mercantil",
-   "scope": "españa",
-   "score": 2
-  },
-  {
-   "title": "La DGT aclara que el cobro por enriquecimiento injusto de servicios públicos está sujeto a IVA",
-   "url": "https://www.iberley.es/noticias/la-dgt-aclara-que-cobro-enriquecimiento-injusto-servicios-publicos-esta-sujeto-iva-37216",
-   "source": "Iberley",
-   "date": "2026-12-02T00:00:00Z",
-   "area": "tributario",
-   "scope": "españa",
-   "score": 2
-  },
-  {
-   "title": "Pago único del desempleo: inversión real y prueba del fraude",
-   "url": "https://www.iberley.es/noticias/pago-unico-desempleo-inversion-real-prueba-fraude-37317",
-   "source": "Iberley",
-   "date": "2026-12-02T00:00:00Z",
-   "area": "penal",
-   "scope": "españa",
-   "score": 2
-  },
-  {
-   "title": "Para el TS sustituir al huelguista por una compañera en descanso vulnera el derecho a huelga",
-   "url": "https://www.iberley.es/noticias/para-ts-sustituir-huelguista-una-companera-descanso-vulnera-derecho-huelga-37319",
-   "source": "Iberley",
-   "date": "2026-12-02T00:00:00Z",
-   "area": "general",
-   "scope": "españa",
-   "score": 2
-  },
-  {
-   "title": "Ence defiende que el TC confirma la doctrina del TS \"que avala la validez de la prórroga\" en la ría de Pontevedra",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRllnQzUwZ1p3b2hkM3EtbkhLdFhweU5XQmxMY2NfMU9IVF9GN0xSN1lKMzRvNXJDMFJOMGRicUN5SnR3dzBobk1WR1pyMThSeUhZS1V5dE9laTk2TU5OTFhPVUF0ZU1kQ0ZKa3RRTUFUU3BpYi1JVmNfRi04OV9vT3dLZ0Z0VlgzQng3Vl9WV2FfV0lBU2d0RERfa0FIWTZuNE1OaDlud0I4T0hIMGpBQzBCTnhfUl8xUnY3ZlBiYVRTSUlDRFAtSFRmc0Q1SzdHWUJteGVVR3NZM216OFhV?oc=5",
-   "source": "Europa Press",
-   "date": "2026-12-01T17:48:30Z",
-   "area": "general",
-   "scope": "galicia",
-   "score": 7
   }
  ]
 }

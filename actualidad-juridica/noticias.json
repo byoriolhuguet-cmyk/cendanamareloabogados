@@ -7,6 +7,186 @@
  "description": "Noticias jurídicas de Galicia y España seleccionadas cada mañana. Cada entrada enlaza a su fuente original.",
  "items": [
   {
+   "id": "https://www.economistjurist.es/articulos-juridicos-destacados/seguro-que-esta-claro-que-significar-consignar-el-salario-en-las-ofertas-de-empleo/",
+   "url": "https://www.economistjurist.es/articulos-juridicos-destacados/seguro-que-esta-claro-que-significar-consignar-el-salario-en-las-ofertas-de-empleo/",
+   "title": "¿Seguro que está claro qué significar consignar el salario en las ofertas de empleo?",
+   "date_published": "2026-12-06T07:00:42Z",
+   "tags": [
+    "Laboral",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.economistjurist.es/actualidad-juridica/actualidad-de-los-despachos/becquer-abogados-refuerza-su-posicionamiento-en-sevilla-con-una-nueva-sede-estrategica-junto-a-palmas-altas/",
+   "url": "https://www.economistjurist.es/actualidad-juridica/actualidad-de-los-despachos/becquer-abogados-refuerza-su-posicionamiento-en-sevilla-con-una-nueva-sede-estrategica-junto-a-palmas-altas/",
+   "title": "Bécquer Abogados refuerza su posicionamiento en Sevilla con una nueva sede estratégica junto a Palmas Altas",
+   "date_published": "2026-12-06T07:00:42Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/presto-su-cuenta-bancaria-para-recibir-2-619-euros-quince-meses-de-carcel/",
+   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/presto-su-cuenta-bancaria-para-recibir-2-619-euros-quince-meses-de-carcel/",
+   "title": "Prestó su cuenta bancaria para recibir 2.619 euros: quince meses de cárcel",
+   "date_published": "2026-12-06T07:00:33Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/perdio-pareja-casa-y-empleo-tras-una-ruptura-sin-boda-la-justicia-le-da-un-ano-en-la-vivienda-de-su-ex/",
+   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/perdio-pareja-casa-y-empleo-tras-una-ruptura-sin-boda-la-justicia-le-da-un-ano-en-la-vivienda-de-su-ex/",
+   "title": "Perdió pareja, casa y empleo tras una ruptura sin boda: la Justicia le da un año en la vivienda de su ex",
+   "date_published": "2026-12-06T07:00:06Z",
+   "tags": [
+    "Civil",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://confilegal.com/20261206-tsj-pais-vasco-incomparecencia-abogada-apagon-electrico/",
+   "url": "https://confilegal.com/20261206-tsj-pais-vasco-incomparecencia-abogada-apagon-electrico/",
+   "title": "El TSJ del País Vasco ordena repetir un juicio por incapacidad permanente archivado el día del gran apagón",
+   "date_published": "2026-12-06T04:45:00Z",
+   "tags": [
+    "Tributario",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261206-condena-asesinato-alevosia-discapacidad-alcobendas/",
+   "url": "https://confilegal.com/20261206-condena-asesinato-alevosia-discapacidad-alcobendas/",
+   "title": "Condenados a 15 años de cárcel dos hombres por asesinar a patadas a una persona con discapacidad en Alcobendas",
+   "date_published": "2026-12-06T04:44:00Z",
+   "tags": [
+    "Penal",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261206-bufete-osuna-blue-raibon-boutique-compliance/",
+   "url": "https://confilegal.com/20261206-bufete-osuna-blue-raibon-boutique-compliance/",
+   "title": "Bufete Osuna lanza Blue Raibon, una boutique de Compliance para detectar riesgos empresariales antes de que lleguen a los tribunales",
+   "date_published": "2026-12-06T04:43:00Z",
+   "tags": [
+    "Penal",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261206-tiktok-retira-contenidos-inmigracion-irregular-canarias-senegal/",
+   "url": "https://confilegal.com/20261206-tiktok-retira-contenidos-inmigracion-irregular-canarias-senegal/",
+   "title": "TikTok retira contenidos que alientan la inmigración irregular hacia Canarias a petición de la Policía de Senegal",
+   "date_published": "2026-12-06T04:42:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261206-psoe-sucesion-pedro-sanchez-elecciones-mayo-2027/",
+   "url": "https://confilegal.com/20261206-psoe-sucesion-pedro-sanchez-elecciones-mayo-2027/",
+   "title": "El PSOE se inclina por aplazar la sucesión de Pedro Sánchez hasta después de las elecciones de mayo de 2027",
+   "date_published": "2026-12-06T04:41:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261206-inteligencia-artificial-formacion-jovenes-abogados/",
+   "url": "https://confilegal.com/20261206-inteligencia-artificial-formacion-jovenes-abogados/",
+   "title": "Opinión | El ultimo pasante: Seniorizar o cómo evitar que la inteligencia artificial devore a la abogacía",
+   "date_published": "2026-12-06T04:40:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 4
+  },
+  {
+   "id": "https://confilegal.com/20261206-la-funcion-de-la-constitucion/",
+   "url": "https://confilegal.com/20261206-la-funcion-de-la-constitucion/",
+   "title": "Opinión | La función de la Constitución",
+   "date_published": "2026-12-06T04:40:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNc0V3WUxXc1VYSHFlaHA5TXlGZllRaDZvY3RUY1lRdVgwdGt1eWMwRWVQM3NJQTR6c0Rwa1Nlb0ZRR1BJcWhEd3k4bnVzUnlRbjNYU2p5cjhiOU5QTWozaDJKbFg2aEd0UjIxNWFvdGFOTGsxcVYxU2ZkU3l4MngtTkFSZ2xqMnQ1cmxyYTFteGRiMmVOWm9TY1hKc2hnWURHRkJISXM0RzF5YmdyMkZKRGQ3VVktSndHXzVSSzMyWUMyU2x2ZzFicTlfRjFGRWM5czZPbGVpTUdvdFpzQUh6X3FOV3Y1eGhESjZxQUNheGdkOWhpbW5CdXpzenI1TTl4VU5IN1RJVk3SAYgCQVVfeXFMTXNFd1lMV3NVWEhxZWhwOU15RmZZUWg2b2N0VGNZUXVYMHRrdXljMEVlUDNzSUE0enNEcGtTZW9GUUdQSXFoRHd5OG51c1J5UW4zWFNqeXI4YjlOUE1qM2gySmxYNmhHdFIyMTVhb3RhTkxrMXFWMVNmZFN5eDJ4LU5BUmdsajJ0NXJscmExbXhkYjJlTlpvU2NYSnNoZ1lER0ZCSElzNEcxeWJncjJGSkRkN1VZLUp3R181UkszMllDMlNsdmcxYnE5X0YxRkVjOXM2T2xlaU1Hb3Rac0FIel9xTld2NXhoREo2cUFDYXhnZDloaW1uQnV6c3pyNU05eFVOSDdUSVZN?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNc0V3WUxXc1VYSHFlaHA5TXlGZllRaDZvY3RUY1lRdVgwdGt1eWMwRWVQM3NJQTR6c0Rwa1Nlb0ZRR1BJcWhEd3k4bnVzUnlRbjNYU2p5cjhiOU5QTWozaDJKbFg2aEd0UjIxNWFvdGFOTGsxcVYxU2ZkU3l4MngtTkFSZ2xqMnQ1cmxyYTFteGRiMmVOWm9TY1hKc2hnWURHRkJISXM0RzF5YmdyMkZKRGQ3VVktSndHXzVSSzMyWUMyU2x2ZzFicTlfRjFGRWM5czZPbGVpTUdvdFpzQUh6X3FOV3Y1eGhESjZxQUNheGdkOWhpbW5CdXpzenI1TTl4VU5IN1RJVk3SAYgCQVVfeXFMTXNFd1lMV3NVWEhxZWhwOU15RmZZUWg2b2N0VGNZUXVYMHRrdXljMEVlUDNzSUE0enNEcGtTZW9GUUdQSXFoRHd5OG51c1J5UW4zWFNqeXI4YjlOUE1qM2gySmxYNmhHdFIyMTVhb3RhTkxrMXFWMVNmZFN5eDJ4LU5BUmdsajJ0NXJscmExbXhkYjJlTlpvU2NYSnNoZ1lER0ZCSElzNEcxeWJncjJGSkRkN1VZLUp3R181UkszMllDMlNsdmcxYnE5X0YxRkVjOXM2T2xlaU1Hb3Rac0FIel9xTld2NXhoREo2cUFDYXhnZDloaW1uQnV6c3pyNU05eFVOSDdUSVZN?oc=5",
+   "title": "El TSXG sentencia que Dixardín debe repartir más de 30.000 euros entre su plantilla por los beneficios del 2024",
+   "date_published": "2026-12-06T04:05:00Z",
+   "tags": [
+    "General",
+    "galicia"
+   ],
+   "_fuente": "La Voz de Galicia",
+   "_importancia": 11
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeXpCTUFkVFNvQndrNG9xOWF4N3RVVmNpUGtReUhabmR2QmROQUpHVTYtMGdkZC1CLTlJb2lueDVUSDFYeWhpT1pwakRsY3U2NWliX0NSZmZnakdldlhXb3Jwb2pSQ0hMZUlGa0V1T1l2SWxGTEJ5NTYyQnp6cHBQRkd2MFY1T2RYLXl2N1VJNnJYSmpLNi02a2otUU8zdllWMDNCdndlN3p1Rmlya3JYNUFRbko5LUJwZ1FlZTllOW9rcTItbVQxcExDMGNKcWpPOFNTeUFuSE5JUQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeXpCTUFkVFNvQndrNG9xOWF4N3RVVmNpUGtReUhabmR2QmROQUpHVTYtMGdkZC1CLTlJb2lueDVUSDFYeWhpT1pwakRsY3U2NWliX0NSZmZnakdldlhXb3Jwb2pSQ0hMZUlGa0V1T1l2SWxGTEJ5NTYyQnp6cHBQRkd2MFY1T2RYLXl2N1VJNnJYSmpLNi02a2otUU8zdllWMDNCdndlN3p1Rmlya3JYNUFRbko5LUJwZ1FlZTllOW9rcTItbVQxcExDMGNKcWpPOFNTeUFuSE5JUQ?oc=5",
+   "title": "Una celadora pierde su pensión de incapacidad porque al TSXG no le queda claro de qué trabaja",
+   "date_published": "2026-12-06T04:01:29Z",
+   "tags": [
+    "Laboral",
+    "galicia"
+   ],
+   "_fuente": "La Voz de Galicia",
+   "_importancia": 8
+  },
+  {
+   "id": "https://confilegal.com/20261206-vicente-magro-novela-que-harias-ultimo-dia-de-tu-vida/",
+   "url": "https://confilegal.com/20261206-vicente-magro-novela-que-harias-ultimo-dia-de-tu-vida/",
+   "title": "Vicente Magro publica «¿Qué harías el último día de tu vida?», una novela sobre el fin del planeta en la que aparecen sus compañeros del Supremo",
+   "date_published": "2026-12-05T23:45:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWXFXcjhERV9xM0RFNDYxdWxRMkpRSmNxRURfdlZhQ3dyQjJJUVdGYksxT0pOSUtEU09sRnNPZlVHYm5VWjRrbk9NdGNZUmk5YVIxSk5GdUdabmc4V2dwZ2Q1dXk2MWFJUk9iTlU1aVpGTTdzNEwwNFZJeVBYaHVGWWNvTHJVS1BqS1hmeTdOOFdkZk1tUWxRWkdsdXl5TWg0VXU0cXh1VW53UGZUUEkyTE5lLWlSeC1BUV8wakpuMlZ5dVBfc1U0MkZ2TFZaOHRvM3R6anEzYkxZenF4eUhTOW1n?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWXFXcjhERV9xM0RFNDYxdWxRMkpRSmNxRURfdlZhQ3dyQjJJUVdGYksxT0pOSUtEU09sRnNPZlVHYm5VWjRrbk9NdGNZUmk5YVIxSk5GdUdabmc4V2dwZ2Q1dXk2MWFJUk9iTlU1aVpGTTdzNEwwNFZJeVBYaHVGWWNvTHJVS1BqS1hmeTdOOFdkZk1tUWxRWkdsdXl5TWg0VXU0cXh1VW53UGZUUEkyTE5lLWlSeC1BUV8wakpuMlZ5dVBfc1U0MkZ2TFZaOHRvM3R6anEzYkxZenF4eUhTOW1n?oc=5",
+   "title": "El Juzgado de Lugo y Cruz Roja preparan la séptima campaña solidaria para atender a bebés de familias vulnerables",
+   "date_published": "2026-12-05T11:12:01Z",
+   "tags": [
+    "Civil",
+    "galicia"
+   ],
+   "_fuente": "LugoXa",
+   "_importancia": 8
+  },
+  {
    "id": "https://www.lawyerpress.com/2026/12/05/caceres-acogera-unas-jornadas-sobre-la-respuesta-judicial-y-sanitaria-a-la-violencia-vicaria/",
    "url": "https://www.lawyerpress.com/2026/12/05/caceres-acogera-unas-jornadas-sobre-la-respuesta-judicial-y-sanitaria-a-la-violencia-vicaria/",
    "title": "Cáceres acogerá unas jornadas sobre la respuesta judicial y sanitaria a la violencia vicaria",
@@ -545,186 +725,6 @@
    ],
    "_fuente": "Confilegal",
    "_importancia": -2
-  },
-  {
-   "id": "https://confilegal.com/20261204-consecuencias-procesales-salida-pedro-sanchez-poder/",
-   "url": "https://confilegal.com/20261204-consecuencias-procesales-salida-pedro-sanchez-poder/",
-   "title": "Opinión | Pedro Sánchez: de la Moncloa al Consejo de Estado; cuando termina el poder político, pero no el proceso penal",
-   "date_published": "2026-12-04T04:40:00Z",
-   "tags": [
-    "Penal",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://confilegal.com/20261204-negociacion-pp-vox-nuevo-gobierno-espana/",
-   "url": "https://confilegal.com/20261204-negociacion-pp-vox-nuevo-gobierno-espana/",
-   "title": "Opinión | Cómo será la negociación para conformar el nuevo Gobierno de España",
-   "date_published": "2026-12-04T04:39:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://confilegal.com/20261204-financiacion-cdti-innovacion-empresarial-ventajas/",
-   "url": "https://confilegal.com/20261204-financiacion-cdti-innovacion-empresarial-ventajas/",
-   "title": "Opinión | El CDTI, antes que el banco: por qué debería ser la primera puerta para financiar la innovación",
-   "date_published": "2026-12-04T04:39:00Z",
-   "tags": [
-    "Civil",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://www.iberley.es/noticias/hacienda-actualiza-formulario-035-varios-modelos-tributarios-37343",
-   "url": "https://www.iberley.es/noticias/hacienda-actualiza-formulario-035-varios-modelos-tributarios-37343",
-   "title": "Hacienda actualiza el formulario 035 y varios modelos tributarios",
-   "date_published": "2026-12-04T00:00:00Z",
-   "tags": [
-    "Tributario",
-    "españa"
-   ],
-   "_fuente": "Iberley",
-   "_importancia": 5
-  },
-  {
-   "id": "https://www.iberley.es/noticias/una-auditoria-no-retrasa-prescripcion-si-empresa-conocia-falta-37314",
-   "url": "https://www.iberley.es/noticias/una-auditoria-no-retrasa-prescripcion-si-empresa-conocia-falta-37314",
-   "title": "Una auditoría no retrasa la prescripción si la empresa conocía la falta",
-   "date_published": "2026-12-04T00:00:00Z",
-   "tags": [
-    "Mercantil",
-    "españa"
-   ],
-   "_fuente": "Iberley",
-   "_importancia": 2
-  },
-  {
-   "id": "https://www.iberley.es/noticias/el-cgpj-amplia-reduccion-jornada-los-jueces-37341",
-   "url": "https://www.iberley.es/noticias/el-cgpj-amplia-reduccion-jornada-los-jueces-37341",
-   "title": "El CGPJ amplía la reducción de jornada de los jueces",
-   "date_published": "2026-12-04T00:00:00Z",
-   "tags": [
-    "Laboral",
-    "españa"
-   ],
-   "_fuente": "Iberley",
-   "_importancia": 4
-  },
-  {
-   "id": "https://www.iberley.es/noticias/no-dar-ocupacion-reclamar-puede-vulnerar-indemnidad-37330",
-   "url": "https://www.iberley.es/noticias/no-dar-ocupacion-reclamar-puede-vulnerar-indemnidad-37330",
-   "title": "No dar ocupación tras reclamar puede vulnerar la indemnidad",
-   "date_published": "2026-12-04T00:00:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Iberley",
-   "_importancia": 2
-  },
-  {
-   "id": "https://www.iberley.es/noticias/la-ue-prorroga-2030-los-mecanismos-inversion-sujeto-pasivo-reaccion-rapida-iva-37334",
-   "url": "https://www.iberley.es/noticias/la-ue-prorroga-2030-los-mecanismos-inversion-sujeto-pasivo-reaccion-rapida-iva-37334",
-   "title": "La UE prorroga hasta 2030 los mecanismos de inversión del sujeto pasivo y de reacción rápida del IVA",
-   "date_published": "2026-12-04T00:00:00Z",
-   "tags": [
-    "Tributario",
-    "españa"
-   ],
-   "_fuente": "Iberley",
-   "_importancia": 2
-  },
-  {
-   "id": "https://www.iberley.es/noticias/el-supremo-obliga-cambiar-colegio-trasladar-despacho-37346",
-   "url": "https://www.iberley.es/noticias/el-supremo-obliga-cambiar-colegio-trasladar-despacho-37346",
-   "title": "El Supremo obliga a cambiar de colegio al trasladar el despacho",
-   "date_published": "2026-12-04T00:00:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Iberley",
-   "_importancia": 2
-  },
-  {
-   "id": "https://www.iberley.es/noticias/-cuando-puede-una-poliza-excluir-los-incendios-causados-fermentacion-37345",
-   "url": "https://www.iberley.es/noticias/-cuando-puede-una-poliza-excluir-los-incendios-causados-fermentacion-37345",
-   "title": "¿Cuándo puede una póliza excluir los incendios causados por fermentación?",
-   "date_published": "2026-12-04T00:00:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Iberley",
-   "_importancia": 2
-  },
-  {
-   "id": "https://confilegal.com/20261204-supremo-anula-segundo-nombramiento-lopez-tomas-cgpj/",
-   "url": "https://confilegal.com/20261204-supremo-anula-segundo-nombramiento-lopez-tomas-cgpj/",
-   "title": "El Supremo anula por segunda vez el nombramiento de López Tomás y acusa al CGPJ de utilizar «retórica burocrática» para justificar su elección",
-   "date_published": "2026-12-03T23:45:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 0
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQejU5MmhrRC03WWQ0NEk3TFlCVjVzYnZiOGtvLURYb25MTzA1X2tlYjdSWXdybU0yWGRjeFhTcjljLXhZcFQ3RDVmSHFjeEFHT3hSOTNDaW9GOFl4TlhmRzhhbzhYd2RDZzRQWVhraXQwY3NPVmxZaUstZUdsVWlYb1l3elpoRW8tSG84bVpUcmVJQjM0ejR5YWNsdVJsTTJGdHlV0gGoAUFVX3lxTFBfNHc1eUN4enV3cEhGOVpoNDM2MnFtd0ItV0RsX0xnel82S2Q2V2hxdmFLV3dteTYtUkd6Vlo4QmFleGFoVGNjdU9CbDRzcVRIQ0EzMEhXMjhyeC1RT1IwYzFIUzJVZWhKakhPZk0xU24wQWNId2dXczQ3eTVLYzZ6RVBfUFJZTVJ3QmRNQVdneTBZb1JORTJJZXY3djM3eUxIaXlDTzVGQQ?oc=5",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQejU5MmhrRC03WWQ0NEk3TFlCVjVzYnZiOGtvLURYb25MTzA1X2tlYjdSWXdybU0yWGRjeFhTcjljLXhZcFQ3RDVmSHFjeEFHT3hSOTNDaW9GOFl4TlhmRzhhbzhYd2RDZzRQWVhraXQwY3NPVmxZaUstZUdsVWlYb1l3elpoRW8tSG84bVpUcmVJQjM0ejR5YWNsdVJsTTJGdHlV0gGoAUFVX3lxTFBfNHc1eUN4enV3cEhGOVpoNDM2MnFtd0ItV0RsX0xnel82S2Q2V2hxdmFLV3dteTYtUkd6Vlo4QmFleGFoVGNjdU9CbDRzcVRIQ0EzMEhXMjhyeC1RT1IwYzFIUzJVZWhKakhPZk0xU24wQWNId2dXczQ3eTVLYzZ6RVBfUFJZTVJ3QmRNQVdneTBZb1JORTJJZXY3djM3eUxIaXlDTzVGQQ?oc=5",
-   "title": "El TSXG confirma la demolición de una vivienda en la playa de Santa Marta",
-   "date_published": "2026-12-03T20:15:23Z",
-   "tags": [
-    "Civil",
-    "galicia"
-   ],
-   "_fuente": "Faro de Vigo",
-   "_importancia": 8
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbEV2RG5MUVBGcnl6UGhKMmZPZkMwcFdCODJRaHI3Q3FTbVE4SV9haGxRZWhrRU9BYmNHYlcxeUJmZVVlY0t3WVg2TVUwRlVpY2o4LXJtU1hWRm5MbVVrbjNPTEhfb3JwRmVDdWxJckJYX0JaaHJyUDNKQzkxNG44TGtEYkRkTDhtOEREMmVaYkpGUURDQmMxOHJidmpHWEhnUS1tSDFycjZ6VjJDUUplMW1HTGVKMU5MUFlHMVFicUQ2X21qeS1Qcnk5TjNSSXpCQllfd3pYYTFnS2dGamfSAeMBQVVfeXFMTWs5cHVmTGFMYXVPeUZLdFBSOW9Bd2RWYVk1TWVRY3pmd2cxZ2xtZ0hxZ1cybG1fLVJOTS1zMG9pV2g3aDlqTDFYeGhLSXNXRzF3WGpZSGJVUEhmUUlhOUNTempFUjR1VWpvVktCMzRFdDY1d0xsRHNwTXBLMk8xeHNRRDJ5Wkw4TWhfOUhkOFFVRjBObkhrY1llekd6Nl93a050bVdkdF9KOGVsdUxycXZDUC1ZSWdUUGIxYVFmTUVJbzE4T2xBNWJxOFM3RzNrbHpJQ0hmc0oxV0JsdDVHeUoySjg?oc=5",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbEV2RG5MUVBGcnl6UGhKMmZPZkMwcFdCODJRaHI3Q3FTbVE4SV9haGxRZWhrRU9BYmNHYlcxeUJmZVVlY0t3WVg2TVUwRlVpY2o4LXJtU1hWRm5MbVVrbjNPTEhfb3JwRmVDdWxJckJYX0JaaHJyUDNKQzkxNG44TGtEYkRkTDhtOEREMmVaYkpGUURDQmMxOHJidmpHWEhnUS1tSDFycjZ6VjJDUUplMW1HTGVKMU5MUFlHMVFicUQ2X21qeS1Qcnk5TjNSSXpCQllfd3pYYTFnS2dGamfSAeMBQVVfeXFMTWs5cHVmTGFMYXVPeUZLdFBSOW9Bd2RWYVk1TWVRY3pmd2cxZ2xtZ0hxZ1cybG1fLVJOTS1zMG9pV2g3aDlqTDFYeGhLSXNXRzF3WGpZSGJVUEhmUUlhOUNTempFUjR1VWpvVktCMzRFdDY1d0xsRHNwTXBLMk8xeHNRRDJ5Wkw4TWhfOUhkOFFVRjBObkhrY1llekd6Nl93a050bVdkdF9KOGVsdUxycXZDUC1ZSWdUUGIxYVFmTUVJbzE4T2xBNWJxOFM3RzNrbHpJQ0hmc0oxV0JsdDVHeUoySjg?oc=5",
-   "title": "El Supremo ordena aclarar si la televisión pública de Galicia contrató irregularmente a cuatro altos directivos",
-   "date_published": "2026-12-03T19:43:02Z",
-   "tags": [
-    "General",
-    "galicia"
-   ],
-   "_fuente": "Diario Público",
-   "_importancia": 8
-  },
-  {
-   "id": "https://confilegal.com/20261203-aina-calvo-imputada-crisis-migratoria-ceuta/",
-   "url": "https://confilegal.com/20261203-aina-calvo-imputada-crisis-migratoria-ceuta/",
-   "title": "María Tardón imputa a la secretaria de Estado de Seguridad por la gestión de la crisis migratoria de Ceuta",
-   "date_published": "2026-12-03T17:51:48Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXhmLWNwYXV6MjloNzBzTlZ4V2lxaHExRlF0UVBxOTA0Tkd2aVpINEFvS2VWSndnMWt3eFQxMmtKcU1yMGlCTV90a2xycmVHR0FBTjMtWnB2Zl9hcXBvSlRYdTY0UEFTamt0anl2ZFRTNGlRV1V3OFgtM1E2eDVoeFJwdkI1SVdrOFZzeml4VXpQQmk0NWZNTXQwcXUzWEw00gGmAUFVX3lxTE5wYmlmOXQyTUJ2emlqNHBxSGRPektJQUN2OThOZzliMkplTjJMNTROVHVIZ2I0TUVBLWdXSGsxY05LU0VVcHhlNkJ0WXcxMFlxNDV1ZVcxdkdmOWJHa0M2NWQzYUpWTUlobzAtNlQ0N0xmbXI4NmpGVWF2V1oxVUFLaWJ5VF9acWtiTTdoeUxWdkpGTTZVS3BvTE1wRGpKSzltdmVNOFE?oc=5",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXhmLWNwYXV6MjloNzBzTlZ4V2lxaHExRlF0UVBxOTA0Tkd2aVpINEFvS2VWSndnMWt3eFQxMmtKcU1yMGlCTV90a2xycmVHR0FBTjMtWnB2Zl9hcXBvSlRYdTY0UEFTamt0anl2ZFRTNGlRV1V3OFgtM1E2eDVoeFJwdkI1SVdrOFZzeml4VXpQQmk0NWZNTXQwcXUzWEw00gGmAUFVX3lxTE5wYmlmOXQyTUJ2emlqNHBxSGRPektJQUN2OThOZzliMkplTjJMNTROVHVIZ2I0TUVBLWdXSGsxY05LU0VVcHhlNkJ0WXcxMFlxNDV1ZVcxdkdmOWJHa0M2NWQzYUpWTUlobzAtNlQ0N0xmbXI4NmpGVWF2V1oxVUFLaWJ5VF9acWtiTTdoeUxWdkpGTTZVS3BvTE1wRGpKSzltdmVNOFE?oc=5",
-   "title": "El TSXG falla que no se vulneró el derecho a la huelga en el Servicio de Digestivo del hospital Álvaro Cunqueiro de Vigo",
-   "date_published": "2026-12-03T17:12:40Z",
-   "tags": [
-    "General",
-    "galicia"
-   ],
-   "_fuente": "Faro de Vigo",
-   "_importancia": 8
   }
  ]
 }
