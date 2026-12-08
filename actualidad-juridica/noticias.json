@@ -7,6 +7,258 @@
  "description": "Noticias jurídicas de Galicia y España seleccionadas cada mañana. Cada entrada enlaza a su fuente original.",
  "items": [
   {
+   "id": "https://www.economistjurist.es/actualidad-juridica/pacto-la-legitima-con-sus-primos-tras-ser-desheredado-y-ahora-cobrara-39-497-euros-mas/",
+   "url": "https://www.economistjurist.es/actualidad-juridica/pacto-la-legitima-con-sus-primos-tras-ser-desheredado-y-ahora-cobrara-39-497-euros-mas/",
+   "title": "Pactó la legítima con sus primos tras ser desheredado y ahora cobrará 39.497 euros más",
+   "date_published": "2026-12-08T15:00:44Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/le-suspendieron-la-prision-por-hurtar-en-zara-pero-tres-delitos-viales-la-obligan-ahora-a-cumplir-la-condena/",
+   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/le-suspendieron-la-prision-por-hurtar-en-zara-pero-tres-delitos-viales-la-obligan-ahora-a-cumplir-la-condena/",
+   "title": "Le suspendieron la prisión por hurtar en Zara, pero tres delitos viales la obligan ahora a cumplir la condena",
+   "date_published": "2026-12-08T15:00:43Z",
+   "tags": [
+    "Penal",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/convirtieron-dos-locales-en-pisos-y-la-junta-voto-no-hacer-nada-pero-un-vecino-en-solitario-tumba-el-acuerdo/",
+   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/convirtieron-dos-locales-en-pisos-y-la-junta-voto-no-hacer-nada-pero-un-vecino-en-solitario-tumba-el-acuerdo/",
+   "title": "Convirtieron dos locales en pisos y la junta votó no hacer nada, pero un vecino en solitario tumba el acuerdo",
+   "date_published": "2026-12-08T15:00:10Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/la-casacion-no-es-un-tercer-juicio-el-ts-cierra-la-puerta-al-condenado-por-captar-a-25-ninos-en-fortnite/",
+   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/la-casacion-no-es-un-tercer-juicio-el-ts-cierra-la-puerta-al-condenado-por-captar-a-25-ninos-en-fortnite/",
+   "title": "La casación no es un tercer juicio: el TS cierra la puerta al condenado por captar a 25 niños en Fortnite",
+   "date_published": "2026-12-08T15:00:07Z",
+   "tags": [
+    "Penal",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://confilegal.com/20261208-muere-bernardo-cremades-pionero-arbitraje-internacional/",
+   "url": "https://confilegal.com/20261208-muere-bernardo-cremades-pionero-arbitraje-internacional/",
+   "title": "Fallece Bernardo M. Cremades, el abogado que trajo el arbitraje internacional a España",
+   "date_published": "2026-12-08T13:02:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/tu-autocaravana-es-tu-casa-ante-la-ley-tres-anos-y-medio-de-prision-por-robar-en-tres/",
+   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/tu-autocaravana-es-tu-casa-ante-la-ley-tres-anos-y-medio-de-prision-por-robar-en-tres/",
+   "title": "Tu autocaravana es tu casa ante la ley: tres años y medio de prisión por robar en tres",
+   "date_published": "2026-12-08T11:00:55Z",
+   "tags": [
+    "Penal",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.economistjurist.es/articulos-juridicos-destacados/derecho-penal/jose-antonio-sires-garcia-socio-director-de-sires-abogados-una-indemnizacion-nunca-puede-compensar-realmente-la-perdida-de-una-persona/",
+   "url": "https://www.economistjurist.es/articulos-juridicos-destacados/derecho-penal/jose-antonio-sires-garcia-socio-director-de-sires-abogados-una-indemnizacion-nunca-puede-compensar-realmente-la-perdida-de-una-persona/",
+   "title": "José Antonio Sires García, socio director de SIRES Abogados: «Una indemnización nunca puede compensar realmente la pérdida de una persona»",
+   "date_published": "2026-12-08T11:00:54Z",
+   "tags": [
+    "Civil",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.economistjurist.es/actualidad-juridica/unas-urnas-delictivas-carentes-de-valor-historico/",
+   "url": "https://www.economistjurist.es/actualidad-juridica/unas-urnas-delictivas-carentes-de-valor-historico/",
+   "title": "Unas urnas delictivas carentes de valor histórico",
+   "date_published": "2026-12-08T11:00:47Z",
+   "tags": [
+    "Tributario",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.economistjurist.es/actualidad-juridica/al-dia/bbva-quiso-tratarlo-como-inversor-porque-tenia-varios-pisos-la-justicia-tumba-su-argumento/",
+   "url": "https://www.economistjurist.es/actualidad-juridica/al-dia/bbva-quiso-tratarlo-como-inversor-porque-tenia-varios-pisos-la-justicia-tumba-su-argumento/",
+   "title": "BBVA quiso tratarlo como inversor porque tenía varios pisos: la Justicia tumba su argumento",
+   "date_published": "2026-12-08T11:00:08Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.lawyerpress.com/2026/12/08/espana-elevo-un-128-el-gasto-judicial-por-habitante-y-el-plazo-estimado-de-los-asuntos-civiles-llego-a-407-dias-segun-el-consejo-de-europa/",
+   "url": "https://www.lawyerpress.com/2026/12/08/espana-elevo-un-128-el-gasto-judicial-por-habitante-y-el-plazo-estimado-de-los-asuntos-civiles-llego-a-407-dias-segun-el-consejo-de-europa/",
+   "title": "España elevó un 12,8 % el gasto judicial por habitante y el plazo estimado de los asuntos civiles llegó a 407 días según el Consejo de Europa",
+   "date_published": "2026-12-08T10:55:54Z",
+   "tags": [
+    "Civil",
+    "españa"
+   ],
+   "_fuente": "Lawyerpress",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/seat-condenada-por-cambiar-de-puesto-a-una-trabajadora-sin-eliminar-el-riesgo-que-la-enfermo/",
+   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/seat-condenada-por-cambiar-de-puesto-a-una-trabajadora-sin-eliminar-el-riesgo-que-la-enfermo/",
+   "title": "SEAT, condenada por cambiar de puesto a una trabajadora sin eliminar el riesgo que la enfermó",
+   "date_published": "2026-12-08T06:00:33Z",
+   "tags": [
+    "Penal",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/perdonaba-intereses-para-vender-moviles-y-seguros-despedido-un-director-de-caixabank/",
+   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/perdonaba-intereses-para-vender-moviles-y-seguros-despedido-un-director-de-caixabank/",
+   "title": "Perdonaba intereses para vender móviles y seguros: despedido un director de CaixaBank",
+   "date_published": "2026-12-08T06:00:20Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://confilegal.com/20261208-berta-alvarez-ciordia-delitos-de-odio-victimas-no-denuncian-2/",
+   "url": "https://confilegal.com/20261208-berta-alvarez-ciordia-delitos-de-odio-victimas-no-denuncian-2/",
+   "title": "Berta Álvarez: «La Abogacía Española quiere contribuir a quitar a las víctimas de odio el miedo a denunciar»",
+   "date_published": "2026-12-08T04:45:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 4
+  },
+  {
+   "id": "https://confilegal.com/20261208-audiencia-madrid-absolucion-abuso-sexual-menor-recuerdos-terapia/",
+   "url": "https://confilegal.com/20261208-audiencia-madrid-absolucion-abuso-sexual-menor-recuerdos-terapia/",
+   "title": "La Audiencia de Madrid absuelve a un acusado de abusar sexualmente de una menor cuyos recuerdos afloraron durante una terapia psicológica",
+   "date_published": "2026-12-08T04:44:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261208-sito-minanco-detenidos-disposicion-judicial-alijo-cocaina-galicia/",
+   "url": "https://confilegal.com/20261208-sito-minanco-detenidos-disposicion-judicial-alijo-cocaina-galicia/",
+   "title": "Sito Miñanco y los otros 13 detenidos por el alijo de cocaína en Galicia pasan este martes a disposición judicial",
+   "date_published": "2026-12-08T04:43:00Z",
+   "tags": [
+    "General",
+    "galicia"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 9
+  },
+  {
+   "id": "https://confilegal.com/20261208-auren-crea-area-inteligencia-artificial-jaime-vinuelas/",
+   "url": "https://confilegal.com/20261208-auren-crea-area-inteligencia-artificial-jaime-vinuelas/",
+   "title": "Auren crea un área de Inteligencia Artificial y ficha a Jaime Viñuelas, procedente de Microsoft, para dirigirla",
+   "date_published": "2026-12-08T04:42:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": -2
+  },
+  {
+   "id": "https://confilegal.com/20261208-nacionalidad-espanola-marroquies-renuncia-fraude-ley/",
+   "url": "https://confilegal.com/20261208-nacionalidad-espanola-marroquies-renuncia-fraude-ley/",
+   "title": "Opinión | Fraude de ley: así se gestó la nacionalización ilegal de marroquíes en España",
+   "date_published": "2026-12-08T04:40:00Z",
+   "tags": [
+    "Penal",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261208-feijoo-estados-unidos-bases-rota-moron-autorizacion-previa/",
+   "url": "https://confilegal.com/20261208-feijoo-estados-unidos-bases-rota-moron-autorizacion-previa/",
+   "title": "Opinión | Cuando Washington llame",
+   "date_published": "2026-12-08T04:40:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261208-dickens-cuento-de-navidad-plagio-pleito-1844/",
+   "url": "https://confilegal.com/20261208-dickens-cuento-de-navidad-plagio-pleito-1844/",
+   "title": "Opinión | CDL: El pleito de Navidad de Charles Dickens ante los tribunales ingleses (I)",
+   "date_published": "2026-12-08T04:40:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPVHIzYVN6cU4wRy1jOUpvTDRLd3JKSFBrdlAzTVdZTG9zZWVQR1dRcUctakttenFlQS16WW1ycllKRWswckJCUXJDYnFpbHRkZEI3eHBDdGkyeXBmbnBYc2d2TlJYQzdJUkQzMElKSndBZ0syR2lPV1NMUG5jaVVkNVRKd2pQOVJQZ3BJYUwweS1kdHRDclBuQjIxdkhKRTZSVmxFWEVDVHg0UzB3dXFkY0FvNktkWFkzNmFRbjg5cVp4NjVEbXRibDFsR3NOaGYwV1dZMWtpaWRWY2huQWR5YkNBWTlFRU96TDV1N1FDai1qbG9TOFkxcWJZQzdjWnJBNXc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPVHIzYVN6cU4wRy1jOUpvTDRLd3JKSFBrdlAzTVdZTG9zZWVQR1dRcUctakttenFlQS16WW1ycllKRWswckJCUXJDYnFpbHRkZEI3eHBDdGkyeXBmbnBYc2d2TlJYQzdJUkQzMElKSndBZ0syR2lPV1NMUG5jaVVkNVRKd2pQOVJQZ3BJYUwweS1kdHRDclBuQjIxdkhKRTZSVmxFWEVDVHg0UzB3dXFkY0FvNktkWFkzNmFRbjg5cVp4NjVEbXRibDFsR3NOaGYwV1dZMWtpaWRWY2huQWR5YkNBWTlFRU96TDV1N1FDai1qbG9TOFkxcWJZQzdjWnJBNXc?oc=5",
+   "title": "El TSXG deniega darle la residencia a un maltratador reincidente que pidió quedarse en Lugo para cuidar a su hijo",
+   "date_published": "2026-12-08T04:03:43Z",
+   "tags": [
+    "General",
+    "galicia"
+   ],
+   "_fuente": "La Voz de Galicia",
+   "_importancia": 8
+  },
+  {
+   "id": "https://confilegal.com/20261208-uco-sanchez-caso-leire-diez-pedraz-supremo-exposicion-razonada/",
+   "url": "https://confilegal.com/20261208-uco-sanchez-caso-leire-diez-pedraz-supremo-exposicion-razonada/",
+   "title": "Pedraz no decidirá hasta 2027 si elevará al Supremo la investigación sobre Sánchez por el ‘caso Leire Díez’",
+   "date_published": "2026-12-07T23:45:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
    "id": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOVG10WDJPeldmU3N2bktvWjN0akt3VjVBekg3eDZva0hTcjFKNktmN1RWRENqNGRfNWlCQURaclVVR0YzQ1ZnRGIxcTUwYmdIdnZMakhSQWVNWE9oNFVwRkNGZXROTmR5YWlFc1N6Ry1aV3UtT1R1Z0dfcGRWamRldUkyWTlURGhTLVppUkprRlJFRElpQnkzMjdjU3pBU29MbHBURTNlc3JHMFRlRDdOcHpzZ2hvejRpM3NieDBkbW5GYXpVT2ZqVFRZYS0tU0JreDh0aU1BenpRdmVrbGtidFdHb2YwdEVWdGZEVmFwWll2aDg?oc=5",
    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOVG10WDJPeldmU3N2bktvWjN0akt3VjVBekg3eDZva0hTcjFKNktmN1RWRENqNGRfNWlCQURaclVVR0YzQ1ZnRGIxcTUwYmdIdnZMakhSQWVNWE9oNFVwRkNGZXROTmR5YWlFc1N6Ry1aV3UtT1R1Z0dfcGRWamRldUkyWTlURGhTLVppUkprRlJFRElpQnkzMjdjU3pBU29MbHBURTNlc3JHMFRlRDdOcHpzZ2hvejRpM3NieDBkbW5GYXpVT2ZqVFRZYS0tU0JreDh0aU1BenpRdmVrbGtidFdHb2YwdEVWdGZEVmFwWll2aDg?oc=5",
    "title": "El TSXG confirma la condena al Concello de Cabana a pagarle 11.942 euros a un auxiliar de Policía Local",
@@ -184,6 +436,18 @@
     "galicia"
    ],
    "_fuente": "Telecinco",
+   "_importancia": 4
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbm1iOWdocThSdUFhUktuSlV0N016cEZkSE53UVBwNXo2R0VDaFJPUEd5V3VYemcxOV8tSFlqeDRGREE5ZVBsZGpUV2J0T0FvZWd5cEhrTkdJMDdmd0llTTVRcE04OXdCd0treWVlTGxmcDJVTVYtbF9paDZmZXZxdEVJdWV6QWhzdGtveTRabzZDR3VLVVoyV0RyM21Bd3A4dFRObVJ1dU5mcWRheFR1TWdHS2tMbi1RTG1YN9IBwgFBVV95cUxONldFSUdrR0ZuX2I3SlY1STBOZmdUWkp0b3RZaVh6WUU0Tk1Sa2NST1lFUi11dFkwS2xKSlJQRE5TQUFqX2owMzc4VFpVRWcxUHVmYl9XVmpkb1VDc19aY0hWR05XYU1MOWVldGlDTkFFWmtYZW9RZU5ITmxXZm5iMVpSNUNhWTZxd2tZQ0k0TGdONVdEMTFtN2l3MmdkNkRpLS0tYXdpZ0d3eElveU1sVnRTVzZMSWFCQU5feEprUGVWUQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbm1iOWdocThSdUFhUktuSlV0N016cEZkSE53UVBwNXo2R0VDaFJPUEd5V3VYemcxOV8tSFlqeDRGREE5ZVBsZGpUV2J0T0FvZWd5cEhrTkdJMDdmd0llTTVRcE04OXdCd0treWVlTGxmcDJVTVYtbF9paDZmZXZxdEVJdWV6QWhzdGtveTRabzZDR3VLVVoyV0RyM21Bd3A4dFRObVJ1dU5mcWRheFR1TWdHS2tMbi1RTG1YN9IBwgFBVV95cUxONldFSUdrR0ZuX2I3SlY1STBOZmdUWkp0b3RZaVh6WUU0Tk1Sa2NST1lFUi11dFkwS2xKSlJQRE5TQUFqX2owMzc4VFpVRWcxUHVmYl9XVmpkb1VDc19aY0hWR05XYU1MOWVldGlDTkFFWmtYZW9RZU5ITmxXZm5iMVpSNUNhWTZxd2tZQ0k0TGdONVdEMTFtN2l3MmdkNkRpLS0tYXdpZ0d3eElveU1sVnRTVzZMSWFCQU5feEprUGVWUQ?oc=5",
+   "title": "Tumbados cuatro proyectos de eólicos en el área de Vigo, se pretendían instalar en Oia",
+   "date_published": "2026-12-07T10:57:31Z",
+   "tags": [
+    "General",
+    "galicia"
+   ],
+   "_fuente": "Metropolitano.gal",
    "_importancia": 4
   },
   {
@@ -455,270 +719,6 @@
    "url": "https://confilegal.com/20261206-tiktok-retira-contenidos-inmigracion-irregular-canarias-senegal/",
    "title": "TikTok retira contenidos que alientan la inmigración irregular hacia Canarias a petición de la Policía de Senegal",
    "date_published": "2026-12-06T04:42:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://confilegal.com/20261206-psoe-sucesion-pedro-sanchez-elecciones-mayo-2027/",
-   "url": "https://confilegal.com/20261206-psoe-sucesion-pedro-sanchez-elecciones-mayo-2027/",
-   "title": "El PSOE se inclina por aplazar la sucesión de Pedro Sánchez hasta después de las elecciones de mayo de 2027",
-   "date_published": "2026-12-06T04:41:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://confilegal.com/20261206-inteligencia-artificial-formacion-jovenes-abogados/",
-   "url": "https://confilegal.com/20261206-inteligencia-artificial-formacion-jovenes-abogados/",
-   "title": "Opinión | El ultimo pasante: Seniorizar o cómo evitar que la inteligencia artificial devore a la abogacía",
-   "date_published": "2026-12-06T04:40:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 4
-  },
-  {
-   "id": "https://confilegal.com/20261206-la-funcion-de-la-constitucion/",
-   "url": "https://confilegal.com/20261206-la-funcion-de-la-constitucion/",
-   "title": "Opinión | La función de la Constitución",
-   "date_published": "2026-12-06T04:40:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNc0V3WUxXc1VYSHFlaHA5TXlGZllRaDZvY3RUY1lRdVgwdGt1eWMwRWVQM3NJQTR6c0Rwa1Nlb0ZRR1BJcWhEd3k4bnVzUnlRbjNYU2p5cjhiOU5QTWozaDJKbFg2aEd0UjIxNWFvdGFOTGsxcVYxU2ZkU3l4MngtTkFSZ2xqMnQ1cmxyYTFteGRiMmVOWm9TY1hKc2hnWURHRkJISXM0RzF5YmdyMkZKRGQ3VVktSndHXzVSSzMyWUMyU2x2ZzFicTlfRjFGRWM5czZPbGVpTUdvdFpzQUh6X3FOV3Y1eGhESjZxQUNheGdkOWhpbW5CdXpzenI1TTl4VU5IN1RJVk3SAYgCQVVfeXFMTXNFd1lMV3NVWEhxZWhwOU15RmZZUWg2b2N0VGNZUXVYMHRrdXljMEVlUDNzSUE0enNEcGtTZW9GUUdQSXFoRHd5OG51c1J5UW4zWFNqeXI4YjlOUE1qM2gySmxYNmhHdFIyMTVhb3RhTkxrMXFWMVNmZFN5eDJ4LU5BUmdsajJ0NXJscmExbXhkYjJlTlpvU2NYSnNoZ1lER0ZCSElzNEcxeWJncjJGSkRkN1VZLUp3R181UkszMllDMlNsdmcxYnE5X0YxRkVjOXM2T2xlaU1Hb3Rac0FIel9xTld2NXhoREo2cUFDYXhnZDloaW1uQnV6c3pyNU05eFVOSDdUSVZN?oc=5",
-   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNc0V3WUxXc1VYSHFlaHA5TXlGZllRaDZvY3RUY1lRdVgwdGt1eWMwRWVQM3NJQTR6c0Rwa1Nlb0ZRR1BJcWhEd3k4bnVzUnlRbjNYU2p5cjhiOU5QTWozaDJKbFg2aEd0UjIxNWFvdGFOTGsxcVYxU2ZkU3l4MngtTkFSZ2xqMnQ1cmxyYTFteGRiMmVOWm9TY1hKc2hnWURHRkJISXM0RzF5YmdyMkZKRGQ3VVktSndHXzVSSzMyWUMyU2x2ZzFicTlfRjFGRWM5czZPbGVpTUdvdFpzQUh6X3FOV3Y1eGhESjZxQUNheGdkOWhpbW5CdXpzenI1TTl4VU5IN1RJVk3SAYgCQVVfeXFMTXNFd1lMV3NVWEhxZWhwOU15RmZZUWg2b2N0VGNZUXVYMHRrdXljMEVlUDNzSUE0enNEcGtTZW9GUUdQSXFoRHd5OG51c1J5UW4zWFNqeXI4YjlOUE1qM2gySmxYNmhHdFIyMTVhb3RhTkxrMXFWMVNmZFN5eDJ4LU5BUmdsajJ0NXJscmExbXhkYjJlTlpvU2NYSnNoZ1lER0ZCSElzNEcxeWJncjJGSkRkN1VZLUp3R181UkszMllDMlNsdmcxYnE5X0YxRkVjOXM2T2xlaU1Hb3Rac0FIel9xTld2NXhoREo2cUFDYXhnZDloaW1uQnV6c3pyNU05eFVOSDdUSVZN?oc=5",
-   "title": "El TSXG sentencia que Dixardín debe repartir más de 30.000 euros entre su plantilla por los beneficios del 2024",
-   "date_published": "2026-12-06T04:05:00Z",
-   "tags": [
-    "General",
-    "galicia"
-   ],
-   "_fuente": "La Voz de Galicia",
-   "_importancia": 11
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeXpCTUFkVFNvQndrNG9xOWF4N3RVVmNpUGtReUhabmR2QmROQUpHVTYtMGdkZC1CLTlJb2lueDVUSDFYeWhpT1pwakRsY3U2NWliX0NSZmZnakdldlhXb3Jwb2pSQ0hMZUlGa0V1T1l2SWxGTEJ5NTYyQnp6cHBQRkd2MFY1T2RYLXl2N1VJNnJYSmpLNi02a2otUU8zdllWMDNCdndlN3p1Rmlya3JYNUFRbko5LUJwZ1FlZTllOW9rcTItbVQxcExDMGNKcWpPOFNTeUFuSE5JUQ?oc=5",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeXpCTUFkVFNvQndrNG9xOWF4N3RVVmNpUGtReUhabmR2QmROQUpHVTYtMGdkZC1CLTlJb2lueDVUSDFYeWhpT1pwakRsY3U2NWliX0NSZmZnakdldlhXb3Jwb2pSQ0hMZUlGa0V1T1l2SWxGTEJ5NTYyQnp6cHBQRkd2MFY1T2RYLXl2N1VJNnJYSmpLNi02a2otUU8zdllWMDNCdndlN3p1Rmlya3JYNUFRbko5LUJwZ1FlZTllOW9rcTItbVQxcExDMGNKcWpPOFNTeUFuSE5JUQ?oc=5",
-   "title": "Una celadora pierde su pensión de incapacidad porque al TSXG no le queda claro de qué trabaja",
-   "date_published": "2026-12-06T04:01:29Z",
-   "tags": [
-    "Laboral",
-    "galicia"
-   ],
-   "_fuente": "La Voz de Galicia",
-   "_importancia": 8
-  },
-  {
-   "id": "https://confilegal.com/20261206-vicente-magro-novela-que-harias-ultimo-dia-de-tu-vida/",
-   "url": "https://confilegal.com/20261206-vicente-magro-novela-que-harias-ultimo-dia-de-tu-vida/",
-   "title": "Vicente Magro publica «¿Qué harías el último día de tu vida?», una novela sobre el fin del planeta en la que aparecen sus compañeros del Supremo",
-   "date_published": "2026-12-05T23:45:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWXFXcjhERV9xM0RFNDYxdWxRMkpRSmNxRURfdlZhQ3dyQjJJUVdGYksxT0pOSUtEU09sRnNPZlVHYm5VWjRrbk9NdGNZUmk5YVIxSk5GdUdabmc4V2dwZ2Q1dXk2MWFJUk9iTlU1aVpGTTdzNEwwNFZJeVBYaHVGWWNvTHJVS1BqS1hmeTdOOFdkZk1tUWxRWkdsdXl5TWg0VXU0cXh1VW53UGZUUEkyTE5lLWlSeC1BUV8wakpuMlZ5dVBfc1U0MkZ2TFZaOHRvM3R6anEzYkxZenF4eUhTOW1n?oc=5",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWXFXcjhERV9xM0RFNDYxdWxRMkpRSmNxRURfdlZhQ3dyQjJJUVdGYksxT0pOSUtEU09sRnNPZlVHYm5VWjRrbk9NdGNZUmk5YVIxSk5GdUdabmc4V2dwZ2Q1dXk2MWFJUk9iTlU1aVpGTTdzNEwwNFZJeVBYaHVGWWNvTHJVS1BqS1hmeTdOOFdkZk1tUWxRWkdsdXl5TWg0VXU0cXh1VW53UGZUUEkyTE5lLWlSeC1BUV8wakpuMlZ5dVBfc1U0MkZ2TFZaOHRvM3R6anEzYkxZenF4eUhTOW1n?oc=5",
-   "title": "El Juzgado de Lugo y Cruz Roja preparan la séptima campaña solidaria para atender a bebés de familias vulnerables",
-   "date_published": "2026-12-05T11:12:01Z",
-   "tags": [
-    "Civil",
-    "galicia"
-   ],
-   "_fuente": "LugoXa",
-   "_importancia": 8
-  },
-  {
-   "id": "https://www.lawyerpress.com/2026/12/05/caceres-acogera-unas-jornadas-sobre-la-respuesta-judicial-y-sanitaria-a-la-violencia-vicaria/",
-   "url": "https://www.lawyerpress.com/2026/12/05/caceres-acogera-unas-jornadas-sobre-la-respuesta-judicial-y-sanitaria-a-la-violencia-vicaria/",
-   "title": "Cáceres acogerá unas jornadas sobre la respuesta judicial y sanitaria a la violencia vicaria",
-   "date_published": "2026-12-05T08:29:43Z",
-   "tags": [
-    "Laboral",
-    "españa"
-   ],
-   "_fuente": "Lawyerpress",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.economistjurist.es/articulos-juridicos-destacados/de-joyas-malversacion-de-caudales-publicos-e-interpretacion-de-normas-penales/",
-   "url": "https://www.economistjurist.es/articulos-juridicos-destacados/de-joyas-malversacion-de-caudales-publicos-e-interpretacion-de-normas-penales/",
-   "title": "De joyas, malversación de caudales públicos e interpretación de normas penales",
-   "date_published": "2026-12-05T07:00:58Z",
-   "tags": [
-    "Penal",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.economistjurist.es/noticias-juridicas/la-fiscal-general-del-estado-teresa-peramato-nombrada-a-propuesta-de-pedro-sanchez-intervendra-en-las-diligencias-sobre-la-posible-investigacion-del-propio-pedro-sanchez/",
-   "url": "https://www.economistjurist.es/noticias-juridicas/la-fiscal-general-del-estado-teresa-peramato-nombrada-a-propuesta-de-pedro-sanchez-intervendra-en-las-diligencias-sobre-la-posible-investigacion-del-propio-pedro-sanchez/",
-   "title": "La fiscal general del Estado, Teresa Peramato, nombrada a propuesta de Pedro Sánchez, intervendrá en las diligencias sobre la posible investigación del propio Pedro Sánchez",
-   "date_published": "2026-12-05T07:00:57Z",
-   "tags": [
-    "Tributario",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": -3
-  },
-  {
-   "id": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/no-era-ella-la-hermana-que-sufrio-el-incendio-libro-a-la-autora-de-pagar-casi-80-000-euros/",
-   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/no-era-ella-la-hermana-que-sufrio-el-incendio-libro-a-la-autora-de-pagar-casi-80-000-euros/",
-   "title": "«No era ella»: la hermana que sufrió el incendio libró a la autora de pagar casi 80.000 euros",
-   "date_published": "2026-12-05T07:00:18Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.economistjurist.es/actualidad-juridica/actualidad-de-los-despachos/seis-jovenes-investigadores-finalistas-de-los-ii-premios-internacionales-de-derecho-administrativo-de-administrativando-abogados-y-la-universidad-villanueva/",
-   "url": "https://www.economistjurist.es/actualidad-juridica/actualidad-de-los-despachos/seis-jovenes-investigadores-finalistas-de-los-ii-premios-internacionales-de-derecho-administrativo-de-administrativando-abogados-y-la-universidad-villanueva/",
-   "title": "Seis jóvenes investigadores, finalistas de los II Premios Internacionales de Derecho Administrativo de Administrativando Abogados y la Universidad Villanueva",
-   "date_published": "2026-12-05T07:00:02Z",
-   "tags": [
-    "Penal",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": -3
-  },
-  {
-   "id": "https://confilegal.com/20261205-cgpj-inicia-iii-plan-igualdad-carrera-judicial/",
-   "url": "https://confilegal.com/20261205-cgpj-inicia-iii-plan-igualdad-carrera-judicial/",
-   "title": "El CGPJ pone en marcha el III Plan de Igualdad de la Carrera Judicial",
-   "date_published": "2026-12-05T04:45:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 4
-  },
-  {
-   "id": "https://confilegal.com/20261205-huawei-culpable-robo-secretos-empresariales-fraude-bancario-estados-unidos/",
-   "url": "https://confilegal.com/20261205-huawei-culpable-robo-secretos-empresariales-fraude-bancario-estados-unidos/",
-   "title": "Un jurado de Nueva York condena a Huawei por robo de secretos empresariales, pero la absuelve de crimen organizado",
-   "date_published": "2026-12-05T04:44:00Z",
-   "tags": [
-    "Penal",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://confilegal.com/20261205-ley-atencion-cliente-28-diciembre-claves-empresas/",
-   "url": "https://confilegal.com/20261205-ley-atencion-cliente-28-diciembre-claves-empresas/",
-   "title": "Atención al cliente: las grandes empresas tendrán que poner a una persona al teléfono en menos de tres minutos a partir del 28 de diciembre",
-   "date_published": "2026-12-05T04:43:00Z",
-   "tags": [
-    "Mercantil",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://confilegal.com/20261205-cuatrecasas-nombra-antonio-baena-executive-partner/",
-   "url": "https://confilegal.com/20261205-cuatrecasas-nombra-antonio-baena-executive-partner/",
-   "title": "Cuatrecasas nombra a Antonio Baena ‘Executive Partner’ y amplía su dirección general",
-   "date_published": "2026-12-05T04:42:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": -2
-  },
-  {
-   "id": "https://confilegal.com/20261205-tirant-formacion-asnala-forelab-formacion-derecho-laboral/",
-   "url": "https://confilegal.com/20261205-tirant-formacion-asnala-forelab-formacion-derecho-laboral/",
-   "title": "Tirant Formación suma fuerzas con ASNALA y FORELAB para poner al día a los profesionales del Derecho Laboral",
-   "date_published": "2026-12-05T04:41:00Z",
-   "tags": [
-    "Laboral",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://confilegal.com/20261205-aepd-guia-datos-biometricos-control-acceso/",
-   "url": "https://confilegal.com/20261205-aepd-guia-datos-biometricos-control-acceso/",
-   "title": "Tu huella dactilar ya no abre la puerta sin justificación: la AEPD marca las reglas de la biometría",
-   "date_published": "2026-12-05T04:41:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://confilegal.com/20261205-nteligencia-artificial-formacion-obligatoria-trabajadores/",
-   "url": "https://confilegal.com/20261205-nteligencia-artificial-formacion-obligatoria-trabajadores/",
-   "title": "Opinión | La Inteligencia Artificial no es un trabajador más",
-   "date_published": "2026-12-05T04:40:00Z",
-   "tags": [
-    "Laboral",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://confilegal.com/20261205-amazon-condena-subida-salarial-ascenso-profesional/",
-   "url": "https://confilegal.com/20261205-amazon-condena-subida-salarial-ascenso-profesional/",
-   "title": "El TSJ del País Vasco condena a Amazon por neutralizar la subida salarial de un trabajador tras ascender de categoría",
-   "date_published": "2026-12-04T23:45:00Z",
-   "tags": [
-    "Penal",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQktKVWhHNHlrZzdUVG40UTVfT1RyZWhlYXQzVzZxTFBLZ1dkcUtHeE1NTFJ1SkNFX0UtNTdVUG5TUHlfZkpPcGZDMkQzdk1SbFNWLUJaVGdWSHlKUGpFRkdCT0dLcmFqMlV3T0NFRjYtZWJDNDNwN0FjUFZpUzB1bTJ1QWExU19Jd0ZxdTlhWWdyX3Zwc09jOFFxRlduUjladE82bnhsY3Fyd3Eyc1JfWjI4ZXVrMzN5S3dNaklSTUdZZm5pMHRpdkNKWEZlZ9IB0wFBVV95cUxPa2hQR3JDU3RDaEhEZzBxM2NBdl9IUnFOUG1YTnZZcklKM3dUbnp2azctSkhCdW1WN3ZFUXE0RE8wNXZHU2pHSGdYX1FWQmZCdjRMMXZEdGZWTUpoN1lybzdWdmJEay03V01jVXR4QzFJc1ZRSUF2WWc1alJoWkcza2hnTGZ3UDhuSEkwTVU1RmNMckdfNVFQcF9ZU1VuZWd4QXVUNlQ2aXJULVp3WlZSX20wcGg2Y0ZuWjJJaERMY0FvSDJSTEM0NEg4NmlsSFl6ZWxv?oc=5",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQktKVWhHNHlrZzdUVG40UTVfT1RyZWhlYXQzVzZxTFBLZ1dkcUtHeE1NTFJ1SkNFX0UtNTdVUG5TUHlfZkpPcGZDMkQzdk1SbFNWLUJaVGdWSHlKUGpFRkdCT0dLcmFqMlV3T0NFRjYtZWJDNDNwN0FjUFZpUzB1bTJ1QWExU19Jd0ZxdTlhWWdyX3Zwc09jOFFxRlduUjladE82bnhsY3Fyd3Eyc1JfWjI4ZXVrMzN5S3dNaklSTUdZZm5pMHRpdkNKWEZlZ9IB0wFBVV95cUxPa2hQR3JDU3RDaEhEZzBxM2NBdl9IUnFOUG1YTnZZcklKM3dUbnp2azctSkhCdW1WN3ZFUXE0RE8wNXZHU2pHSGdYX1FWQmZCdjRMMXZEdGZWTUpoN1lybzdWdmJEay03V01jVXR4QzFJc1ZRSUF2WWc1alJoWkcza2hnTGZ3UDhuSEkwTVU1RmNMckdfNVFQcF9ZU1VuZWd4QXVUNlQ2aXJULVp3WlZSX20wcGg2Y0ZuWjJJaERMY0FvSDJSTEM0NEg4NmlsSFl6ZWxv?oc=5",
-   "title": "El juzgado decano de Lugo lanza su campaña solidaria para recoger kits de alimentación para bebés",
-   "date_published": "2026-12-04T19:27:16Z",
-   "tags": [
-    "General",
-    "galicia"
-   ],
-   "_fuente": "El Progreso de Lugo",
-   "_importancia": 8
-  },
-  {
-   "id": "https://confilegal.com/20261204-supremo-rechaza-querella-vox-sanchez-bolanos-caso-leire-diez/",
-   "url": "https://confilegal.com/20261204-supremo-rechaza-querella-vox-sanchez-bolanos-caso-leire-diez/",
-   "title": "El Supremo rechaza tramitar la querella de Vox contra Sánchez y Bolaños para evitar una doble instrucción del caso Leire Díez",
-   "date_published": "2026-12-04T19:01:34Z",
    "tags": [
     "General",
     "españa"
