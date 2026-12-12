@@ -7,6 +7,198 @@
  "description": "Noticias jurídicas de Galicia y España seleccionadas cada mañana. Cada entrada enlaza a su fuente original.",
  "items": [
   {
+   "id": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQeTZCZ2d2bHVkR2paaGZ6Z2FYYV9Oa0Nqcjl0RllmVndxNWd5bUVxelBLRGphOVE0OGJQWXlwTjUwRzFuOXVsbzhIb2l2NkRxbEZVRUNoSXlOYmNVRXJpMmowRFRLdzg4Q1VleGt1WVNMV0ZvU05iV0dOcl9Da0Z3SWI3cjRPVUtFemZHMXh5S0dNMnFEWUhLY3p4UWdiSzdUSzhSTmhkQUFyZVhjbEh0Qks5S0Nab1Vzb0NpazNVRlNVN1plM2llLWVFTWtYeWRZX1Y3TEkyYWVpemJkdWFBWkU3Vy05d3RhWXfSAYYCQVVfeXFMTUJrYy1FSGd1LXFLLVRIOFZzV0dWZ0ktQ3o3M0FsMTNreFRBNzhQbko0bGdMbjd3TlJVX0RwN0pTOURDYzM0THBWZGdpcUx0UVRwTm0xS0dLMGZUYzhPZ21RRmdFazBHM1pQM1pidm9LREN2dzZWTXpuekxiRjZqV1lHTGQtWUZRUkFlN2hEYU5XZF9kRUxEZDloYnhNZ0RkSDQ0XzFKWjNpVW5LMndQeUphUTFMTHRZOEFlS0t4QXZybVJjeV95R3ZaenJLMVJIRlF6cVNpOXBCSVoyUGl1OS1tekw0QkhsNExzVlpkTmhaNzVLbnhyZWd6Vmdpei14dVdXQjI5UQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQeTZCZ2d2bHVkR2paaGZ6Z2FYYV9Oa0Nqcjl0RllmVndxNWd5bUVxelBLRGphOVE0OGJQWXlwTjUwRzFuOXVsbzhIb2l2NkRxbEZVRUNoSXlOYmNVRXJpMmowRFRLdzg4Q1VleGt1WVNMV0ZvU05iV0dOcl9Da0Z3SWI3cjRPVUtFemZHMXh5S0dNMnFEWUhLY3p4UWdiSzdUSzhSTmhkQUFyZVhjbEh0Qks5S0Nab1Vzb0NpazNVRlNVN1plM2llLWVFTWtYeWRZX1Y3TEkyYWVpemJkdWFBWkU3Vy05d3RhWXfSAYYCQVVfeXFMTUJrYy1FSGd1LXFLLVRIOFZzV0dWZ0ktQ3o3M0FsMTNreFRBNzhQbko0bGdMbjd3TlJVX0RwN0pTOURDYzM0THBWZGdpcUx0UVRwTm0xS0dLMGZUYzhPZ21RRmdFazBHM1pQM1pidm9LREN2dzZWTXpuekxiRjZqV1lHTGQtWUZRUkFlN2hEYU5XZF9kRUxEZDloYnhNZ0RkSDQ0XzFKWjNpVW5LMndQeUphUTFMTHRZOEFlS0t4QXZybVJjeV95R3ZaenJLMVJIRlF6cVNpOXBCSVoyUGl1OS1tekw0QkhsNExzVlpkTmhaNzVLbnhyZWd6Vmdpei14dVdXQjI5UQ?oc=5",
+   "title": "El TSXG frena la expulsión de un portugués condenado por varios delitos por su arraigo y vínculos familiares",
+   "date_published": "2026-12-12T19:46:54Z",
+   "tags": [
+    "Penal",
+    "galicia"
+   ],
+   "_fuente": "La Voz de Galicia",
+   "_importancia": 8
+  },
+  {
+   "id": "https://confilegal.com/20261212-israel-relevo-netanyahu-eisenkot-reformas-institucionales/",
+   "url": "https://confilegal.com/20261212-israel-relevo-netanyahu-eisenkot-reformas-institucionales/",
+   "title": "Opinión | El mismo discurso",
+   "date_published": "2026-12-12T11:02:52Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261212-fallece-joaquin-delgado-garcia-magistrado-tribunal-supremo-gal/",
+   "url": "https://confilegal.com/20261212-fallece-joaquin-delgado-garcia-magistrado-tribunal-supremo-gal/",
+   "title": "Fallece a los 89 años Joaquín Delgado García, magistrado jubilado del Supremo y ponente de la histórica sentencia de los GAL",
+   "date_published": "2026-12-12T10:31:43Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 5
+  },
+  {
+   "id": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/la-seguridad-social-dijo-que-podia-volver-al-taller-tras-caerle-un-coche-encima-el-tsj-de-castilla-y-leon-discrepa/",
+   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/la-seguridad-social-dijo-que-podia-volver-al-taller-tras-caerle-un-coche-encima-el-tsj-de-castilla-y-leon-discrepa/",
+   "title": "La Seguridad Social dijo que podía volver al taller tras caerle un coche encima: el TSJ de Castilla y León discrepa",
+   "date_published": "2026-12-12T07:00:57Z",
+   "tags": [
+    "Laboral",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 4
+  },
+  {
+   "id": "https://www.economistjurist.es/noticias-juridicas/la-onu-pide-que-los-menores-puedan-litigar-por-si-mismos-y-que-la-prescripcion-de-los-abusos-no-empiece-a-contar-hasta-los-18-anos/",
+   "url": "https://www.economistjurist.es/noticias-juridicas/la-onu-pide-que-los-menores-puedan-litigar-por-si-mismos-y-que-la-prescripcion-de-los-abusos-no-empiece-a-contar-hasta-los-18-anos/",
+   "title": "La ONU pide que los menores puedan litigar por sí mismos y que la prescripción de los abusos no empiece a contar hasta los 18 años",
+   "date_published": "2026-12-12T07:00:44Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.economistjurist.es/articulos-juridicos-destacados/el-nuevo-pulso-desde-bruselas-contra-la-regulacion-penal-de-la-malversacion-de-fondos-publicos-europeos/",
+   "url": "https://www.economistjurist.es/articulos-juridicos-destacados/el-nuevo-pulso-desde-bruselas-contra-la-regulacion-penal-de-la-malversacion-de-fondos-publicos-europeos/",
+   "title": "El nuevo pulso desde Bruselas contra la regulación penal de la malversación de fondos públicos europeos",
+   "date_published": "2026-12-12T07:00:20Z",
+   "tags": [
+    "Penal",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.economistjurist.es/actualidad-juridica/actualidad-de-los-despachos/afianza-consolida-su-crecimiento-en-leon-con-la-integracion-de-huerga-asociados-y-multigestion/",
+   "url": "https://www.economistjurist.es/actualidad-juridica/actualidad-de-los-despachos/afianza-consolida-su-crecimiento-en-leon-con-la-integracion-de-huerga-asociados-y-multigestion/",
+   "title": "Afianza consolida su crecimiento en León con la integración de Huerga & Asociados y Multigestión",
+   "date_published": "2026-12-12T07:00:02Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://confilegal.com/20261212-maia-roman-toma-posesion-consejera-pleno-cgae/",
+   "url": "https://confilegal.com/20261212-maia-roman-toma-posesion-consejera-pleno-cgae/",
+   "title": "Maia Román toma posesión como consejera en el CGAE tras proclamarse decana del Colegio de Alcalá de Henares",
+   "date_published": "2026-12-12T04:46:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261212-cnlaj-norma-marco-servicios-comunes-vacantes-letrados-lo-1-2025/",
+   "url": "https://confilegal.com/20261212-cnlaj-norma-marco-servicios-comunes-vacantes-letrados-lo-1-2025/",
+   "title": "El Colegio Nacional de LAJ fija su agenda ante el próximo ministro de Justicia: homogeneidad, plantillas y tecnología",
+   "date_published": "2026-12-12T04:45:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261212-abogacia-espanola-premios-derechos-humanos-carlos-carnicer-2026/",
+   "url": "https://confilegal.com/20261212-abogacia-espanola-premios-derechos-humanos-carlos-carnicer-2026/",
+   "title": "La Abogacía Española distingue a quienes hacen de los Derechos Humanos una causa vital",
+   "date_published": "2026-12-12T04:44:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 4
+  },
+  {
+   "id": "https://confilegal.com/20261212-presiones-encubiertas-y-conflictos-de-intereses-los-riesgos-de-independencia-del-delegado-de-proteccion-de-datos-en-las-empresas/",
+   "url": "https://confilegal.com/20261212-presiones-encubiertas-y-conflictos-de-intereses-los-riesgos-de-independencia-del-delegado-de-proteccion-de-datos-en-las-empresas/",
+   "title": "Presiones encubiertas y conflictos de intereses: los riesgos de independencia del Delegado de Protección de Datos en las empresas",
+   "date_published": "2026-12-12T04:43:00Z",
+   "tags": [
+    "Mercantil",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261212-le-denegaron-las-vacaciones-utilizo-el-credito-sindical-para-irse-igualmente-y-ahora-impugna-la-sancion/",
+   "url": "https://confilegal.com/20261212-le-denegaron-las-vacaciones-utilizo-el-credito-sindical-para-irse-igualmente-y-ahora-impugna-la-sancion/",
+   "title": "Le denegaron las vacaciones, utilizó el crédito sindical para irse igualmente, y ahora impugna la sanción",
+   "date_published": "2026-12-12T04:42:00Z",
+   "tags": [
+    "Administrativo",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261212-rosario-jimenez-rubio-informacion-registral-vivienda/",
+   "url": "https://confilegal.com/20261212-rosario-jimenez-rubio-informacion-registral-vivienda/",
+   "title": "Rosario Jiménez, Registradores: «La información registral es clave para diseñar políticas de vivienda adaptadas a cada territorio»",
+   "date_published": "2026-12-12T04:41:00Z",
+   "tags": [
+    "Civil",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261212-abogados-comisiones-recomendacion-clientes-limites-deontologicos/",
+   "url": "https://confilegal.com/20261212-abogados-comisiones-recomendacion-clientes-limites-deontologicos/",
+   "title": "Opinión | Remunerar a quien le recomienda clientes: qué permite el Código Deontológico de la Abogacía",
+   "date_published": "2026-12-12T04:40:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 4
+  },
+  {
+   "id": "https://confilegal.com/20261212-segunda-oportunidad-olvidar-deuda-perder-exoneracion/",
+   "url": "https://confilegal.com/20261212-segunda-oportunidad-olvidar-deuda-perder-exoneracion/",
+   "title": "Opinión | ¿Puede un olvido costarte la exoneración? El debate sobre las deudas no incluidas en la lista de acreedores",
+   "date_published": "2026-12-12T04:40:00Z",
+   "tags": [
+    "Mercantil",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWDJ6WFhHX2RrS0xOcjVaTlNqX3hUM1VfVWlMc3JNdWxTT2tBZWpFcE1mM2x2Z1JCTGppOWlJaVhRWVVkSXlabnNzNlI3U19RVXYxUExzMWtwVVNiRWpnc3RDdUVQcWY3aTZfZEdQREpNY1FrVXhKRHpBbmZKOE5VWXFESWZKdkptTzRXdEtxWm1ZN1pJcHZNSEl2Ry0wN1RyUWxMcG9Lel9VbVA1bjk3a29pVm5NTkRLM2lJWkx3alBiTEloTjE2akF1ZDQ0Wm9Pdkc2TXhfdXBQSkRMX2c?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWDJ6WFhHX2RrS0xOcjVaTlNqX3hUM1VfVWlMc3JNdWxTT2tBZWpFcE1mM2x2Z1JCTGppOWlJaVhRWVVkSXlabnNzNlI3U19RVXYxUExzMWtwVVNiRWpnc3RDdUVQcWY3aTZfZEdQREpNY1FrVXhKRHpBbmZKOE5VWXFESWZKdkptTzRXdEtxWm1ZN1pJcHZNSEl2Ry0wN1RyUWxMcG9Lel9VbVA1bjk3a29pVm5NTkRLM2lJWkx3alBiTEloTjE2akF1ZDQ0Wm9Pdkc2TXhfdXBQSkRMX2c?oc=5",
+   "title": "Una operaria de automoción que anda con bastón le gana la batalla al INSS y cobrará una paga de 1.328 euros en Vigo",
+   "date_published": "2026-12-12T04:01:20Z",
+   "tags": [
+    "General",
+    "galicia"
+   ],
+   "_fuente": "La Voz de Galicia",
+   "_importancia": 4
+  },
+  {
    "id": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQOUlaNnpiZkR4eUxHcU1SSjBJaWh2eTFMMFJ2REl3M2dhbDdtYTBXV1NQV2FyVkFxSnoyN1lvQzFjZ2ZSc1NmTFZrWHQ4YTZ3VVYwcUk5X0o3RWRKVTk5TE1kZXV0VlpTbFJGdXNYbWRNN0F3LUd6UUF1SHBhUm5Sd1VXUTZ3RGRhTU1ZVmdIODFKTmRLT2Y2TnJWZkVfZU54MDZKMlRFeE9oR2wxbG9PUFNRSFNfaTM4MGMzeXppZVpEWWFTUTVES2pzVTd4aEhpeEdFSlRCbE9TMExlYkQzS0Jtai1ISThTQkhn?oc=5",
    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQOUlaNnpiZkR4eUxHcU1SSjBJaWh2eTFMMFJ2REl3M2dhbDdtYTBXV1NQV2FyVkFxSnoyN1lvQzFjZ2ZSc1NmTFZrWHQ4YTZ3VVYwcUk5X0o3RWRKVTk5TE1kZXV0VlpTbFJGdXNYbWRNN0F3LUd6UUF1SHBhUm5Sd1VXUTZ3RGRhTU1ZVmdIODFKTmRLT2Y2TnJWZkVfZU54MDZKMlRFeE9oR2wxbG9PUFNRSFNfaTM4MGMzeXppZVpEWWFTUTVES2pzVTd4aEhpeEdFSlRCbE9TMExlYkQzS0Jtai1ISThTQkhn?oc=5",
    "title": "Un juzgado de Lugo aparta a unos padres de sus cinco hijos menores por un supuesto caso de malos tratos",
@@ -40,6 +232,66 @@
     "españa"
    ],
    "_fuente": "Confilegal",
+   "_importancia": 4
+  },
+  {
+   "id": "https://www.lawyerpress.com/2026/12/11/el-tribunal-supremo-avisa-a-las-empresas-el-fraude-interno-crece-donde-faltan-controles/",
+   "url": "https://www.lawyerpress.com/2026/12/11/el-tribunal-supremo-avisa-a-las-empresas-el-fraude-interno-crece-donde-faltan-controles/",
+   "title": "El Tribunal Supremo avisa a las empresas: el fraude interno crece donde faltan controles",
+   "date_published": "2026-12-11T17:47:46Z",
+   "tags": [
+    "Penal",
+    "españa"
+   ],
+   "_fuente": "Lawyerpress",
+   "_importancia": 7
+  },
+  {
+   "id": "https://www.lawyerpress.com/2026/12/11/abogacia-espanola-entrega-sus-premios-derechos-humanos-y-rinde-homenaje-a-la-abogada-meryem-oulad/",
+   "url": "https://www.lawyerpress.com/2026/12/11/abogacia-espanola-entrega-sus-premios-derechos-humanos-y-rinde-homenaje-a-la-abogada-meryem-oulad/",
+   "title": "Abogacía Española entrega sus Premios Derechos Humanos y rinde homenaje a la abogada Meryem Oulad",
+   "date_published": "2026-12-11T17:42:48Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Lawyerpress",
+   "_importancia": -1
+  },
+  {
+   "id": "https://www.lawyerpress.com/2026/12/11/la-abogacia-joven-europea-reclama-un-cambio-en-la-cultura-de-trabajo-para-proteger-la-salud-mental-y-la-conciliacion/",
+   "url": "https://www.lawyerpress.com/2026/12/11/la-abogacia-joven-europea-reclama-un-cambio-en-la-cultura-de-trabajo-para-proteger-la-salud-mental-y-la-conciliacion/",
+   "title": "La abogacía joven europea reclama un cambio en la cultura de trabajo para proteger la salud mental y la conciliación",
+   "date_published": "2026-12-11T17:31:43Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Lawyerpress",
+   "_importancia": 3
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbjBDeUgwSVVsZHM0MDhYeFZVTmxqLV9tZnBXYUNma2N3dkpJWElPcG5ZSE92SHROaTUxbGQ4cUF2Z1VKSHNCdDh5QkxNUUpTdkRPVVdVLV9YclA1R3Jlb3VvQzBnR2xkXzJjZ1NVdklMUWJHaml6SnBFZjhOM2poQjF0Tk4wclZZZTdjbTZVU0dlV3ZWWEp4cXhnbGRWSk1IOWp1MGVTR3VvaEpqVUdxU0Q2RkQxT1hiZ2NZVm1fQjJISEVrVlUyMXVZM2VTX2VheWc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbjBDeUgwSVVsZHM0MDhYeFZVTmxqLV9tZnBXYUNma2N3dkpJWElPcG5ZSE92SHROaTUxbGQ4cUF2Z1VKSHNCdDh5QkxNUUpTdkRPVVdVLV9YclA1R3Jlb3VvQzBnR2xkXzJjZ1NVdklMUWJHaml6SnBFZjhOM2poQjF0Tk4wclZZZTdjbTZVU0dlV3ZWWEp4cXhnbGRWSk1IOWp1MGVTR3VvaEpqVUdxU0Q2RkQxT1hiZ2NZVm1fQjJISEVrVlUyMXVZM2VTX2VheWc?oc=5",
+   "title": "Premian al magistrado del TSXG Fernando Lousada por aplicar los derechos humanos en sus sentencias",
+   "date_published": "2026-12-11T17:19:11Z",
+   "tags": [
+    "General",
+    "galicia"
+   ],
+   "_fuente": "GaliciaXa",
+   "_importancia": 11
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNzRLdGR1MU1OeWZtZ2MtVjduSWtvX2hocUZKU2puX3dZd0lMbFFhV3BRSkRaQ2llRHd2dy1fZjBxYVNCNFB5clJXN01tTXdzVGthbnZidmQ5eTdKVnhlZEc3bS0xY0NNNDNfTFlSemdNdmQ4VnFQOG53UkZjb3ltYmlpdldMeGZsckdMMXZTYXJuQmN1OWc4eHRPRnZoajBicEdnellYV1o1Ukl3QlRFLVhlaEp6ZnPSAbwBQVVfeXFMTjV1TzJIMXcwdTVIRWRkV0wtOUZBMmJaVVcyb0MxREd3M0doZ1FDS0NURUZIRk9lRHhoVjk2SmUwcG0yTEZWYWIyRTRObnMyY0dyTVVtQmx3YnczWGRLQnQxcl9ZaHMwOTI0ak01SlM5SzUtSTkweVBCRTBlbDZHUW5rMklyRTVBUkNSc2pnMklUNEZQMk9QVnM0b0FpSEsxeHhhTzFaQ0h1eVg5LU1va0I3d0hKZGJweWxaVlc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNzRLdGR1MU1OeWZtZ2MtVjduSWtvX2hocUZKU2puX3dZd0lMbFFhV3BRSkRaQ2llRHd2dy1fZjBxYVNCNFB5clJXN01tTXdzVGthbnZidmQ5eTdKVnhlZEc3bS0xY0NNNDNfTFlSemdNdmQ4VnFQOG53UkZjb3ltYmlpdldMeGZsckdMMXZTYXJuQmN1OWc4eHRPRnZoajBicEdnellYV1o1Ukl3QlRFLVhlaEp6ZnPSAbwBQVVfeXFMTjV1TzJIMXcwdTVIRWRkV0wtOUZBMmJaVVcyb0MxREd3M0doZ1FDS0NURUZIRk9lRHhoVjk2SmUwcG0yTEZWYWIyRTRObnMyY0dyTVVtQmx3YnczWGRLQnQxcl9ZaHMwOTI0ak01SlM5SzUtSTkweVBCRTBlbDZHUW5rMklyRTVBUkNSc2pnMklUNEZQMk9QVnM0b0FpSEsxeHhhTzFaQ0h1eVg5LU1va0I3d0hKZGJweWxaVlc?oc=5",
+   "title": "El juzgado pide a la Comunidad de Madrid información y documentación sobre el ático de Chamberí",
+   "date_published": "2026-12-11T17:17:30Z",
+   "tags": [
+    "General",
+    "galicia"
+   ],
+   "_fuente": "El Progreso de Lugo",
    "_importancia": 4
   },
   {
@@ -235,6 +487,18 @@
    "_importancia": 1
   },
   {
+   "id": "https://www.lawyerpress.com/2026/12/11/el-cnlaj-reclama-reforzar-las-plantillas-y-revisar-la-organizacion-judicial-para-consolidar-la-reforma-de-la-justicia/",
+   "url": "https://www.lawyerpress.com/2026/12/11/el-cnlaj-reclama-reforzar-las-plantillas-y-revisar-la-organizacion-judicial-para-consolidar-la-reforma-de-la-justicia/",
+   "title": "El CNLAJ reclama reforzar las plantillas y revisar la organización judicial para consolidar la reforma de la Justicia",
+   "date_published": "2026-12-11T11:16:16Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Lawyerpress",
+   "_importancia": 6
+  },
+  {
    "id": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/condenada-una-empresa-por-dejar-sin-cesta-de-navidad-y-cena-de-empresa-a-un-trabajador-que-la-demando/",
    "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/condenada-una-empresa-por-dejar-sin-cesta-de-navidad-y-cena-de-empresa-a-un-trabajador-que-la-demando/",
    "title": "Condenada una empresa por dejar sin cesta y cena de Navidad a un trabajador que la demandó",
@@ -304,6 +568,18 @@
     "españa"
    ],
    "_fuente": "Legal Today",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.lawyerpress.com/2026/12/11/los-procuradores-de-madrid-premian-con-la-balanza-de-oro-a-consuelo-madrigal/",
+   "url": "https://www.lawyerpress.com/2026/12/11/los-procuradores-de-madrid-premian-con-la-balanza-de-oro-a-consuelo-madrigal/",
+   "title": "Los procuradores de Madrid premian con la Balanza de Oro a Consuelo Madrigal",
+   "date_published": "2026-12-11T09:26:36Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Lawyerpress",
    "_importancia": 1
   },
   {
@@ -449,282 +725,6 @@
    ],
    "_fuente": "Diario de Pontevedra",
    "_importancia": 8
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPa1h2d0ZkaDN6bkp3T0NZZl83bFFZU045N3FpbmJPeGw2RVRXdmRJWTQzZG82cWhza3RkZXRIMnVMS3hCOTBqZEVHSG1SMW9pc2ZXRE56S2gxOVpWckZ1eHdBdHpWcl8zdEQ2bFFkMG1RWEVCdGRtTHNBbW8xSDBPbUxad1BpMkhmQUpKd3cwQ3ppMjVmdm1tbXVJZTc1dzlOcldnSDlheDg4SzlZUGxMTGVqNThDZWkwQlVNU2JEY1lJX3o5OHfSAcsBQVVfeXFMTVF4VmlCSUtaekc3RGE2OERFOHlNR18xWmtiTjlfOFVBcTdiYzFSZDJDTXZfMkNkbWltci1XQWtNY09XSko3eFZDdlE4aTUxNEZfdV9LU0FnVjZUWV9DYXhQODA2djZZRXpvczBKMkh4WEE3UmpCN3dWdThLREtPVDE0TzdpMUppd05uSzJHdkJyOVUxWDcyQ3E2blBfTlE3NzJpZHFGMUQ5elNiTmVVOUlFTVZUcS1IaWppV2tuZVQ1Sk5XZExyQklqNFk?oc=5",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPa1h2d0ZkaDN6bkp3T0NZZl83bFFZU045N3FpbmJPeGw2RVRXdmRJWTQzZG82cWhza3RkZXRIMnVMS3hCOTBqZEVHSG1SMW9pc2ZXRE56S2gxOVpWckZ1eHdBdHpWcl8zdEQ2bFFkMG1RWEVCdGRtTHNBbW8xSDBPbUxad1BpMkhmQUpKd3cwQ3ppMjVmdm1tbXVJZTc1dzlOcldnSDlheDg4SzlZUGxMTGVqNThDZWkwQlVNU2JEY1lJX3o5OHfSAcsBQVVfeXFMTVF4VmlCSUtaekc3RGE2OERFOHlNR18xWmtiTjlfOFVBcTdiYzFSZDJDTXZfMkNkbWltci1XQWtNY09XSko3eFZDdlE4aTUxNEZfdV9LU0FnVjZUWV9DYXhQODA2djZZRXpvczBKMkh4WEE3UmpCN3dWdThLREtPVDE0TzdpMUppd05uSzJHdkJyOVUxWDcyQ3E2blBfTlE3NzJpZHFGMUQ5elNiTmVVOUlFTVZUcS1IaWppV2tuZVQ1Sk5XZExyQklqNFk?oc=5",
-   "title": "Juzgado en Lugo un clan que trapicheaba en casas okupadas y empleaba a toxicómanos",
-   "date_published": "2026-12-11T04:00:00Z",
-   "tags": [
-    "General",
-    "galicia"
-   ],
-   "_fuente": "El Progreso de Lugo",
-   "_importancia": 8
-  },
-  {
-   "id": "https://www.iberley.es/noticias/medidas-fiscales-ley-10-2026-castilla-la-mancha-37367",
-   "url": "https://www.iberley.es/noticias/medidas-fiscales-ley-10-2026-castilla-la-mancha-37367",
-   "title": "Medidas fiscales de la Ley 10/2026 de Castilla-La Mancha",
-   "date_published": "2026-12-11T00:00:00Z",
-   "tags": [
-    "Tributario",
-    "españa"
-   ],
-   "_fuente": "Iberley",
-   "_importancia": 2
-  },
-  {
-   "id": "https://www.iberley.es/noticias/seguros-hipoteca-cuando-deducen-vivienda-habitual-37318",
-   "url": "https://www.iberley.es/noticias/seguros-hipoteca-cuando-deducen-vivienda-habitual-37318",
-   "title": "Seguros de hipoteca: cuándo deducen por vivienda habitual",
-   "date_published": "2026-12-11T00:00:00Z",
-   "tags": [
-    "Civil",
-    "españa"
-   ],
-   "_fuente": "Iberley",
-   "_importancia": 2
-  },
-  {
-   "id": "https://www.iberley.es/noticias/los-vmp-certificar-no-podran-circular-22-enero-37371",
-   "url": "https://www.iberley.es/noticias/los-vmp-certificar-no-podran-circular-22-enero-37371",
-   "title": "Los VMP sin certificar no podrán circular desde el 22 de enero",
-   "date_published": "2026-12-11T00:00:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Iberley",
-   "_importancia": 2
-  },
-  {
-   "id": "https://www.iberley.es/noticias/tc-oir-menor-no-basta-si-se-impide-intervenir-abogada-que-ha-elegido-37366",
-   "url": "https://www.iberley.es/noticias/tc-oir-menor-no-basta-si-se-impide-intervenir-abogada-que-ha-elegido-37366",
-   "title": "TC: Oír al menor no basta si se impide intervenir a la abogada que ha elegido",
-   "date_published": "2026-12-11T00:00:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Iberley",
-   "_importancia": 2
-  },
-  {
-   "id": "https://www.iberley.es/noticias/divorcio-tardio-pension-compensatoria-criterio-supremo-37368",
-   "url": "https://www.iberley.es/noticias/divorcio-tardio-pension-compensatoria-criterio-supremo-37368",
-   "title": "Divorcio tardío y pensión compensatoria: criterio del Supremo",
-   "date_published": "2026-12-11T00:00:00Z",
-   "tags": [
-    "Civil",
-    "españa"
-   ],
-   "_fuente": "Iberley",
-   "_importancia": 2
-  },
-  {
-   "id": "https://www.iberley.es/noticias/la-ue-crea-un-formulario-comun-desplazar-trabajadores-37365",
-   "url": "https://www.iberley.es/noticias/la-ue-crea-un-formulario-comun-desplazar-trabajadores-37365",
-   "title": "La UE crea un formulario común para desplazar trabajadores",
-   "date_published": "2026-12-11T00:00:00Z",
-   "tags": [
-    "Laboral",
-    "españa"
-   ],
-   "_fuente": "Iberley",
-   "_importancia": 2
-  },
-  {
-   "id": "https://www.iberley.es/noticias/primer-convenio-estatal-los-clubes-nauticos-37364",
-   "url": "https://www.iberley.es/noticias/primer-convenio-estatal-los-clubes-nauticos-37364",
-   "title": "Primer convenio estatal para los clubes náuticos",
-   "date_published": "2026-12-11T00:00:00Z",
-   "tags": [
-    "Laboral",
-    "españa"
-   ],
-   "_fuente": "Iberley",
-   "_importancia": 2
-  },
-  {
-   "id": "https://www.iberley.es/noticias/el-tjue-aclara-cuando-un-desplazamiento-es-tiempo-trabajo-37362",
-   "url": "https://www.iberley.es/noticias/el-tjue-aclara-cuando-un-desplazamiento-es-tiempo-trabajo-37362",
-   "title": "El TJUE aclara cuándo un desplazamiento es tiempo de trabajo",
-   "date_published": "2026-12-11T00:00:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Iberley",
-   "_importancia": 8
-  },
-  {
-   "id": "https://www.lawyerpress.com/2026/12/10/rosario-jimenez-rubio-la-informacion-registral-es-clave-para-disenar-politicas-de-vivienda-adaptadas-a-cada-territorio/",
-   "url": "https://www.lawyerpress.com/2026/12/10/rosario-jimenez-rubio-la-informacion-registral-es-clave-para-disenar-politicas-de-vivienda-adaptadas-a-cada-territorio/",
-   "title": "Rosario Jiménez Rubio: «La información registral es clave para diseñar políticas de vivienda adaptadas a cada territorio»",
-   "date_published": "2026-12-10T17:43:14Z",
-   "tags": [
-    "Civil",
-    "españa"
-   ],
-   "_fuente": "Lawyerpress",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.lawyerpress.com/2026/12/10/el-icam-distingue-a-belen-landaburu-y-luis-maria-cazorla-en-un-homenaje-a-la-abogacia-que-acompano-la-transformacion-democratica-de-espana/",
-   "url": "https://www.lawyerpress.com/2026/12/10/el-icam-distingue-a-belen-landaburu-y-luis-maria-cazorla-en-un-homenaje-a-la-abogacia-que-acompano-la-transformacion-democratica-de-espana/",
-   "title": "El ICAM distingue a Belén Landáburu y Luis María Cazorla en un homenaje a la abogacía que acompañó la transformación democrática de España",
-   "date_published": "2026-12-10T17:37:56Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Lawyerpress",
-   "_importancia": 3
-  },
-  {
-   "id": "https://www.lawyerpress.com/2026/12/10/cuando-yo-fallezca-que-ocurrira-con-mi-mascota/",
-   "url": "https://www.lawyerpress.com/2026/12/10/cuando-yo-fallezca-que-ocurrira-con-mi-mascota/",
-   "title": "Cuando yo fallezca, ¿qué ocurrirá con mi mascota?",
-   "date_published": "2026-12-10T17:30:12Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Lawyerpress",
-   "_importancia": 1
-  },
-  {
-   "id": "https://confilegal.com/20261210-cgpj-observatorio-derechos-humanos-proteccion-judicial/",
-   "url": "https://confilegal.com/20261210-cgpj-observatorio-derechos-humanos-proteccion-judicial/",
-   "title": "El CGPJ impulsa la creación de un Observatorio de Derechos Humanos para reforzar su protección desde la Justicia",
-   "date_published": "2026-12-10T17:26:02Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 4
-  },
-  {
-   "id": "https://www.lawyerpress.com/2026/12/10/mujeres-juristas-themis-advierte-del-riesgo-de-los-estereotipos-de-genero-en-la-valoracion-de-la-prueba-tras-la-sentencia-del-caso-alves/",
-   "url": "https://www.lawyerpress.com/2026/12/10/mujeres-juristas-themis-advierte-del-riesgo-de-los-estereotipos-de-genero-en-la-valoracion-de-la-prueba-tras-la-sentencia-del-caso-alves/",
-   "title": "Mujeres Juristas Themis advierte del riesgo de los estereotipos de género en la valoración de la prueba tras la sentencia del caso Alves",
-   "date_published": "2026-12-10T17:25:35Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Lawyerpress",
-   "_importancia": 4
-  },
-  {
-   "id": "https://www.lawyerpress.com/2026/12/10/el-supremo-precisa-cuando-las-limitaciones-al-interes-hipotecario-pueden-actuar-como-clausulas-suelo-encubiertas/",
-   "url": "https://www.lawyerpress.com/2026/12/10/el-supremo-precisa-cuando-las-limitaciones-al-interes-hipotecario-pueden-actuar-como-clausulas-suelo-encubiertas/",
-   "title": "El Supremo precisa cuándo las limitaciones al interés hipotecario pueden actuar como cláusulas suelo encubiertas",
-   "date_published": "2026-12-10T17:19:11Z",
-   "tags": [
-    "Civil",
-    "españa"
-   ],
-   "_fuente": "Lawyerpress",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.economistjurist.es/entrevistas/el-5-no-es-una-tarifa-es-el-minimo-afirma-sobre-el-cartel-de-coches-manel-espinosa-gonzalez-socio-director-de-allura-peimondt/",
-   "url": "https://www.economistjurist.es/entrevistas/el-5-no-es-una-tarifa-es-el-minimo-afirma-sobre-el-cartel-de-coches-manel-espinosa-gonzalez-socio-director-de-allura-peimondt/",
-   "title": "«El 5% no es una tarifa: es el mínimo», afirma sobre el cártel de coches Manel Espinosa González, socio director de Allura & Peimondt",
-   "date_published": "2026-12-10T15:00:59Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/una-propietaria-tendra-que-retirar-el-aire-acondicionado-que-instalo-en-un-patio-comunitario-que-no-linda-con-su-inmueble/",
-   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/una-propietaria-tendra-que-retirar-el-aire-acondicionado-que-instalo-en-un-patio-comunitario-que-no-linda-con-su-inmueble/",
-   "title": "Una propietaria tendrá que retirar el aire acondicionado que instaló en el patio de la comunidad y que no linda con su inmueble",
-   "date_published": "2026-12-10T15:00:19Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/el-24-y-el-31-son-laborables-el-whatsapp-que-acabo-en-los-tribunales/",
-   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/el-24-y-el-31-son-laborables-el-whatsapp-que-acabo-en-los-tribunales/",
-   "title": "«El 24 y el 31 son laborables»: el ‘WhatsApp’ que acabó en los tribunales",
-   "date_published": "2026-12-10T15:00:04Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.economistjurist.es/noticias-juridicas/personas-del-entorno-del-f-c-barcelona-de-nuevo-sufren-privacion-de-libertad-con-base-en-denuncias-de-delitos-no-probados/",
-   "url": "https://www.economistjurist.es/noticias-juridicas/personas-del-entorno-del-f-c-barcelona-de-nuevo-sufren-privacion-de-libertad-con-base-en-denuncias-de-delitos-no-probados/",
-   "title": "Personas del entorno del F. C. Barcelona de nuevo sufren privación de libertad con base en denuncias de delitos no probados",
-   "date_published": "2026-12-10T14:36:45Z",
-   "tags": [
-    "Penal",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": 1
-  },
-  {
-   "id": "https://confilegal.com/20261210-el-fin-de-la-moratoria-de-perdidas-una-prueba-para-los-administradores/",
-   "url": "https://confilegal.com/20261210-el-fin-de-la-moratoria-de-perdidas-una-prueba-para-los-administradores/",
-   "title": "El fin de la moratoria de pérdidas: una prueba para los administradores",
-   "date_published": "2026-12-10T14:18:37Z",
-   "tags": [
-    "Mercantil",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://www.legaltoday.com/practica-juridica/derecho-mercantil/personalidad-juridica-latente-de-la-sociedad-escindida-cuestiones-relevantes-2026-12-10/",
-   "url": "https://www.legaltoday.com/practica-juridica/derecho-mercantil/personalidad-juridica-latente-de-la-sociedad-escindida-cuestiones-relevantes-2026-12-10/",
-   "title": "Personalidad jurídica latente de la sociedad escindida, cuestiones relevantes",
-   "date_published": "2026-12-10T13:56:35Z",
-   "tags": [
-    "Mercantil",
-    "españa"
-   ],
-   "_fuente": "Legal Today",
-   "_importancia": 1
-  },
-  {
-   "id": "https://confilegal.com/20261210-pedraz-cita-a-leire-diez-santos-cerdan-y-perez-dolset-en-enero-y-advierte-al-psoe-de-un-delito-de-desobediencia-si-no-colabora/",
-   "url": "https://confilegal.com/20261210-pedraz-cita-a-leire-diez-santos-cerdan-y-perez-dolset-en-enero-y-advierte-al-psoe-de-un-delito-de-desobediencia-si-no-colabora/",
-   "title": "Pedraz cita a Leire Díez, Santos Cerdán y Pérez Dolset en enero, y advierte al PSOE de un delito de desobediencia si no colabora",
-   "date_published": "2026-12-10T12:57:03Z",
-   "tags": [
-    "Penal",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://www.lawyerpress.com/2026/12/10/la-abogada-espanola-marta-forcen-primera-mujer-en-ocupar-la-vicepresidencia-primera-de-la-international-boxing-association/",
-   "url": "https://www.lawyerpress.com/2026/12/10/la-abogada-espanola-marta-forcen-primera-mujer-en-ocupar-la-vicepresidencia-primera-de-la-international-boxing-association/",
-   "title": "La abogada española Marta Forcén, primera mujer en ocupar la vicepresidencia primera de la International Boxing Association",
-   "date_published": "2026-12-10T12:33:38Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Lawyerpress",
-   "_importancia": 1
   }
  ]
 }
