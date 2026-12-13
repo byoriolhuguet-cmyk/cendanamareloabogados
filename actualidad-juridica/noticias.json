@@ -7,6 +7,174 @@
  "description": "Noticias jurídicas de Galicia y España seleccionadas cada mañana. Cada entrada enlaza a su fuente original.",
  "items": [
   {
+   "id": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/un-divorcio-una-cesion-a-suiza-y-palas-de-padel-deniegan-cautelares-por-la-marca-varlion/",
+   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/un-divorcio-una-cesion-a-suiza-y-palas-de-padel-deniegan-cautelares-por-la-marca-varlion/",
+   "title": "Un divorcio, una cesión a Suiza y palas de pádel: deniegan cautelares por la marca Varlion",
+   "date_published": "2026-12-13T07:00:48Z",
+   "tags": [
+    "Civil",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.economistjurist.es/articulos-juridicos-destacados/las-cestas-de-navidad-siguen-llegando-al-tribunal-supremo/",
+   "url": "https://www.economistjurist.es/articulos-juridicos-destacados/las-cestas-de-navidad-siguen-llegando-al-tribunal-supremo/",
+   "title": "Las cestas de Navidad siguen llegando al Tribunal Supremo",
+   "date_published": "2026-12-13T07:00:22Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 7
+  },
+  {
+   "id": "https://www.economistjurist.es/noticias-juridicas/bruselas-pacta-el-euro-digital-y-blinda-el-efectivo/",
+   "url": "https://www.economistjurist.es/noticias-juridicas/bruselas-pacta-el-euro-digital-y-blinda-el-efectivo/",
+   "title": "Bruselas pacta el euro digital y blinda el efectivo",
+   "date_published": "2026-12-13T07:00:19Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.economistjurist.es/actualidad-juridica/actualidad-de-los-despachos/arancha-barandiaran-nueva-socia-de-litigacion-arbitraje-e-insolvencias-en-tkl-think-legal/",
+   "url": "https://www.economistjurist.es/actualidad-juridica/actualidad-de-los-despachos/arancha-barandiaran-nueva-socia-de-litigacion-arbitraje-e-insolvencias-en-tkl-think-legal/",
+   "title": "Arancha Barandiarán, nueva socia de litigación, arbitraje e insolvencias en TKL-Think Legal",
+   "date_published": "2026-12-13T07:00:19Z",
+   "tags": [
+    "Mercantil",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYVY3UFNRUzFOcERhSmJSRlYxeEQ1MlhUUGoxN3dWeS1mbnNNZzVnRUprd3g1T1VVSXVONUQ4T25YdXJHellQUUJHb0xPNDA1QWxVTjAwXzlCbkp3dndabXU2S01lX293SWZzNEozcGIwWmVmSnVwankwN2hoamRMalRKZzFOb1hrR0hIQkpxVjVyZHJsTDFCNkE0ZE9fTFB0QU5BdkFFRzZFeEF0aUcyN05wRjlQWFRGUXFxSnAxQTJfZmvSAcgBQVVfeXFMTUFQTUtvUzNUajBmQVRTc1NWbi14elA4UC04QWRDeUp4LUFnMWlDZTJST2xDT1gyVlZqZEdmVlZiQVFlUm1naXl1XzYyN2JVS1NQcHJsV3llUlEzSWRmazBQNC1JNHVqRzgwSXNNMEJSdlZ0ZEFUQzNGcGNYV0JiaHE5Ry03Njg0NUtiR2owaDVreV9KUktuMlFucjJmaFZza0lhd2tvSEc5TmxxeDZDU0JzV19VaEN1UTd6N0pOVTY2WjR3Q0Mwdm0?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYVY3UFNRUzFOcERhSmJSRlYxeEQ1MlhUUGoxN3dWeS1mbnNNZzVnRUprd3g1T1VVSXVONUQ4T25YdXJHellQUUJHb0xPNDA1QWxVTjAwXzlCbkp3dndabXU2S01lX293SWZzNEozcGIwWmVmSnVwankwN2hoamRMalRKZzFOb1hrR0hIQkpxVjVyZHJsTDFCNkE0ZE9fTFB0QU5BdkFFRzZFeEF0aUcyN05wRjlQWFRGUXFxSnAxQTJfZmvSAcgBQVVfeXFMTUFQTUtvUzNUajBmQVRTc1NWbi14elA4UC04QWRDeUp4LUFnMWlDZTJST2xDT1gyVlZqZEdmVlZiQVFlUm1naXl1XzYyN2JVS1NQcHJsV3llUlEzSWRmazBQNC1JNHVqRzgwSXNNMEJSdlZ0ZEFUQzNGcGNYV0JiaHE5Ry03Njg0NUtiR2owaDVreV9KUktuMlFucjJmaFZza0lhd2tvSEc5TmxxeDZDU0JzV19VaEN1UTd6N0pOVTY2WjR3Q0Mwdm0?oc=5",
+   "title": "El TSXG rechaza una expropiación por la que pedían 3 millones de euros al Concello de O Grove",
+   "date_published": "2026-12-13T05:06:25Z",
+   "tags": [
+    "Administrativo",
+    "galicia"
+   ],
+   "_fuente": "Faro de Vigo",
+   "_importancia": 8
+  },
+  {
+   "id": "https://confilegal.com/20261213-ignacio-de-torres-magistrado-juicio-jurado-begona-gomez-2/",
+   "url": "https://confilegal.com/20261213-ignacio-de-torres-magistrado-juicio-jurado-begona-gomez-2/",
+   "title": "Ignacio de Torres es el magistrado que presidirá el juicio contra Begoña Gómez",
+   "date_published": "2026-12-13T04:45:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261213-la-justicia-devuelve-la-incapacidad-permanente-absoluta-a-una-profesora-del-colegio-maristas-por-covid-19/",
+   "url": "https://confilegal.com/20261213-la-justicia-devuelve-la-incapacidad-permanente-absoluta-a-una-profesora-del-colegio-maristas-por-covid-19/",
+   "title": "La Justicia devuelve la incapacidad permanente absoluta a una profesora del colegio Maristas por Covid-19",
+   "date_published": "2026-12-13T04:44:00Z",
+   "tags": [
+    "Laboral",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261213-afianza-incorpora-huerga-asociados-multigestion-leon/",
+   "url": "https://confilegal.com/20261213-afianza-incorpora-huerga-asociados-multigestion-leon/",
+   "title": "Afianza integra Huerga & Asociados y Multigestión, dos firmas referentes en León en el asesoramiento de empresas",
+   "date_published": "2026-12-13T04:43:00Z",
+   "tags": [
+    "Mercantil",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261213-utilizar-el-teletrabajo-para-dirigir-tu-propio-negocio-es-motivo-de-despido-procedente-segun-los-tribunales/",
+   "url": "https://confilegal.com/20261213-utilizar-el-teletrabajo-para-dirigir-tu-propio-negocio-es-motivo-de-despido-procedente-segun-los-tribunales/",
+   "title": "Utilizar el teletrabajo para dirigir tu propio negocio es motivo de despido procedente, según los tribunales",
+   "date_published": "2026-12-13T04:42:00Z",
+   "tags": [
+    "Laboral",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 5
+  },
+  {
+   "id": "https://confilegal.com/20261213-indefension-aprendida-mujeres-menores-violencia-hogar/",
+   "url": "https://confilegal.com/20261213-indefension-aprendida-mujeres-menores-violencia-hogar/",
+   "title": "Opinión | La indefensión aprendida: cuando mujeres y menores sienten que no hay escapatoria",
+   "date_published": "2026-12-13T04:41:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261213-moncloa-en-funciones-traspaso-poderes-sanchez-feijoo/",
+   "url": "https://confilegal.com/20261213-moncloa-en-funciones-traspaso-poderes-sanchez-feijoo/",
+   "title": "Opinión | Moncloa en funciones",
+   "date_published": "2026-12-13T04:40:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261213-supremo-destruccion-urnas-1-o-puigdemont/",
+   "url": "https://confilegal.com/20261213-supremo-destruccion-urnas-1-o-puigdemont/",
+   "title": "Opinión | Las urnas de Puigdemont: ni piezas de museo ni reliquias de la independencia",
+   "date_published": "2026-12-13T04:39:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261213-uco-investigacion-pedro-sanchez-aforamiento-caso-leire-diez/",
+   "url": "https://confilegal.com/20261213-uco-investigacion-pedro-sanchez-aforamiento-caso-leire-diez/",
+   "title": "Opinión | ¿Puede la UCO investigar a Pedro Sánchez sin autorización del Tribunal Supremo?",
+   "date_published": "2026-12-13T04:38:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 8
+  },
+  {
+   "id": "https://confilegal.com/20261213-cgpj-directrices-cepej-inteligencia-artificial-deepfakes-pruebas-judiciales/",
+   "url": "https://confilegal.com/20261213-cgpj-directrices-cepej-inteligencia-artificial-deepfakes-pruebas-judiciales/",
+   "title": "El CGPJ alerta a toda la carrera judicial sobre el riesgo de las pruebas falsas fabricadas con inteligencia artificial",
+   "date_published": "2026-12-12T23:45:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 4
+  },
+  {
    "id": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQeTZCZ2d2bHVkR2paaGZ6Z2FYYV9Oa0Nqcjl0RllmVndxNWd5bUVxelBLRGphOVE0OGJQWXlwTjUwRzFuOXVsbzhIb2l2NkRxbEZVRUNoSXlOYmNVRXJpMmowRFRLdzg4Q1VleGt1WVNMV0ZvU05iV0dOcl9Da0Z3SWI3cjRPVUtFemZHMXh5S0dNMnFEWUhLY3p4UWdiSzdUSzhSTmhkQUFyZVhjbEh0Qks5S0Nab1Vzb0NpazNVRlNVN1plM2llLWVFTWtYeWRZX1Y3TEkyYWVpemJkdWFBWkU3Vy05d3RhWXfSAYYCQVVfeXFMTUJrYy1FSGd1LXFLLVRIOFZzV0dWZ0ktQ3o3M0FsMTNreFRBNzhQbko0bGdMbjd3TlJVX0RwN0pTOURDYzM0THBWZGdpcUx0UVRwTm0xS0dLMGZUYzhPZ21RRmdFazBHM1pQM1pidm9LREN2dzZWTXpuekxiRjZqV1lHTGQtWUZRUkFlN2hEYU5XZF9kRUxEZDloYnhNZ0RkSDQ0XzFKWjNpVW5LMndQeUphUTFMTHRZOEFlS0t4QXZybVJjeV95R3ZaenJLMVJIRlF6cVNpOXBCSVoyUGl1OS1tekw0QkhsNExzVlpkTmhaNzVLbnhyZWd6Vmdpei14dVdXQjI5UQ?oc=5",
    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQeTZCZ2d2bHVkR2paaGZ6Z2FYYV9Oa0Nqcjl0RllmVndxNWd5bUVxelBLRGphOVE0OGJQWXlwTjUwRzFuOXVsbzhIb2l2NkRxbEZVRUNoSXlOYmNVRXJpMmowRFRLdzg4Q1VleGt1WVNMV0ZvU05iV0dOcl9Da0Z3SWI3cjRPVUtFemZHMXh5S0dNMnFEWUhLY3p4UWdiSzdUSzhSTmhkQUFyZVhjbEh0Qks5S0Nab1Vzb0NpazNVRlNVN1plM2llLWVFTWtYeWRZX1Y3TEkyYWVpemJkdWFBWkU3Vy05d3RhWXfSAYYCQVVfeXFMTUJrYy1FSGd1LXFLLVRIOFZzV0dWZ0ktQ3o3M0FsMTNreFRBNzhQbko0bGdMbjd3TlJVX0RwN0pTOURDYzM0THBWZGdpcUx0UVRwTm0xS0dLMGZUYzhPZ21RRmdFazBHM1pQM1pidm9LREN2dzZWTXpuekxiRjZqV1lHTGQtWUZRUkFlN2hEYU5XZF9kRUxEZDloYnhNZ0RkSDQ0XzFKWjNpVW5LMndQeUphUTFMTHRZOEFlS0t4QXZybVJjeV95R3ZaenJLMVJIRlF6cVNpOXBCSVoyUGl1OS1tekw0QkhsNExzVlpkTmhaNzVLbnhyZWd6Vmdpei14dVdXQjI5UQ?oc=5",
    "title": "El TSXG frena la expulsión de un portugués condenado por varios delitos por su arraigo y vínculos familiares",
@@ -557,174 +725,6 @@
    ],
    "_fuente": "Legal Today",
    "_importancia": -3
-  },
-  {
-   "id": "https://www.legaltoday.com/actualidad-juridica/eventos-juridicos/madrid-acogera-el-vii-congreso-nacional-de-abogados-de-victimas-y-responsabilidad-civil-2026-12-11/",
-   "url": "https://www.legaltoday.com/actualidad-juridica/eventos-juridicos/madrid-acogera-el-vii-congreso-nacional-de-abogados-de-victimas-y-responsabilidad-civil-2026-12-11/",
-   "title": "Madrid acogerá el «VII Congreso Nacional de Abogados de Víctimas y Responsabilidad Civil»",
-   "date_published": "2026-12-11T09:38:16Z",
-   "tags": [
-    "Civil",
-    "españa"
-   ],
-   "_fuente": "Legal Today",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.lawyerpress.com/2026/12/11/los-procuradores-de-madrid-premian-con-la-balanza-de-oro-a-consuelo-madrigal/",
-   "url": "https://www.lawyerpress.com/2026/12/11/los-procuradores-de-madrid-premian-con-la-balanza-de-oro-a-consuelo-madrigal/",
-   "title": "Los procuradores de Madrid premian con la Balanza de Oro a Consuelo Madrigal",
-   "date_published": "2026-12-11T09:26:36Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Lawyerpress",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/la-inteligencia-artificial-transforma-la-gestion-municipal-menos-burocracia-y-mas-analisis-juridico-2026-12-11/",
-   "url": "https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/la-inteligencia-artificial-transforma-la-gestion-municipal-menos-burocracia-y-mas-analisis-juridico-2026-12-11/",
-   "title": "La inteligencia artificial transforma la gestión municipal: menos burocracia y más análisis jurídico",
-   "date_published": "2026-12-11T09:04:28Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Legal Today",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.legaltoday.com/practica-juridica/derecho-fiscal/sentencia-neo-group-la-sustancia-del-holding-ya-no-basta-para-blindar-la-exencion-de-la-directiva-matriz-filial-2026-12-11/",
-   "url": "https://www.legaltoday.com/practica-juridica/derecho-fiscal/sentencia-neo-group-la-sustancia-del-holding-ya-no-basta-para-blindar-la-exencion-de-la-directiva-matriz-filial-2026-12-11/",
-   "title": "Sentencia NEO GROUP: la sustancia del holding ya no basta para blindar la exención de la Directiva matriz-filial",
-   "date_published": "2026-12-11T07:27:00Z",
-   "tags": [
-    "Tributario",
-    "españa"
-   ],
-   "_fuente": "Legal Today",
-   "_importancia": 4
-  },
-  {
-   "id": "https://www.legaltoday.com/opinion/articulos-de-opinion/por-que-no-hacemos-todo-lo-que-se-puede-hacer-2026-12-11/",
-   "url": "https://www.legaltoday.com/opinion/articulos-de-opinion/por-que-no-hacemos-todo-lo-que-se-puede-hacer-2026-12-11/",
-   "title": "¿Por qué no hacemos todo lo que se puede hacer?",
-   "date_published": "2026-12-11T06:56:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Legal Today",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.legaltoday.com/gestion-del-despacho/como-adaptar-la-tecnologia-al-estilo-de-comunicacion-del-cliente-2026-12-11/",
-   "url": "https://www.legaltoday.com/gestion-del-despacho/como-adaptar-la-tecnologia-al-estilo-de-comunicacion-del-cliente-2026-12-11/",
-   "title": "Cómo adaptar la tecnología al estilo de comunicación del cliente",
-   "date_published": "2026-12-11T06:21:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Legal Today",
-   "_importancia": 1
-  },
-  {
-   "id": "https://confilegal.com/20261211-consuelo-madrigal-balanza-oro-justicia-deterioro-institucional-procura-madrilena/",
-   "url": "https://confilegal.com/20261211-consuelo-madrigal-balanza-oro-justicia-deterioro-institucional-procura-madrilena/",
-   "title": "Consuelo Madrigal denuncia el «grave deterioro institucional» de España al recibir la Balanza de Oro de la Justicia",
-   "date_published": "2026-12-11T04:45:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://confilegal.com/20261211-icam-homenaje-abogados-50-anos-colegiacion-landaburu-cazorla/",
-   "url": "https://confilegal.com/20261211-icam-homenaje-abogados-50-anos-colegiacion-landaburu-cazorla/",
-   "title": "El ICAM rinde homenaje a la abogacía de la Transición y nombra colegiados de honor a Belén Landáburu y Luis María Cazorla",
-   "date_published": "2026-12-11T04:44:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 0
-  },
-  {
-   "id": "https://confilegal.com/20261211-asufin-pide-que-se-sancione-a-los-bancos-que-no-devuelven-el-dinero-a-las-victimas-de-fraude-online-tras-la-sentencia-del-tjue/",
-   "url": "https://confilegal.com/20261211-asufin-pide-que-se-sancione-a-los-bancos-que-no-devuelven-el-dinero-a-las-victimas-de-fraude-online-tras-la-sentencia-del-tjue/",
-   "title": "ASUFIN pide que se sancione a los bancos que no devuelven el dinero a las víctimas de fraude online tras la sentencia del TJUE",
-   "date_published": "2026-12-11T04:43:00Z",
-   "tags": [
-    "Penal",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 11
-  },
-  {
-   "id": "https://confilegal.com/20261211-la-ley-lider-transforma-la-vivienda-en-madrid-cambian-las-licencias-el-suelo-y-los-proyectos-urbanisticos/",
-   "url": "https://confilegal.com/20261211-la-ley-lider-transforma-la-vivienda-en-madrid-cambian-las-licencias-el-suelo-y-los-proyectos-urbanisticos/",
-   "title": "La Ley LIDER transforma la vivienda en Madrid: cambian las licencias, el suelo y los proyectos urbanísticos",
-   "date_published": "2026-12-11T04:42:00Z",
-   "tags": [
-    "Civil",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://confilegal.com/20261211-hogan-lovells-cadwalader-cahill-gordon-reindel-fusion/",
-   "url": "https://confilegal.com/20261211-hogan-lovells-cadwalader-cahill-gordon-reindel-fusion/",
-   "title": "Hogan Lovells Cadwalader y Cahill Gordon & Reindel inician conversaciones para fusionarse en un solo despacho",
-   "date_published": "2026-12-11T04:41:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQY3FPT1BUd2gxSHBuVElZX1RLVUlkVGlEekxmcW9QTW1aTmw3dE1Ic2o3bEUtV3V3SE1PTTFtdElTaDl1NXJJRzNBQ0ZYTkZNeENIaVlrMDhOX3EzUHdxQmVrMTZvZHR4NTI5MDd0RFNvVDNEVkZRcTRCb3hZWVA1MTYybWctU0lzQl83ekZiMlRMTUdYaVoycVN2VWRNejFzMHJhZ09Zd0M1SmVXOXkyQ2w5UTJjdHJKZzNka3I1TEJLLXNyWDhqcmVVZEgwdGlN0gHsAUFVX3lxTE5JUTVmSFZpdlo1alZjUXRzM2dCbXdsR0xabDdqQTJZdHlISXlKM0xPcjE4a3ZpeWRaODMwRmx6NmR0NFRPUkFTcVVGSmRHaVlidTIwanF2RmRQdkFpOHFRekQzY19Yc2pRblp4VV9VdjIyOS12UUhGTkxmTjlXeTJUSzBnNlpod1hIOFd0OXhXbXRCWVMyU01KMUV4d2VLclVZT3l3OEs4U1A5blJoa3Y0Qk8zUF9scUVVRzQ0MnN0WV8tREVocmZFdjAzX1U3RE80cWh4YlRfbFUwdnZaT3lCWl9qUHlEd0NIcUNY?oc=5",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQY3FPT1BUd2gxSHBuVElZX1RLVUlkVGlEekxmcW9QTW1aTmw3dE1Ic2o3bEUtV3V3SE1PTTFtdElTaDl1NXJJRzNBQ0ZYTkZNeENIaVlrMDhOX3EzUHdxQmVrMTZvZHR4NTI5MDd0RFNvVDNEVkZRcTRCb3hZWVA1MTYybWctU0lzQl83ekZiMlRMTUdYaVoycVN2VWRNejFzMHJhZ09Zd0M1SmVXOXkyQ2w5UTJjdHJKZzNka3I1TEJLLXNyWDhqcmVVZEgwdGlN0gHsAUFVX3lxTE5JUTVmSFZpdlo1alZjUXRzM2dCbXdsR0xabDdqQTJZdHlISXlKM0xPcjE4a3ZpeWRaODMwRmx6NmR0NFRPUkFTcVVGSmRHaVlidTIwanF2RmRQdkFpOHFRekQzY19Yc2pRblp4VV9VdjIyOS12UUhGTkxmTjlXeTJUSzBnNlpod1hIOFd0OXhXbXRCWVMyU01KMUV4d2VLclVZT3l3OEs4U1A5blJoa3Y0Qk8zUF9scUVVRzQ0MnN0WV8tREVocmZFdjAzX1U3RE80cWh4YlRfbFUwdnZaT3lCWl9qUHlEd0NIcUNY?oc=5",
-   "title": "Una mujer que vivió 34 años con su compañero se queda sin pensión de viudedad en Ferrol",
-   "date_published": "2026-12-11T04:03:41Z",
-   "tags": [
-    "Laboral",
-    "galicia"
-   ],
-   "_fuente": "La Voz de Galicia",
-   "_importancia": 4
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMikAJBVV95cUxON1B2eElLbGxIVTJFRUtBOVJ4TlJMSVpIM3ZfVFhNanFCWHdiSEVIUFhQbmtiQkREdzlxNTBxenlvLURYMlNGd0FuOXVSZ3ZnclZEX0xIQ0RrMXFDYWdXRWxTR2R4dHNaZHNqUUNfT1lwdWRhU1ZVNm1NY3pqWEhBTzh5eWxQcHYwM1UxMDRXNTMydV9qNWt2c3ktXzVaalVGaGxKcC12TDFURDlQS0NzSFhNMjVNamw4amZuWWdRTmNnSUxHODRPeVdPM1pGNEJodGFuQTg2WjM5RXhiaG5ITDI0eG5KSzRPaU82Mlhoc1o3TGpEMkwwSXFEUE1LZnFkTzBsMGRvcW03RVpkR002MdIBrAJBVV95cUxOckR5UVM5bnBydEstZW1Ea2Fod28xbDVsLWU4bE50UFpmWDIzRkt4WnBLNkxyWEVGVFNyZWU1SnFaaG1WUFRURGFLV0kzU0VsRFZfQjVXZDhPQldjekpfcmI1WFF4b00yNjE4cjhXZVJDWVUwZElaQUFSY2RUMGdUbXJ0TGtEbTJFYlppWm96SWt2VzJkOFdCMmpSYkh1RUpFTDlob0ZxbldhTDFGM2lNZGZRQzdTdGRtYUZjNFdMU2hFWXRRV0M3UnZRTFc4NU9lMF9nOFdlUzUzbmlNemJYaWRwX3NFM0xvcmRzQzRLNEMzbTVUc1dIMFpyR3dHbkJNYTZINUFtNWhpRURab1I3d1lhaEYtbWl6QmFFZm1lXzlveS1OclJsdVkwRU4?oc=5",
-   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxON1B2eElLbGxIVTJFRUtBOVJ4TlJMSVpIM3ZfVFhNanFCWHdiSEVIUFhQbmtiQkREdzlxNTBxenlvLURYMlNGd0FuOXVSZ3ZnclZEX0xIQ0RrMXFDYWdXRWxTR2R4dHNaZHNqUUNfT1lwdWRhU1ZVNm1NY3pqWEhBTzh5eWxQcHYwM1UxMDRXNTMydV9qNWt2c3ktXzVaalVGaGxKcC12TDFURDlQS0NzSFhNMjVNamw4amZuWWdRTmNnSUxHODRPeVdPM1pGNEJodGFuQTg2WjM5RXhiaG5ITDI0eG5KSzRPaU82Mlhoc1o3TGpEMkwwSXFEUE1LZnFkTzBsMGRvcW03RVpkR002MdIBrAJBVV95cUxOckR5UVM5bnBydEstZW1Ea2Fod28xbDVsLWU4bE50UFpmWDIzRkt4WnBLNkxyWEVGVFNyZWU1SnFaaG1WUFRURGFLV0kzU0VsRFZfQjVXZDhPQldjekpfcmI1WFF4b00yNjE4cjhXZVJDWVUwZElaQUFSY2RUMGdUbXJ0TGtEbTJFYlppWm96SWt2VzJkOFdCMmpSYkh1RUpFTDlob0ZxbldhTDFGM2lNZGZRQzdTdGRtYUZjNFdMU2hFWXRRV0M3UnZRTFc4NU9lMF9nOFdlUzUzbmlNemJYaWRwX3NFM0xvcmRzQzRLNEMzbTVUc1dIMFpyR3dHbkJNYTZINUFtNWhpRURab1I3d1lhaEYtbWl6QmFFZm1lXzlveS1OclJsdVkwRU4?oc=5",
-   "title": "El TSXG obliga a Educación a cubrir las plazas de catedrático que quedaron vacantes en una oposición anulada parcialmente",
-   "date_published": "2026-12-11T04:01:52Z",
-   "tags": [
-    "General",
-    "galicia"
-   ],
-   "_fuente": "La Voz de Galicia",
-   "_importancia": 8
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUC1kVzQyQ0tpWkZpVHNSdHNzSlJ1Qm9XRkNvakY3NEVGLWNPSWtKUE9neUJIUVNFU1dEeWVDaUhybWhsR3hubzhIN2I4YVdpekJlRVpuVktNNG5JQlFQWHhFdFJsTjdxbnQ0dFRCZ3ltVlIxQXhVMTltX1M5V2t5MzR4azVwbmZNUVVVSno3OGNTcE9yLXJKeHJybXZKVXVIRjVMNlhnMEpZRWVTdmw2M3p0VGdiSEdIQ25mT0h2N1ZuYzFmZlBQMTVlaUl3Tzg?oc=5",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUC1kVzQyQ0tpWkZpVHNSdHNzSlJ1Qm9XRkNvakY3NEVGLWNPSWtKUE9neUJIUVNFU1dEeWVDaUhybWhsR3hubzhIN2I4YVdpekJlRVpuVktNNG5JQlFQWHhFdFJsTjdxbnQ0dFRCZ3ltVlIxQXhVMTltX1M5V2t5MzR4azVwbmZNUVVVSno3OGNTcE9yLXJKeHJybXZKVXVIRjVMNlhnMEpZRWVTdmw2M3p0VGdiSEdIQ25mT0h2N1ZuYzFmZlBQMTVlaUl3Tzg?oc=5",
-   "title": "El TSXG desestima el recurso contra la estabilización de empleo de 2022 en Poio",
-   "date_published": "2026-12-11T04:00:00Z",
-   "tags": [
-    "General",
-    "galicia"
-   ],
-   "_fuente": "Diario de Pontevedra",
-   "_importancia": 8
   }
  ]
 }
