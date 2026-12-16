@@ -1,6 +1,285 @@
 {
- "updated": "2026-12-16T01:19:41Z",
+ "updated": "2026-12-16T16:04:10Z",
  "items": [
+  {
+   "title": "Sin techo, pero con vistas al precipicio: lo que el TJUE y el Supremo dicen (y no dicen) de las hipotecas variables",
+   "url": "https://www.economistjurist.es/articulos-juridicos-destacados/sin-techo-pero-con-vistas-al-precipicio-lo-que-el-tjue-y-el-supremo-dicen-y-no-dicen-de-las-hipotecas-variables/",
+   "source": "Economist & Jurist",
+   "date": "2026-12-16T15:00:52Z",
+   "area": "civil",
+   "scope": "españa",
+   "score": 7
+  },
+  {
+   "title": "Una empresa es condenada a indemnizar con 7.500 euros a un empleado al que despidió tras comunicar su paternidad a los dos días de empezar a trabajar",
+   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/una-empresa-es-condenada-a-indemnizar-con-7-500-euros-a-un-empleado-al-que-despidio-tras-comunicar-su-paternidad-a-los-dos-dias-de-empezar-a-trabajar/",
+   "source": "Economist & Jurist",
+   "date": "2026-12-16T15:00:47Z",
+   "area": "penal",
+   "scope": "españa",
+   "score": 1
+  },
+  {
+   "title": "El Consejo Andaluz de Colegios de Abogados inaugura su nueva sede en la calle Laguna de Antequera",
+   "url": "https://www.economistjurist.es/noticias-juridicas/el-consejo-andaluz-de-colegios-de-abogados-inaugura-su-nueva-sede-en-la-calle-laguna-de-antequera/",
+   "source": "Economist & Jurist",
+   "date": "2026-12-16T15:00:40Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 1
+  },
+  {
+   "title": "Automatizar sin deshumanizar: el equilibrio entre tecnología y criterio jurídico en los despachos",
+   "url": "https://www.economistjurist.es/articulos-juridicos-destacados/automatizar-sin-deshumanizar-el-equilibrio-entre-tecnologia-y-criterio-juridico-en-los-despachos/",
+   "source": "Economist & Jurist",
+   "date": "2026-12-16T15:00:26Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 1
+  },
+  {
+   "title": "Foro Judicial Independiente apela la decisión de Pedraz de obligarle a compartir acusación popular con el PP en el ‘caso Leire Díez’",
+   "url": "https://confilegal.com/20261216-foro-judicial-independiente-apelacion-acusacion-popular-caso-leire-diez/",
+   "source": "Confilegal",
+   "date": "2026-12-16T13:10:30Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 2
+  },
+  {
+   "title": "El juez Carretero cita a Manos Limpias para ratificar su denuncia contra Tezanos por presunta manipulación del CIS",
+   "url": "https://confilegal.com/20261216-un-juzgado-cita-a-manos-limpias-para-ratificar-su-denuncia-contra-tezanos-por-presunta-manipulacion-del-cis/",
+   "source": "Confilegal",
+   "date": "2026-12-16T13:08:42Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 2
+  },
+  {
+   "title": "Julio González García dirigirá Contratación Pública en F&J Martín Abogados",
+   "url": "https://www.lawyerpress.com/2026/12/16/julio-gonzalez-garcia-dirigira-contratacion-publica-en-fj-martin-abogados/",
+   "source": "Lawyerpress",
+   "date": "2026-12-16T12:41:38Z",
+   "area": "administrativo",
+   "scope": "españa",
+   "score": 1
+  },
+  {
+   "title": "El Consejo Andaluz de Colegios de Abogados inaugura su nueva sede en Antequera",
+   "url": "https://www.lawyerpress.com/2026/12/16/el-consejo-andaluz-de-colegios-de-abogados-inaugura-su-nueva-sede-en-antequera/",
+   "source": "Lawyerpress",
+   "date": "2026-12-16T12:36:08Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 1
+  },
+  {
+   "title": "Guillaume Deroubaix, nuevo consejero delegado del Grupo Lefebvre",
+   "url": "https://www.lawyerpress.com/2026/12/16/guillaume-deroubaix-nuevo-consejero-delegado-del-grupo-lefebvre/",
+   "source": "Lawyerpress",
+   "date": "2026-12-16T12:31:54Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 1
+  },
+  {
+   "title": "El Colegio de Abogados de A Coruña y AEDAF acuerdan organizar formación tributaria conjunta",
+   "url": "https://www.lawyerpress.com/2026/12/16/el-colegio-de-abogados-de-a-coruna-y-aedaf-acuerdan-organizar-formacion-tributaria-conjunta/",
+   "source": "Lawyerpress",
+   "date": "2026-12-16T12:26:56Z",
+   "area": "tributario",
+   "scope": "galicia",
+   "score": 6
+  },
+  {
+   "title": "act legal Spain se incorpora a una plataforma de cooperación jurídica en Shanghái",
+   "url": "https://www.lawyerpress.com/2026/12/16/act-legal-spain-se-incorpora-a-una-plataforma-de-cooperacion-juridica-en-shanghai/",
+   "source": "Lawyerpress",
+   "date": "2026-12-16T12:21:30Z",
+   "area": "general",
+   "scope": "españa",
+   "score": -3
+  },
+  {
+   "title": "Las materias reforzadas en junta y consejo: recomendaciones para una adecuada regulación",
+   "url": "https://www.lawyerpress.com/2026/12/16/las-materias-reforzadas-en-junta-y-consejo-recomendaciones-para-una-adecuada-regulacion/",
+   "source": "Lawyerpress",
+   "date": "2026-12-16T12:05:14Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 1
+  },
+  {
+   "title": "Demanda de defensa frente a un escrito de acusación",
+   "url": "https://www.economistjurist.es/premium/sala-2-0/demanda-de-defensa-frente-a-un-escrito-de-acusacion/",
+   "source": "Economist & Jurist",
+   "date": "2026-12-16T11:32:48Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 1
+  },
+  {
+   "title": "Sin pensión de 4.000 euros, pero al frente del consejo: la salida que el Supremo señala a una exesposa",
+   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/sin-pension-de-4-000-euros-pero-al-frente-del-consejo-la-salida-que-el-supremo-senala-a-una-exesposa/",
+   "source": "Economist & Jurist",
+   "date": "2026-12-16T11:00:56Z",
+   "area": "laboral",
+   "scope": "españa",
+   "score": 1
+  },
+  {
+   "title": "Ana Escribá, directora del Grado en Derecho de la VIU: «No debemos formar juristas dependientes de la IA, sino juristas capaces de utilizarla con criterio»",
+   "url": "https://www.economistjurist.es/zbloque-1/ana-escriba-directora-del-grado-en-derecho-de-la-viu-no-debemos-formar-juristas-dependientes-de-la-ia-sino-juristas-capaces-de-utilizarla-con-criterio/",
+   "source": "Economist & Jurist",
+   "date": "2026-12-16T11:00:43Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 1
+  },
+  {
+   "title": "La justicia rechaza suspender las obras de varios pisos turísticos y locales comerciales pese a que se abrieron huecos hacia el patio interior de la comunidad",
+   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/la-justicia-rechaza-suspender-las-obras-de-varios-pisos-turisticos-y-locales-comerciales-pese-a-que-se-abrieron-huecos-hacia-el-patio-interior-de-la-comunidad/",
+   "source": "Economist & Jurist",
+   "date": "2026-12-16T11:00:30Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 1
+  },
+  {
+   "title": "La Audiencia Nacional absuelve al exministro Jorge Fernández Díaz de la acusación de 10 delitos, pero le condena por la comisión de tres a 12 años de cárcel",
+   "url": "https://www.economistjurist.es/articulos-juridicos-destacados/la-audiencia-nacional-absuelve-al-exministro-jorge-fernandez-diaz-de-la-acusacion-de-10-delitos-pero-le-condena-por-la-comision-de-tres-a-12-anos-de-carcel/",
+   "source": "Economist & Jurist",
+   "date": "2026-12-16T11:00:18Z",
+   "area": "penal",
+   "scope": "españa",
+   "score": 7
+  },
+  {
+   "title": "El Tribunal Supremo declara que la contratación de emergencia no exime de obtener una concesión para ocupar el dominio público marítimo-terrestre",
+   "url": "https://www.economistjurist.es/articulos-juridicos-destacados/el-tribunal-supremo-declara-que-la-contratacion-de-emergencia-no-exime-de-obtener-una-concesion-para-ocupar-el-dominio-publico-maritimo-terrestre/",
+   "source": "Economist & Jurist",
+   "date": "2026-12-16T06:00:53Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 7
+  },
+  {
+   "title": "El TSJ de Madrid declara improcedente el despido de un alto directivo de Acciona: deberá readmitirlo o indemnizarlo con 1,85 millones",
+   "url": "https://confilegal.com/20261216-despido-improcedente-directivo-acciona-indemnizacion/",
+   "source": "Confilegal",
+   "date": "2026-12-16T04:45:00Z",
+   "area": "laboral",
+   "scope": "españa",
+   "score": 5
+  },
+  {
+   "title": "Apenas 120.000€ de indemnización por la muerte de un joven al que la sanidad pública no detectó un tumor cerebral",
+   "url": "https://confilegal.com/20261216-apenas-120-000e-de-indemnizacion-por-la-muerte-de-un-joven-al-que-la-sanidad-publica-no-detecto-un-tumor-cerebral/",
+   "source": "Confilegal",
+   "date": "2026-12-16T04:44:00Z",
+   "area": "civil",
+   "scope": "españa",
+   "score": 2
+  },
+  {
+   "title": "Diego García, candidato a renovar como decano del Colegio de Abogados de Elche: «Nuestro mejor aval es el trabajo bien hecho»",
+   "url": "https://confilegal.com/20261216-diego-garcia-reeleccion-decano-abogacia-elche/",
+   "source": "Confilegal",
+   "date": "2026-12-16T04:43:00Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 4
+  },
+  {
+   "title": "El ICAM aprueba un presupuesto de 34,9 millones para 2027 con una subida de cuotas del 3,9 %",
+   "url": "https://confilegal.com/20261216-icam-presupuesto-2027-cuotas-cuota-cero-icam-digital/",
+   "source": "Confilegal",
+   "date": "2026-12-16T04:42:00Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 7
+  },
+  {
+   "title": "Lefebvre nombra a Guillaume Deroubaix nuevo consejero delegado en plena carrera por la inteligencia artificial",
+   "url": "https://confilegal.com/20261216-guillaume-deroubaix-consejero-delegado-grupo-lefebvre-julien-tanguy/",
+   "source": "Confilegal",
+   "date": "2026-12-16T04:41:00Z",
+   "area": "general",
+   "scope": "españa",
+   "score": -2
+  },
+  {
+   "title": "Opinión | Cambiar de residencia fiscal tras la STS 1262/2026: Ausencias esporádicas, núcleo económico y Derecho fiscal internacional",
+   "url": "https://confilegal.com/20261216-residencia-fiscal-agencia-tributaria-caso-shakira/",
+   "source": "Confilegal",
+   "date": "2026-12-16T04:40:00Z",
+   "area": "tributario",
+   "scope": "españa",
+   "score": 2
+  },
+  {
+   "title": "Opinión | La intangibilidad de la labor profesional del abogado",
+   "url": "https://confilegal.com/20261216-intangibilidad-labor-profesional-abogado/",
+   "source": "Confilegal",
+   "date": "2026-12-16T04:40:00Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 2
+  },
+  {
+   "title": "Opinión | La ley ampara, sin duda alguna, el retorno del ministro Marlaska a la carrera judicial; ese es el problema",
+   "url": "https://confilegal.com/20261216-marlaska-retorno-judicatura-politizacion-judicial/",
+   "source": "Confilegal",
+   "date": "2026-12-16T04:40:00Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 2
+  },
+  {
+   "title": "Publicado el Real Decreto sobre revalorización de pensiones para 2027",
+   "url": "https://www.iberley.es/noticias/publicado-real-decreto-revalorizacion-pensiones-2027-37385",
+   "source": "Iberley",
+   "date": "2026-12-16T00:00:00Z",
+   "area": "laboral",
+   "scope": "españa",
+   "score": 7
+  },
+  {
+   "title": "El TJUE desestima recurso por vulneración del principio de subsidiariedad",
+   "url": "https://www.iberley.es/noticias/el-tjue-desestima-recurso-vulneracion-principio-subsidiariedad-37390",
+   "source": "Iberley",
+   "date": "2026-12-16T00:00:00Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 8
+  },
+  {
+   "title": "El TJUE declara que Eslovaquia discriminó a alumnos gitanos",
+   "url": "https://www.iberley.es/noticias/el-tjue-declara-que-eslovaquia-discrimino-alumnos-gitanos-37389",
+   "source": "Iberley",
+   "date": "2026-12-16T00:00:00Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 8
+  },
+  {
+   "title": "La cesta de Navidad, ¿tengo que declararla?",
+   "url": "https://www.iberley.es/noticias/la-cesta-navidad-tengo-que-declararla-37378",
+   "source": "Iberley",
+   "date": "2026-12-16T00:00:00Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 2
+  },
+  {
+   "title": "La DGT aclara el IVA de los servicios de cementerio municipal",
+   "url": "https://www.iberley.es/noticias/la-dgt-aclara-iva-los-servicios-cementerio-municipal-37344",
+   "source": "Iberley",
+   "date": "2026-12-16T00:00:00Z",
+   "area": "tributario",
+   "scope": "españa",
+   "score": 2
+  },
   {
    "title": "El CGPJ aprueba el plan de formación de la 77 promoción de jueces, que incorpora la inteligencia artificial",
    "url": "https://confilegal.com/20261216-cgpj-plan-docente-escuela-judicial-77-promocion-carrera-judicial/",
@@ -279,6 +558,15 @@
    "area": "general",
    "scope": "españa",
    "score": 2
+  },
+  {
+   "title": "Fichaje por huella: STIS de León avala su uso en una empresa cárnica",
+   "url": "https://www.iberley.es/noticias/fichaje-huella-stis-leon-avala-su-uso-una-empresa-carnica-37384",
+   "source": "Iberley",
+   "date": "2026-12-15T00:00:00Z",
+   "area": "mercantil",
+   "scope": "españa",
+   "score": -2
   },
   {
    "title": "La AEPD actualiza su guía de protección de datos en educación",
@@ -956,6 +1244,15 @@
    "score": 1
   },
   {
+   "title": "El TSXG obliga a Educación a cubrir las plazas de catedrático que quedaron vacantes en una oposición anulada parcialmente",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxON1B2eElLbGxIVTJFRUtBOVJ4TlJMSVpIM3ZfVFhNanFCWHdiSEVIUFhQbmtiQkREdzlxNTBxenlvLURYMlNGd0FuOXVSZ3ZnclZEX0xIQ0RrMXFDYWdXRWxTR2R4dHNaZHNqUUNfT1lwdWRhU1ZVNm1NY3pqWEhBTzh5eWxQcHYwM1UxMDRXNTMydV9qNWt2c3ktXzVaalVGaGxKcC12TDFURDlQS0NzSFhNMjVNamw4amZuWWdRTmNnSUxHODRPeVdPM1pGNEJodGFuQTg2WjM5RXhiaG5ITDI0eG5KSzRPaU82Mlhoc1o3TGpEMkwwSXFEUE1LZnFkTzBsMGRvcW03RVpkR002MdIBrAJBVV95cUxOckR5UVM5bnBydEstZW1Ea2Fod28xbDVsLWU4bE50UFpmWDIzRkt4WnBLNkxyWEVGVFNyZWU1SnFaaG1WUFRURGFLV0kzU0VsRFZfQjVXZDhPQldjekpfcmI1WFF4b00yNjE4cjhXZVJDWVUwZElaQUFSY2RUMGdUbXJ0TGtEbTJFYlppWm96SWt2VzJkOFdCMmpSYkh1RUpFTDlob0ZxbldhTDFGM2lNZGZRQzdTdGRtYUZjNFdMU2hFWXRRV0M3UnZRTFc4NU9lMF9nOFdlUzUzbmlNemJYaWRwX3NFM0xvcmRzQzRLNEMzbTVUc1dIMFpyR3dHbkJNYTZINUFtNWhpRURab1I3d1lhaEYtbWl6QmFFZm1lXzlveS1OclJsdVkwRU4?oc=5",
+   "source": "La Voz de Galicia",
+   "date": "2026-12-12T05:39:04Z",
+   "area": "general",
+   "scope": "galicia",
+   "score": 8
+  },
+  {
    "title": "Maia Román toma posesión como consejera en el CGAE tras proclamarse decana del Colegio de Alcalá de Henares",
    "url": "https://confilegal.com/20261212-maia-roman-toma-posesion-consejera-pleno-cgae/",
    "source": "Confilegal",
@@ -1053,303 +1350,6 @@
    "area": "general",
    "scope": "galicia",
    "score": 4
-  },
-  {
-   "title": "La abogacía joven se rebela contra la cultura del sacrificio: «El abogado sénior vive para trabajar y el abogado júnior trabaja para vivir»",
-   "url": "https://confilegal.com/20261211-abogacia-joven-salud-mental-conciliacion-presion-laboral/",
-   "source": "Confilegal",
-   "date": "2026-12-11T18:59:14Z",
-   "area": "general",
-   "scope": "españa",
-   "score": 4
-  },
-  {
-   "title": "El Tribunal Supremo avisa a las empresas: el fraude interno crece donde faltan controles",
-   "url": "https://www.lawyerpress.com/2026/12/11/el-tribunal-supremo-avisa-a-las-empresas-el-fraude-interno-crece-donde-faltan-controles/",
-   "source": "Lawyerpress",
-   "date": "2026-12-11T17:47:46Z",
-   "area": "penal",
-   "scope": "españa",
-   "score": 7
-  },
-  {
-   "title": "Abogacía Española entrega sus Premios Derechos Humanos y rinde homenaje a la abogada Meryem Oulad",
-   "url": "https://www.lawyerpress.com/2026/12/11/abogacia-espanola-entrega-sus-premios-derechos-humanos-y-rinde-homenaje-a-la-abogada-meryem-oulad/",
-   "source": "Lawyerpress",
-   "date": "2026-12-11T17:42:48Z",
-   "area": "general",
-   "scope": "españa",
-   "score": -1
-  },
-  {
-   "title": "La abogacía joven europea reclama un cambio en la cultura de trabajo para proteger la salud mental y la conciliación",
-   "url": "https://www.lawyerpress.com/2026/12/11/la-abogacia-joven-europea-reclama-un-cambio-en-la-cultura-de-trabajo-para-proteger-la-salud-mental-y-la-conciliacion/",
-   "source": "Lawyerpress",
-   "date": "2026-12-11T17:31:43Z",
-   "area": "general",
-   "scope": "españa",
-   "score": 3
-  },
-  {
-   "title": "Premian al magistrado del TSXG Fernando Lousada por aplicar los derechos humanos en sus sentencias",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbjBDeUgwSVVsZHM0MDhYeFZVTmxqLV9tZnBXYUNma2N3dkpJWElPcG5ZSE92SHROaTUxbGQ4cUF2Z1VKSHNCdDh5QkxNUUpTdkRPVVdVLV9YclA1R3Jlb3VvQzBnR2xkXzJjZ1NVdklMUWJHaml6SnBFZjhOM2poQjF0Tk4wclZZZTdjbTZVU0dlV3ZWWEp4cXhnbGRWSk1IOWp1MGVTR3VvaEpqVUdxU0Q2RkQxT1hiZ2NZVm1fQjJISEVrVlUyMXVZM2VTX2VheWc?oc=5",
-   "source": "GaliciaXa",
-   "date": "2026-12-11T17:19:11Z",
-   "area": "general",
-   "scope": "galicia",
-   "score": 11
-  },
-  {
-   "title": "El juzgado pide a la Comunidad de Madrid información y documentación sobre el ático de Chamberí",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNzRLdGR1MU1OeWZtZ2MtVjduSWtvX2hocUZKU2puX3dZd0lMbFFhV3BRSkRaQ2llRHd2dy1fZjBxYVNCNFB5clJXN01tTXdzVGthbnZidmQ5eTdKVnhlZEc3bS0xY0NNNDNfTFlSemdNdmQ4VnFQOG53UkZjb3ltYmlpdldMeGZsckdMMXZTYXJuQmN1OWc4eHRPRnZoajBicEdnellYV1o1Ukl3QlRFLVhlaEp6ZnPSAbwBQVVfeXFMTjV1TzJIMXcwdTVIRWRkV0wtOUZBMmJaVVcyb0MxREd3M0doZ1FDS0NURUZIRk9lRHhoVjk2SmUwcG0yTEZWYWIyRTRObnMyY0dyTVVtQmx3YnczWGRLQnQxcl9ZaHMwOTI0ak01SlM5SzUtSTkweVBCRTBlbDZHUW5rMklyRTVBUkNSc2pnMklUNEZQMk9QVnM0b0FpSEsxeHhhTzFaQ0h1eVg5LU1va0I3d0hKZGJweWxaVlc?oc=5",
-   "source": "El Progreso de Lugo",
-   "date": "2026-12-11T17:17:30Z",
-   "area": "general",
-   "scope": "galicia",
-   "score": 4
-  },
-  {
-   "title": "La Fiscalía se opone a retirar el pasaporte a Begoña Gómez y niega que la derrota de Sánchez justifique un riesgo de fuga",
-   "url": "https://confilegal.com/20261211-la-fiscalia-se-opone-a-retirar-el-pasaporte-a-begona-gomez-y-niega-que-la-derrota-de-sanchez-justifique-un-riesgo-de-fuga/",
-   "source": "Confilegal",
-   "date": "2026-12-11T17:14:57Z",
-   "area": "penal",
-   "scope": "españa",
-   "score": 4
-  },
-  {
-   "title": "El Supremo tumba la autorización del Gobierno para conectar eléctricamente Ceuta con la Península por no evaluar los riesgos",
-   "url": "https://confilegal.com/20261211-el-supremo-tumba-la-autorizacion-del-gobierno-para-conectar-electricamente-ceuta-con-la-peninsula-por-no-evaluar-los-riesgos/",
-   "source": "Confilegal",
-   "date": "2026-12-11T15:45:23Z",
-   "area": "general",
-   "scope": "españa",
-   "score": 2
-  },
-  {
-   "title": "El TSXG obliga a Hacienda a devolver 376.000 euros de IRPF a marineros de Vigo, Baiona y Marín que faenaron en caladeros del extranjero",
-   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPaThtcmQ0OHVKN3A5U002R3hSSEhaMldpRkNrQklIeUx2ZHNaWGJPajZmX3g1RGxaSHpUOUNBWER1NVNSZW04NkJZQ2pueVZzd25WSS1wNmZOdVVsbTZXQjY2c0RfbDFwYllaanhGMkZXZkxpSnp2cWphdFBvWkpGVG1PUWhoS3FpMUdoWEo1MmQ1S3ZRNjJPMk42OUNtXzQ4ci02RHFaTVhXc29nRU1WRUZKNlBNZnVsTzVWcXV3RWE2TU1tV0lxcEFsUXotc2tvSWNjTWhndFQwXy11a0ZibmJXZ09XTXE5YlNDVlFYeEJZSGhIMmlnbTNvX3d0cW9nN21HVDR4VFZoODZHeVg1Njd6VUJiZnJhU29qVFZGdFd6UdIBvgJBVV95cUxOZklYZG10ODBFTFExd1pTS2w1NHJsVzhIZzZibUZxbHNnU0tWMWs4ZlFKOTVLaHBCT1ZPaXVQMmtnTVNYcG45eFZxTWI5Q1NlbGxOOVlvbTVCR0YwaklFVHF2SlM4YzAtSk41V0RnaWlBN0xpdnlQUHBHd25lZC1YU2xoVzJFNXBib0VFdE01Q0cxNmRZa2RDR0E1dWVPRXBaZzVXYTY5enJ6bGVPenE0UG1PMEhaQkZTYXNrcGotU0MwdmIxTDl2WHZYWEdGRl9aR0xOU0ppRGlRY0plb2xqRlIzNTdOdEJOeWd0b0l3Q29PSEV4VGpvVXFjWk8wZmlxYkoyNnZ5MVFmNGU4ZGN1NFVUc2ZkelNpZW5kTk1rRGkwS0lHZW1QX1V3RS0wNWdTRk1vMDBvNEpZZEFHQVE?oc=5",
-   "source": "La Voz de Galicia",
-   "date": "2026-12-11T15:34:44Z",
-   "area": "tributario",
-   "scope": "galicia",
-   "score": 11
-  },
-  {
-   "title": "Una abogada sancionada por su colegio no tendrá que indemnizar al cliente pese a presentar su recurso fuera de plazo",
-   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/una-abogada-sancionada-por-su-colegio-no-tendra-que-indemnizar-al-cliente-pese-a-presentar-su-recurso-fuera-de-plazo/",
-   "source": "Economist & Jurist",
-   "date": "2026-12-11T15:00:57Z",
-   "area": "administrativo",
-   "scope": "españa",
-   "score": 1
-  },
-  {
-   "title": "Festivos y descanso semanal: ¿hay que compensarlo?",
-   "url": "https://www.economistjurist.es/articulos-juridicos-destacados/festivos-y-descanso-semanal-hay-que-compensarlo/",
-   "source": "Economist & Jurist",
-   "date": "2026-12-11T15:00:57Z",
-   "area": "general",
-   "scope": "españa",
-   "score": 1
-  },
-  {
-   "title": "Valeria Volovikova, abogada penalista: «El consentimiento del acusado no puede servir para dar por probado lo que nunca ocurrió»",
-   "url": "https://www.economistjurist.es/entrevistas/valeria-volovikova-abogada-penalista-el-consentimiento-del-acusado-no-puede-servir-para-dar-por-probado-lo-que-nunca-ocurrio/",
-   "source": "Economist & Jurist",
-   "date": "2026-12-11T15:00:13Z",
-   "area": "penal",
-   "scope": "españa",
-   "score": 1
-  },
-  {
-   "title": "Puso a su nombre el perro de su pareja como un favor y, tras romper, él le exigió pagar los gastos de los dos",
-   "url": "https://www.economistjurist.es/articulos-juridicos-destacados/derecho-procesal/puso-a-su-nombre-el-perro-de-su-pareja-como-un-favor-y-tras-romper-el-le-exigio-pagar-los-gastos-de-los-dos/",
-   "source": "Economist & Jurist",
-   "date": "2026-12-11T15:00:03Z",
-   "area": "general",
-   "scope": "españa",
-   "score": 1
-  },
-  {
-   "title": "Bolaños defiende que el Gobierno de Sánchez ha dejado trabajar a la Fiscalía «sin ninguna injerencia»",
-   "url": "https://confilegal.com/20261211-bolanos-defiende-que-el-gobierno-de-sanchez-ha-dejado-trabajar-a-la-fiscalia-sin-ninguna-injerencia/",
-   "source": "Confilegal",
-   "date": "2026-12-11T14:47:39Z",
-   "area": "penal",
-   "scope": "españa",
-   "score": 4
-  },
-  {
-   "title": "La Audiencia Nacional investiga la presencia de altos cargos marroquíes durante la entrada masiva de Ceuta",
-   "url": "https://confilegal.com/20261211-la-audiencia-nacional-investiga-la-presencia-de-altos-cargos-marroquies-durante-la-entrada-masiva-de-ceuta/",
-   "source": "Confilegal",
-   "date": "2026-12-11T14:41:13Z",
-   "area": "tributario",
-   "scope": "españa",
-   "score": 8
-  },
-  {
-   "title": "Eólica Así Non protesta en A Coruña por los cambios en el TSXG y el traslado de más de 200 recursos judiciales",
-   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPWUQxdlc1ZDd6cnZCRnZRSFdnb1VKRXhaLXhXSGU1Y19kZHhVMTlDNEkyU1ZHd3BibWdoNlNwaXdTek5ZUlBwTWJuLTdkbE9XTEZsa09rcHpGVEthcVpWSzhDc2RSU0ExbXYycjNFUDlHTHlwQ0VLWWNUM1FNa2ctQnJYTGxZd3ZtZmVXd3RJWFZCTFQ1Sks0Rk8tQ1Y5a2RMZ0xaalNmQ1h5UnhFcFlNM19GUmxkT2RlaUU4MEo0QWpIbDBOTVl2NFJHTFY5OE1LekR6ZndsVmM1TFZpb2JFV3ZLMjdYZGt6Wm1xazd3NjRWeXBNbmR4Sy1LdEIzNlhENmVIVzlKM3RDSjR10gGMAkFVX3lxTE9ZRDF2VzVkN3pydkJGdlFIV2dvVUpFeFoteFdIZTVjX2RkeFUxOUM0STJTVkd3cGJtZ2g2U3Bpd1N6TllSUHBNYm4tN2RsT1dMRmxrT2twekZUS2FxWlZLOENzZFJTQTFtdjJyM0VQOUdMeXBDRUtZY1QzUU1rZy1CclhMbFl3dm1mZVd3dElYVkJMVDVKSzRGTy1DVjlrZExnTFpqU2ZDWHlSeEVwWU0zX0ZSbGRPZGVpRTgwSjRBakhsME5NWXY0UkdMVjk4TUt6RHpmd2xWYzVMVmlvYkVXdksyN1hka3pabXFrN3c2NFZ5cE1uZHhLLUt0QjM2WEQ2ZUhXOUozdENKNHU?oc=5",
-   "source": "Cadena SER",
-   "date": "2026-12-11T12:56:08Z",
-   "area": "general",
-   "scope": "galicia",
-   "score": 8
-  },
-  {
-   "title": "El Tribunal Supremo limita las exenciones estatutarias frente a las obras de accesibilidad",
-   "url": "https://www.legaltoday.com/practica-juridica/derecho-civil/el-tribunal-supremo-limita-las-exenciones-estatutarias-frente-a-las-obras-de-accesibilidad-2026-12-11/",
-   "source": "Legal Today",
-   "date": "2026-12-11T12:43:20Z",
-   "area": "general",
-   "scope": "españa",
-   "score": 7
-  },
-  {
-   "title": "Un centenar de personas protesta ante el TSXG para reclamar independencia judicial en los litigios eólicos",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaEFKalJnZnpoSVFVTENjU3dBb3RIbks4SHl0MEUtSU9xVjU4aDluOTVMRmQxWHpuYlNTamNfeFRVdGF3LWV3X21SLXlSNEpQMUp6RlJVcWpRaktFM3NyOTQ0Mm56bEFxY2ZyMko1S2lla3dnWUl6clY1WUFJUkFWYjc2eXdrdWd3ckc1SUpQWUJuYzVzNk5xclRxUFh5LVRSWlRuXzJHeFJlalRUSFdDUnlZRkF5d0FFS2VHdncyZkZHS0d1alJZT2hOcnFqYWphREp3SFhKRGhWc2d4?oc=5",
-   "source": "ACoruñaXa",
-   "date": "2026-12-11T12:17:22Z",
-   "area": "general",
-   "scope": "galicia",
-   "score": 8
-  },
-  {
-   "title": "En busca del primer turrón",
-   "url": "https://www.economistjurist.es/zestilo-de-vida/en-busca-del-primer-turron/",
-   "source": "Economist & Jurist",
-   "date": "2026-12-11T12:06:11Z",
-   "area": "general",
-   "scope": "españa",
-   "score": 1
-  },
-  {
-   "title": "NIS2: demostrar el cumplimiento será tan importante como cumplir",
-   "url": "https://www.economistjurist.es/wolters-kluwers/nis2-demostrar-el-cumplimiento-sera-tan-importante-como-cumplir/",
-   "source": "Economist & Jurist",
-   "date": "2026-12-11T11:55:32Z",
-   "area": "general",
-   "scope": "españa",
-   "score": 1
-  },
-  {
-   "title": "Eólica Así Non pide al TSXG una justicia imparcial",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMTdWTGdoU3Itc0d2ZU9jejVZY0szRk5jd1ZYdU9SUGxaUkJ6RjJqTzdySVUxWEhDcEdkNGtDc1FOSlJsVzFvdV9HOC1IYl9ndUlwYlctV3BQb2RpcWJIbDVEYm9SVG9FVnpHV1dWZTBJU0gzNHZfRDdkU3M4LUdiVVpnaGNGclVmdGoweEFQb1JqS2VkeWZBMGMteGdIQVNoakR6QktkR29hbWszb1BEeEF1QW81cEE?oc=5",
-   "source": "GaliciaPress",
-   "date": "2026-12-11T11:47:00Z",
-   "area": "general",
-   "scope": "galicia",
-   "score": 8
-  },
-  {
-   "title": "El CNLAJ analiza los retos de la transformación de la Justicia y plantea las medidas necesarias para consolidar el nuevo modelo organizativo",
-   "url": "https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/el-cnlaj-analiza-los-retos-de-la-transformacion-de-la-justicia-y-plantea-las-medidas-necesarias-para-consolidar-el-nuevo-modelo-organizativo-2026-12-11/",
-   "source": "Legal Today",
-   "date": "2026-12-11T11:42:58Z",
-   "area": "general",
-   "scope": "españa",
-   "score": 1
-  },
-  {
-   "title": "El CNLAJ reclama reforzar las plantillas y revisar la organización judicial para consolidar la reforma de la Justicia",
-   "url": "https://www.lawyerpress.com/2026/12/11/el-cnlaj-reclama-reforzar-las-plantillas-y-revisar-la-organizacion-judicial-para-consolidar-la-reforma-de-la-justicia/",
-   "source": "Lawyerpress",
-   "date": "2026-12-11T11:16:16Z",
-   "area": "general",
-   "scope": "españa",
-   "score": 6
-  },
-  {
-   "title": "Condenada una empresa por dejar sin cesta y cena de Navidad a un trabajador que la demandó",
-   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/condenada-una-empresa-por-dejar-sin-cesta-de-navidad-y-cena-de-empresa-a-un-trabajador-que-la-demando/",
-   "source": "Economist & Jurist",
-   "date": "2026-12-11T11:00:53Z",
-   "area": "penal",
-   "scope": "españa",
-   "score": 1
-  },
-  {
-   "title": "El Supremo rechaza que se pueda reclamar a la aseguradora de la administración en la vía civil tras un rechazo administrativo firme",
-   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/el-supremo-rechaza-que-se-pueda-reclamar-a-la-aseguradora-de-la-administracion-en-la-via-civil-tras-un-rechazo-administrativo-firme/",
-   "source": "Economist & Jurist",
-   "date": "2026-12-11T11:00:44Z",
-   "area": "civil",
-   "scope": "españa",
-   "score": 1
-  },
-  {
-   "title": "Ella lo vivió como un noviazgo, pero la Audiencia lo condena: por debajo de los 16 años, el ‘sí’ no vale",
-   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/ella-lo-vivio-como-un-noviazgo-pero-la-audiencia-lo-condena-por-debajo-de-los-16-anos-el-si-no-vale/",
-   "source": "Economist & Jurist",
-   "date": "2026-12-11T11:00:40Z",
-   "area": "penal",
-   "scope": "españa",
-   "score": 1
-  },
-  {
-   "title": "Fallece Pont Clemente, destacado catedrático y abogado barcelonés",
-   "url": "https://www.economistjurist.es/noticias-juridicas/fallece-pont-clemente-destacado-catedratico-y-abogado-barcelones/",
-   "source": "Economist & Jurist",
-   "date": "2026-12-11T11:00:38Z",
-   "area": "general",
-   "scope": "españa",
-   "score": 1
-  },
-  {
-   "title": "La jurista internacional Navi Pillay recibe el Premio Nobel de la Paz 2026",
-   "url": "https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/la-jurista-internacional-navi-pillay-recibe-el-premio-nobel-de-la-paz-2026-2026-12-11/",
-   "source": "Legal Today",
-   "date": "2026-12-11T10:51:04Z",
-   "area": "general",
-   "scope": "españa",
-   "score": -3
-  },
-  {
-   "title": "Madrid acogerá el «VII Congreso Nacional de Abogados de Víctimas y Responsabilidad Civil»",
-   "url": "https://www.legaltoday.com/actualidad-juridica/eventos-juridicos/madrid-acogera-el-vii-congreso-nacional-de-abogados-de-victimas-y-responsabilidad-civil-2026-12-11/",
-   "source": "Legal Today",
-   "date": "2026-12-11T09:38:16Z",
-   "area": "civil",
-   "scope": "españa",
-   "score": 1
-  },
-  {
-   "title": "Los procuradores de Madrid premian con la Balanza de Oro a Consuelo Madrigal",
-   "url": "https://www.lawyerpress.com/2026/12/11/los-procuradores-de-madrid-premian-con-la-balanza-de-oro-a-consuelo-madrigal/",
-   "source": "Lawyerpress",
-   "date": "2026-12-11T09:26:36Z",
-   "area": "general",
-   "scope": "españa",
-   "score": 1
-  },
-  {
-   "title": "La inteligencia artificial transforma la gestión municipal: menos burocracia y más análisis jurídico",
-   "url": "https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/la-inteligencia-artificial-transforma-la-gestion-municipal-menos-burocracia-y-mas-analisis-juridico-2026-12-11/",
-   "source": "Legal Today",
-   "date": "2026-12-11T09:04:28Z",
-   "area": "general",
-   "scope": "españa",
-   "score": 1
-  },
-  {
-   "title": "Sentencia NEO GROUP: la sustancia del holding ya no basta para blindar la exención de la Directiva matriz-filial",
-   "url": "https://www.legaltoday.com/practica-juridica/derecho-fiscal/sentencia-neo-group-la-sustancia-del-holding-ya-no-basta-para-blindar-la-exencion-de-la-directiva-matriz-filial-2026-12-11/",
-   "source": "Legal Today",
-   "date": "2026-12-11T07:27:00Z",
-   "area": "tributario",
-   "scope": "españa",
-   "score": 4
-  },
-  {
-   "title": "¿Por qué no hacemos todo lo que se puede hacer?",
-   "url": "https://www.legaltoday.com/opinion/articulos-de-opinion/por-que-no-hacemos-todo-lo-que-se-puede-hacer-2026-12-11/",
-   "source": "Legal Today",
-   "date": "2026-12-11T06:56:00Z",
-   "area": "general",
-   "scope": "españa",
-   "score": 1
   }
  ]
 }
