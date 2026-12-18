@@ -7,6 +7,330 @@
  "description": "Noticias jurídicas de Galicia y España seleccionadas cada mañana. Cada entrada enlaza a su fuente original.",
  "items": [
   {
+   "id": "https://www.economistjurist.es/entrevistas/alvaro-machado-de-vosseler-abogados-la-aseguradora-debe-soportar-el-riesgo-de-insolvencia-del-autor-y-no-la-victima/",
+   "url": "https://www.economistjurist.es/entrevistas/alvaro-machado-de-vosseler-abogados-la-aseguradora-debe-soportar-el-riesgo-de-insolvencia-del-autor-y-no-la-victima/",
+   "title": "Álvaro Machado, de Vosseler Abogados: «La aseguradora debe soportar el riesgo de insolvencia del autor y no la víctima»",
+   "date_published": "2026-12-18T11:00:35Z",
+   "tags": [
+    "Mercantil",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/la-justicia-avala-el-despido-de-una-empleada-de-mercadona-por-cortar-jamon-sin-el-peto-de-malla-obligatorio/",
+   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/la-justicia-avala-el-despido-de-una-empleada-de-mercadona-por-cortar-jamon-sin-el-peto-de-malla-obligatorio/",
+   "title": "La justicia avala el despido de una empleada de Mercadona por cortar jamón sin el peto de malla obligatorio",
+   "date_published": "2026-12-18T11:00:31Z",
+   "tags": [
+    "Laboral",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 4
+  },
+  {
+   "id": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/pagar-la-tasa-no-da-licencia-asi-acabo-una-reforma-expres-en-suelo-protegido-con-orden-de-demolicion/",
+   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/pagar-la-tasa-no-da-licencia-asi-acabo-una-reforma-expres-en-suelo-protegido-con-orden-de-demolicion/",
+   "title": "Pagar la tasa no da licencia: así acabó una reforma exprés en suelo protegido con orden de demolición",
+   "date_published": "2026-12-18T11:00:17Z",
+   "tags": [
+    "Administrativo",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 6
+  },
+  {
+   "id": "https://www.economistjurist.es/articulos-juridicos-destacados/derecho-fiscal-articulos-juridicos-destacados/los-nuevos-plazos-de-la-declaracion-de-la-renta-2027/",
+   "url": "https://www.economistjurist.es/articulos-juridicos-destacados/derecho-fiscal-articulos-juridicos-destacados/los-nuevos-plazos-de-la-declaracion-de-la-renta-2027/",
+   "title": "Los nuevos plazos de la declaración de la Renta 2027",
+   "date_published": "2026-12-18T11:00:10Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRkUtTHpwcFFaUERzb2FYdUhoU3NwMkFROHY2dEVRMWY3ZjFMSmVTTjZkbC1Xb0NwZjF6ZEg0VENoc3YxbXRQY1Vxd2pUY1pXaXJwQmFwUDJrQjg4bWF0eEpJY1J4SURlcjNSVjR1eGRqSks0ZnBrOG5Ya1FHcnhoMG5Ec1NYMEtLSFFFRkNlTDV0RGNvd2hvUUl3Mnl0N3ZpZnQ0a2cxZ1c4V2k0VmFWY0NsaEJNd0s0elpF?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRkUtTHpwcFFaUERzb2FYdUhoU3NwMkFROHY2dEVRMWY3ZjFMSmVTTjZkbC1Xb0NwZjF6ZEg0VENoc3YxbXRQY1Vxd2pUY1pXaXJwQmFwUDJrQjg4bWF0eEpJY1J4SURlcjNSVjR1eGRqSks0ZnBrOG5Ya1FHcnhoMG5Ec1NYMEtLSFFFRkNlTDV0RGNvd2hvUUl3Mnl0N3ZpZnQ0a2cxZ1c4V2k0VmFWY0NsaEJNd0s0elpF?oc=5",
+   "title": "Galicia registra 85.644 nuevos casos judiciales",
+   "date_published": "2026-12-18T10:25:00Z",
+   "tags": [
+    "General",
+    "galicia"
+   ],
+   "_fuente": "GaliciaPress",
+   "_importancia": 8
+  },
+  {
+   "id": "https://confilegal.com/20261218-la-audiencia-nacional-investiga-la-concesion-de-nacionalidades-espanolas-en-mexico-mediante-la-ley-de-nietos/",
+   "url": "https://confilegal.com/20261218-la-audiencia-nacional-investiga-la-concesion-de-nacionalidades-espanolas-en-mexico-mediante-la-ley-de-nietos/",
+   "title": "La Audiencia Nacional investiga la concesión de nacionalidades españolas en México mediante la ‘ley de nietos’",
+   "date_published": "2026-12-18T09:31:58Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 8
+  },
+  {
+   "id": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/que-los-hijos-crezcan-y-gasten-mas-no-alcanza-para-justificar-subir-una-pension-de-alimentos-pactada/",
+   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/que-los-hijos-crezcan-y-gasten-mas-no-alcanza-para-justificar-subir-una-pension-de-alimentos-pactada/",
+   "title": "Que los hijos crezcan y gasten más no alcanza para justificar subir una pensión de alimentos pactada",
+   "date_published": "2026-12-18T06:00:56Z",
+   "tags": [
+    "Laboral",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.economistjurist.es/articulos-juridicos-destacados/no-colaborar-con-el-administrador-concursal-sale-muy-caro-concurso-culpable-inhabilitacion-y-adios-a-la-exoneracion/",
+   "url": "https://www.economistjurist.es/articulos-juridicos-destacados/no-colaborar-con-el-administrador-concursal-sale-muy-caro-concurso-culpable-inhabilitacion-y-adios-a-la-exoneracion/",
+   "title": "No colaborar con el administrador concursal sale muy caro: concurso culpable, inhabilitación y adiós a la exoneración",
+   "date_published": "2026-12-18T06:00:39Z",
+   "tags": [
+    "Mercantil",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 4
+  },
+  {
+   "id": "https://www.economistjurist.es/actualidad-juridica/actualidad-de-los-despachos/la-abogada-del-estado-cristina-coto-del-valle-se-suma-a-ecija-en-calidad-de-socia/",
+   "url": "https://www.economistjurist.es/actualidad-juridica/actualidad-de-los-despachos/la-abogada-del-estado-cristina-coto-del-valle-se-suma-a-ecija-en-calidad-de-socia/",
+   "title": "La abogada del Estado Cristina Coto del Valle se suma a Ecija en calidad de socia",
+   "date_published": "2026-12-18T06:00:37Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/la-comunidad-de-propietarios-puede-negar-a-un-local-instalar-la-salida-de-humos-por-el-patio-de-luces-si-perjudica-a-los-vecinos-para-tender-la-ropa-o-ventilar/",
+   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/la-comunidad-de-propietarios-puede-negar-a-un-local-instalar-la-salida-de-humos-por-el-patio-de-luces-si-perjudica-a-los-vecinos-para-tender-la-ropa-o-ventilar/",
+   "title": "La comunidad de propietarios puede negar a un local instalar la salida de humos por el patio de luces si perjudica a los vecinos para tender la ropa o ventilar",
+   "date_published": "2026-12-18T06:00:23Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://confilegal.com/20261218-transparencia-proteccion-informante-guia-conjunta/",
+   "url": "https://confilegal.com/20261218-transparencia-proteccion-informante-guia-conjunta/",
+   "title": "Transparencia y Protección del Informante presentan una guía para conciliar el derecho a saber con la confidencialidad de las denuncias",
+   "date_published": "2026-12-18T04:45:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261218-icab-balance-2026-pasarela-reta-turno-oficio/",
+   "url": "https://confilegal.com/20261218-icab-balance-2026-pasarela-reta-turno-oficio/",
+   "title": "El ICAB fija tres prioridades para 2027: la pasarela al RETA, la reforma de la justicia gratuita y la plena aplicación de la Ley 1/2025",
+   "date_published": "2026-12-18T04:44:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 7
+  },
+  {
+   "id": "https://confilegal.com/20261218-multa-tiktok-comision-europea-diseno-adictivo/",
+   "url": "https://confilegal.com/20261218-multa-tiktok-comision-europea-diseno-adictivo/",
+   "title": "Bruselas multa a TikTok con 1.910 millones de euros por su diseño adictivo y le obliga a rediseñar la aplicación",
+   "date_published": "2026-12-18T04:42:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261218-mercado-fusiones-adquisiciones-espana-noviembre-2026/",
+   "url": "https://confilegal.com/20261218-mercado-fusiones-adquisiciones-espana-noviembre-2026/",
+   "title": "El mercado español de fusiones y adquisiciones pierde fuelle: las operaciones caen un 12 % hasta noviembre",
+   "date_published": "2026-12-18T04:41:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261218-la-asociacion-de-internautas-reafirma-la-calidad-de-las-redes-de-movistar-y-la-situa-a-la-cabeza-del-sector/",
+   "url": "https://confilegal.com/20261218-la-asociacion-de-internautas-reafirma-la-calidad-de-las-redes-de-movistar-y-la-situa-a-la-cabeza-del-sector/",
+   "title": "La Asociación de Internautas reafirma la calidad de las redes de Movistar y la sitúa a la cabeza del sector",
+   "date_published": "2026-12-18T04:40:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261218-acuerdo-comercial-union-europea-india-trump/",
+   "url": "https://confilegal.com/20261218-acuerdo-comercial-union-europea-india-trump/",
+   "title": "Opinión | El padre de la madre de todos los acuerdos",
+   "date_published": "2026-12-18T04:39:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261218-fiscalia-europea-investigacion-penal-control-judicial/",
+   "url": "https://confilegal.com/20261218-fiscalia-europea-investigacion-penal-control-judicial/",
+   "title": "Opinión | De Ferraz a Bambú: la Fiscalía Europea y los dos modelos de investigación penal",
+   "date_published": "2026-12-18T04:38:00Z",
+   "tags": [
+    "Penal",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 4
+  },
+  {
+   "id": "https://www.economistjurist.es/tribuna-joven-jurista/el-derecho-se-convierte-en-contenido-limites-deontologicos-de-la-abogacia-en-redes/",
+   "url": "https://www.economistjurist.es/tribuna-joven-jurista/el-derecho-se-convierte-en-contenido-limites-deontologicos-de-la-abogacia-en-redes/",
+   "title": "El Derecho se convierte en contenido: límites deontológicos de la abogacía en redes",
+   "date_published": "2026-12-18T04:00:48Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 3
+  },
+  {
+   "id": "https://www.economistjurist.es/tribuna-joven-jurista/del-grado-a-la-colegiacion-los-pasos-y-los-plazos-que-nadie-explica-en-la-facultad/",
+   "url": "https://www.economistjurist.es/tribuna-joven-jurista/del-grado-a-la-colegiacion-los-pasos-y-los-plazos-que-nadie-explica-en-la-facultad/",
+   "title": "Del grado a la colegiación: los pasos y los plazos que nadie explica en la facultad",
+   "date_published": "2026-12-18T04:00:37Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.iberley.es/noticias/la-aeat-alerta-una-consulta-no-autorizada-nombres-apellidos-partir-nif-su-sede-electronica-37397",
+   "url": "https://www.iberley.es/noticias/la-aeat-alerta-una-consulta-no-autorizada-nombres-apellidos-partir-nif-su-sede-electronica-37397",
+   "title": "La AEAT alerta de una consulta no autorizada de nombres y apellidos a partir del NIF en su sede electrónica",
+   "date_published": "2026-12-18T00:00:00Z",
+   "tags": [
+    "Tributario",
+    "españa"
+   ],
+   "_fuente": "Iberley",
+   "_importancia": 2
+  },
+  {
+   "id": "https://www.iberley.es/noticias/la-dgt-aclara-cuando-una-transferencia-familiar-puede-ser-donacion-37355",
+   "url": "https://www.iberley.es/noticias/la-dgt-aclara-cuando-una-transferencia-familiar-puede-ser-donacion-37355",
+   "title": "La DGT aclara cuándo una transferencia familiar puede ser donación",
+   "date_published": "2026-12-18T00:00:00Z",
+   "tags": [
+    "Tributario",
+    "españa"
+   ],
+   "_fuente": "Iberley",
+   "_importancia": 2
+  },
+  {
+   "id": "https://www.iberley.es/noticias/el-banco-espana-recomienda-cuando-avisar-sustituir-tarjetas-incidente-redsys-37399",
+   "url": "https://www.iberley.es/noticias/el-banco-espana-recomienda-cuando-avisar-sustituir-tarjetas-incidente-redsys-37399",
+   "title": "El Banco de España recomienda cuándo avisar y sustituir tarjetas tras el incidente de Redsys",
+   "date_published": "2026-12-18T00:00:00Z",
+   "tags": [
+    "Civil",
+    "españa"
+   ],
+   "_fuente": "Iberley",
+   "_importancia": 2
+  },
+  {
+   "id": "https://www.iberley.es/noticias/el-tc-avala-excluir-custodia-compartida-indicios-violencia-pero-no-forma-automatica-37398",
+   "url": "https://www.iberley.es/noticias/el-tc-avala-excluir-custodia-compartida-indicios-violencia-pero-no-forma-automatica-37398",
+   "title": "El TC avala excluir la custodia compartida ante indicios de violencia, pero no de forma automática",
+   "date_published": "2026-12-18T00:00:00Z",
+   "tags": [
+    "Civil",
+    "españa"
+   ],
+   "_fuente": "Iberley",
+   "_importancia": 2
+  },
+  {
+   "id": "https://www.iberley.es/noticias/el-ts-rechaza-como-accidente-laboral-infarto-un-autonomo-37377",
+   "url": "https://www.iberley.es/noticias/el-ts-rechaza-como-accidente-laboral-infarto-un-autonomo-37377",
+   "title": "El TS rechaza como accidente laboral el infarto de un autónomo",
+   "date_published": "2026-12-18T00:00:00Z",
+   "tags": [
+    "Laboral",
+    "españa"
+   ],
+   "_fuente": "Iberley",
+   "_importancia": 2
+  },
+  {
+   "id": "https://www.iberley.es/noticias/el-tsj-cataluna-anula-prueba-obtenida-correo-corporativo-37372",
+   "url": "https://www.iberley.es/noticias/el-tsj-cataluna-anula-prueba-obtenida-correo-corporativo-37372",
+   "title": "El TSJ de Cataluña anula la prueba obtenida del correo corporativo",
+   "date_published": "2026-12-18T00:00:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Iberley",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261218-supremo-traslado-forzoso-137-trabajadores-konecta/",
+   "url": "https://confilegal.com/20261218-supremo-traslado-forzoso-137-trabajadores-konecta/",
+   "title": "El Supremo frena el traslado forzoso de 137 trabajadores del Grupo Konecta por injustificado y desproporcionado",
+   "date_published": "2026-12-17T23:45:00Z",
+   "tags": [
+    "Laboral",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261217-la-fiscalia-pide-investigar-a-38-presuntos-vinculados-a-los-servicios-de-seguridad-marroquies-por-la-crisis-de-ceuta/",
+   "url": "https://confilegal.com/20261217-la-fiscalia-pide-investigar-a-38-presuntos-vinculados-a-los-servicios-de-seguridad-marroquies-por-la-crisis-de-ceuta/",
+   "title": "La Fiscalía pide investigar a 38 presuntos integrantes de los servicios de seguridad marroquíes por la crisis de Ceuta",
+   "date_published": "2026-12-17T15:32:49Z",
+   "tags": [
+    "Penal",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 4
+  },
+  {
    "id": "https://confilegal.com/20261217-vox-muestra-su-absoluta-tranquilidad-ante-las-pesquisas-de-la-fiscalia-europea/",
    "url": "https://confilegal.com/20261217-vox-muestra-su-absoluta-tranquilidad-ante-las-pesquisas-de-la-fiscalia-europea/",
    "title": "Vox muestra su «absoluta tranquilidad» ante las pesquisas de la Fiscalía Europea",
@@ -401,330 +725,6 @@
    ],
    "_fuente": "Iberley",
    "_importancia": 2
-  },
-  {
-   "id": "https://www.iberley.es/noticias/el-teac-cambia-criterio-los-requerimientos-datos-lineas-moviles-37349",
-   "url": "https://www.iberley.es/noticias/el-teac-cambia-criterio-los-requerimientos-datos-lineas-moviles-37349",
-   "title": "El TEAC cambia de criterio sobre los requerimientos de datos de líneas móviles",
-   "date_published": "2026-12-17T00:00:00Z",
-   "tags": [
-    "Tributario",
-    "españa"
-   ],
-   "_fuente": "Iberley",
-   "_importancia": 2
-  },
-  {
-   "id": "https://www.iberley.es/noticias/la-derivacion-pacientes-psicologos-tributa-21-37354",
-   "url": "https://www.iberley.es/noticias/la-derivacion-pacientes-psicologos-tributa-21-37354",
-   "title": "La derivación de pacientes entre psicólogos tributa al 21 %",
-   "date_published": "2026-12-17T00:00:00Z",
-   "tags": [
-    "Tributario",
-    "españa"
-   ],
-   "_fuente": "Iberley",
-   "_importancia": 2
-  },
-  {
-   "id": "https://www.iberley.es/noticias/despido-procedente-acusaciones-corrupcion-acreditar-37374",
-   "url": "https://www.iberley.es/noticias/despido-procedente-acusaciones-corrupcion-acreditar-37374",
-   "title": "Despido procedente por acusaciones de corrupción sin acreditar",
-   "date_published": "2026-12-17T00:00:00Z",
-   "tags": [
-    "Laboral",
-    "españa"
-   ],
-   "_fuente": "Iberley",
-   "_importancia": 5
-  },
-  {
-   "id": "https://www.iberley.es/noticias/el-ts-mantiene-indemnizacion-aunque-no-se-opte-plaza-37352",
-   "url": "https://www.iberley.es/noticias/el-ts-mantiene-indemnizacion-aunque-no-se-opte-plaza-37352",
-   "title": "El TS mantiene la indemnización aunque no se opte a la plaza",
-   "date_published": "2026-12-17T00:00:00Z",
-   "tags": [
-    "Civil",
-    "españa"
-   ],
-   "_fuente": "Iberley",
-   "_importancia": 2
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONXpERzQ0SmZiZHhQakt3M19tdEJmRUtpRDlMSU80Z1VZZHhob3VmX21ZU3RLV004LUV2RU5MMVA2ZnpoZlB5UEQ2azR5c0xKQzJmeGtUUGtFNG1zb3B3aFBxaEJWRm95SFZiM243RHdlWjBDWFpuNVNjRms4V09yTnc3RjFxNVFmSmVYWTJZY3QxTm04Mk1uRWFjazJYcTZrQXNV?oc=5",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONXpERzQ0SmZiZHhQakt3M19tdEJmRUtpRDlMSU80Z1VZZHhob3VmX21ZU3RLV004LUV2RU5MMVA2ZnpoZlB5UEQ2azR5c0xKQzJmeGtUUGtFNG1zb3B3aFBxaEJWRm95SFZiM243RHdlWjBDWFpuNVNjRms4V09yTnc3RjFxNVFmSmVYWTJZY3QxTm04Mk1uRWFjazJYcTZrQXNV?oc=5",
-   "title": "El TSXG ratifica la vuelta de la tesorera de Ourense",
-   "date_published": "2026-12-16T17:40:00Z",
-   "tags": [
-    "General",
-    "galicia"
-   ],
-   "_fuente": "GaliciaPress",
-   "_importancia": 8
-  },
-  {
-   "id": "https://www.economistjurist.es/articulos-juridicos-destacados/sin-techo-pero-con-vistas-al-precipicio-lo-que-el-tjue-y-el-supremo-dicen-y-no-dicen-de-las-hipotecas-variables/",
-   "url": "https://www.economistjurist.es/articulos-juridicos-destacados/sin-techo-pero-con-vistas-al-precipicio-lo-que-el-tjue-y-el-supremo-dicen-y-no-dicen-de-las-hipotecas-variables/",
-   "title": "Sin techo, pero con vistas al precipicio: lo que el TJUE y el Supremo dicen (y no dicen) de las hipotecas variables",
-   "date_published": "2026-12-16T15:00:52Z",
-   "tags": [
-    "Civil",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": 7
-  },
-  {
-   "id": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/una-empresa-es-condenada-a-indemnizar-con-7-500-euros-a-un-empleado-al-que-despidio-tras-comunicar-su-paternidad-a-los-dos-dias-de-empezar-a-trabajar/",
-   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/una-empresa-es-condenada-a-indemnizar-con-7-500-euros-a-un-empleado-al-que-despidio-tras-comunicar-su-paternidad-a-los-dos-dias-de-empezar-a-trabajar/",
-   "title": "Una empresa es condenada a indemnizar con 7.500 euros a un empleado al que despidió tras comunicar su paternidad a los dos días de empezar a trabajar",
-   "date_published": "2026-12-16T15:00:47Z",
-   "tags": [
-    "Penal",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.economistjurist.es/noticias-juridicas/el-consejo-andaluz-de-colegios-de-abogados-inaugura-su-nueva-sede-en-la-calle-laguna-de-antequera/",
-   "url": "https://www.economistjurist.es/noticias-juridicas/el-consejo-andaluz-de-colegios-de-abogados-inaugura-su-nueva-sede-en-la-calle-laguna-de-antequera/",
-   "title": "El Consejo Andaluz de Colegios de Abogados inaugura su nueva sede en la calle Laguna de Antequera",
-   "date_published": "2026-12-16T15:00:40Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.economistjurist.es/articulos-juridicos-destacados/automatizar-sin-deshumanizar-el-equilibrio-entre-tecnologia-y-criterio-juridico-en-los-despachos/",
-   "url": "https://www.economistjurist.es/articulos-juridicos-destacados/automatizar-sin-deshumanizar-el-equilibrio-entre-tecnologia-y-criterio-juridico-en-los-despachos/",
-   "title": "Automatizar sin deshumanizar: el equilibrio entre tecnología y criterio jurídico en los despachos",
-   "date_published": "2026-12-16T15:00:26Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": 1
-  },
-  {
-   "id": "https://confilegal.com/20261216-foro-judicial-independiente-apelacion-acusacion-popular-caso-leire-diez/",
-   "url": "https://confilegal.com/20261216-foro-judicial-independiente-apelacion-acusacion-popular-caso-leire-diez/",
-   "title": "Foro Judicial Independiente apela la decisión de Pedraz de obligarle a compartir acusación popular con el PP en el ‘caso Leire Díez’",
-   "date_published": "2026-12-16T13:10:30Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://confilegal.com/20261216-un-juzgado-cita-a-manos-limpias-para-ratificar-su-denuncia-contra-tezanos-por-presunta-manipulacion-del-cis/",
-   "url": "https://confilegal.com/20261216-un-juzgado-cita-a-manos-limpias-para-ratificar-su-denuncia-contra-tezanos-por-presunta-manipulacion-del-cis/",
-   "title": "El juez Carretero cita a Manos Limpias para ratificar su denuncia contra Tezanos por presunta manipulación del CIS",
-   "date_published": "2026-12-16T13:08:42Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://www.lawyerpress.com/2026/12/16/julio-gonzalez-garcia-dirigira-contratacion-publica-en-fj-martin-abogados/",
-   "url": "https://www.lawyerpress.com/2026/12/16/julio-gonzalez-garcia-dirigira-contratacion-publica-en-fj-martin-abogados/",
-   "title": "Julio González García dirigirá Contratación Pública en F&J Martín Abogados",
-   "date_published": "2026-12-16T12:41:38Z",
-   "tags": [
-    "Administrativo",
-    "españa"
-   ],
-   "_fuente": "Lawyerpress",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.lawyerpress.com/2026/12/16/el-consejo-andaluz-de-colegios-de-abogados-inaugura-su-nueva-sede-en-antequera/",
-   "url": "https://www.lawyerpress.com/2026/12/16/el-consejo-andaluz-de-colegios-de-abogados-inaugura-su-nueva-sede-en-antequera/",
-   "title": "El Consejo Andaluz de Colegios de Abogados inaugura su nueva sede en Antequera",
-   "date_published": "2026-12-16T12:36:08Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Lawyerpress",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.lawyerpress.com/2026/12/16/guillaume-deroubaix-nuevo-consejero-delegado-del-grupo-lefebvre/",
-   "url": "https://www.lawyerpress.com/2026/12/16/guillaume-deroubaix-nuevo-consejero-delegado-del-grupo-lefebvre/",
-   "title": "Guillaume Deroubaix, nuevo consejero delegado del Grupo Lefebvre",
-   "date_published": "2026-12-16T12:31:54Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Lawyerpress",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.lawyerpress.com/2026/12/16/el-colegio-de-abogados-de-a-coruna-y-aedaf-acuerdan-organizar-formacion-tributaria-conjunta/",
-   "url": "https://www.lawyerpress.com/2026/12/16/el-colegio-de-abogados-de-a-coruna-y-aedaf-acuerdan-organizar-formacion-tributaria-conjunta/",
-   "title": "El Colegio de Abogados de A Coruña y AEDAF acuerdan organizar formación tributaria conjunta",
-   "date_published": "2026-12-16T12:26:56Z",
-   "tags": [
-    "Tributario",
-    "galicia"
-   ],
-   "_fuente": "Lawyerpress",
-   "_importancia": 6
-  },
-  {
-   "id": "https://www.lawyerpress.com/2026/12/16/act-legal-spain-se-incorpora-a-una-plataforma-de-cooperacion-juridica-en-shanghai/",
-   "url": "https://www.lawyerpress.com/2026/12/16/act-legal-spain-se-incorpora-a-una-plataforma-de-cooperacion-juridica-en-shanghai/",
-   "title": "act legal Spain se incorpora a una plataforma de cooperación jurídica en Shanghái",
-   "date_published": "2026-12-16T12:21:30Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Lawyerpress",
-   "_importancia": -3
-  },
-  {
-   "id": "https://www.lawyerpress.com/2026/12/16/las-materias-reforzadas-en-junta-y-consejo-recomendaciones-para-una-adecuada-regulacion/",
-   "url": "https://www.lawyerpress.com/2026/12/16/las-materias-reforzadas-en-junta-y-consejo-recomendaciones-para-una-adecuada-regulacion/",
-   "title": "Las materias reforzadas en junta y consejo: recomendaciones para una adecuada regulación",
-   "date_published": "2026-12-16T12:05:14Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Lawyerpress",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.economistjurist.es/premium/sala-2-0/demanda-de-defensa-frente-a-un-escrito-de-acusacion/",
-   "url": "https://www.economistjurist.es/premium/sala-2-0/demanda-de-defensa-frente-a-un-escrito-de-acusacion/",
-   "title": "Demanda de defensa frente a un escrito de acusación",
-   "date_published": "2026-12-16T11:32:48Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/sin-pension-de-4-000-euros-pero-al-frente-del-consejo-la-salida-que-el-supremo-senala-a-una-exesposa/",
-   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/sin-pension-de-4-000-euros-pero-al-frente-del-consejo-la-salida-que-el-supremo-senala-a-una-exesposa/",
-   "title": "Sin pensión de 4.000 euros, pero al frente del consejo: la salida que el Supremo señala a una exesposa",
-   "date_published": "2026-12-16T11:00:56Z",
-   "tags": [
-    "Laboral",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.economistjurist.es/zbloque-1/ana-escriba-directora-del-grado-en-derecho-de-la-viu-no-debemos-formar-juristas-dependientes-de-la-ia-sino-juristas-capaces-de-utilizarla-con-criterio/",
-   "url": "https://www.economistjurist.es/zbloque-1/ana-escriba-directora-del-grado-en-derecho-de-la-viu-no-debemos-formar-juristas-dependientes-de-la-ia-sino-juristas-capaces-de-utilizarla-con-criterio/",
-   "title": "Ana Escribá, directora del Grado en Derecho de la VIU: «No debemos formar juristas dependientes de la IA, sino juristas capaces de utilizarla con criterio»",
-   "date_published": "2026-12-16T11:00:43Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/la-justicia-rechaza-suspender-las-obras-de-varios-pisos-turisticos-y-locales-comerciales-pese-a-que-se-abrieron-huecos-hacia-el-patio-interior-de-la-comunidad/",
-   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/la-justicia-rechaza-suspender-las-obras-de-varios-pisos-turisticos-y-locales-comerciales-pese-a-que-se-abrieron-huecos-hacia-el-patio-interior-de-la-comunidad/",
-   "title": "La justicia rechaza suspender las obras de varios pisos turísticos y locales comerciales pese a que se abrieron huecos hacia el patio interior de la comunidad",
-   "date_published": "2026-12-16T11:00:30Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.economistjurist.es/articulos-juridicos-destacados/la-audiencia-nacional-absuelve-al-exministro-jorge-fernandez-diaz-de-la-acusacion-de-10-delitos-pero-le-condena-por-la-comision-de-tres-a-12-anos-de-carcel/",
-   "url": "https://www.economistjurist.es/articulos-juridicos-destacados/la-audiencia-nacional-absuelve-al-exministro-jorge-fernandez-diaz-de-la-acusacion-de-10-delitos-pero-le-condena-por-la-comision-de-tres-a-12-anos-de-carcel/",
-   "title": "La Audiencia Nacional absuelve al exministro Jorge Fernández Díaz de la acusación de 10 delitos, pero le condena por la comisión de tres a 12 años de cárcel",
-   "date_published": "2026-12-16T11:00:18Z",
-   "tags": [
-    "Penal",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": 7
-  },
-  {
-   "id": "https://www.economistjurist.es/articulos-juridicos-destacados/el-tribunal-supremo-declara-que-la-contratacion-de-emergencia-no-exime-de-obtener-una-concesion-para-ocupar-el-dominio-publico-maritimo-terrestre/",
-   "url": "https://www.economistjurist.es/articulos-juridicos-destacados/el-tribunal-supremo-declara-que-la-contratacion-de-emergencia-no-exime-de-obtener-una-concesion-para-ocupar-el-dominio-publico-maritimo-terrestre/",
-   "title": "El Tribunal Supremo declara que la contratación de emergencia no exime de obtener una concesión para ocupar el dominio público marítimo-terrestre",
-   "date_published": "2026-12-16T06:00:53Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": 7
-  },
-  {
-   "id": "https://confilegal.com/20261216-despido-improcedente-directivo-acciona-indemnizacion/",
-   "url": "https://confilegal.com/20261216-despido-improcedente-directivo-acciona-indemnizacion/",
-   "title": "El TSJ de Madrid declara improcedente el despido de un alto directivo de Acciona: deberá readmitirlo o indemnizarlo con 1,85 millones",
-   "date_published": "2026-12-16T04:45:00Z",
-   "tags": [
-    "Laboral",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 5
-  },
-  {
-   "id": "https://confilegal.com/20261216-apenas-120-000e-de-indemnizacion-por-la-muerte-de-un-joven-al-que-la-sanidad-publica-no-detecto-un-tumor-cerebral/",
-   "url": "https://confilegal.com/20261216-apenas-120-000e-de-indemnizacion-por-la-muerte-de-un-joven-al-que-la-sanidad-publica-no-detecto-un-tumor-cerebral/",
-   "title": "Apenas 120.000€ de indemnización por la muerte de un joven al que la sanidad pública no detectó un tumor cerebral",
-   "date_published": "2026-12-16T04:44:00Z",
-   "tags": [
-    "Civil",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://confilegal.com/20261216-diego-garcia-reeleccion-decano-abogacia-elche/",
-   "url": "https://confilegal.com/20261216-diego-garcia-reeleccion-decano-abogacia-elche/",
-   "title": "Diego García, candidato a renovar como decano del Colegio de Abogados de Elche: «Nuestro mejor aval es el trabajo bien hecho»",
-   "date_published": "2026-12-16T04:43:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 4
-  },
-  {
-   "id": "https://confilegal.com/20261216-icam-presupuesto-2027-cuotas-cuota-cero-icam-digital/",
-   "url": "https://confilegal.com/20261216-icam-presupuesto-2027-cuotas-cuota-cero-icam-digital/",
-   "title": "El ICAM aprueba un presupuesto de 34,9 millones para 2027 con una subida de cuotas del 3,9 %",
-   "date_published": "2026-12-16T04:42:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 7
   }
  ]
 }
