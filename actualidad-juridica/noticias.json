@@ -7,6 +7,174 @@
  "description": "Noticias jurídicas de Galicia y España seleccionadas cada mañana. Cada entrada enlaza a su fuente original.",
  "items": [
   {
+   "id": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNblJjT1EwR1ZqNXp4Y3ZWeGV2T3JQQXYzTUQ2ci1wTFgwQV9TUmxZN1M3T2s2SlJob1JXdzQ0dHhnSzVTOVZGS2pTSHBXTzRUVzIyQ2hUbXJLbGtnbDRxMEs2Rmp3SE5hc19MMExHS0VpSzJsdzRFeGVnVy1SaDg4cmxTVkx4aENjOFdsdFlDWjlWaWczeGYxNkhDcDJ6QWFZdjN1aDh6ZE5ObnRpRmc1eVpHckVvdEt2OVNZemRjWUxMaTVfZFFaYzhsdnJMdUV5UF9SMVNIV29hRnFvc19ISGdmckIxREtpeFJMMDR6WdIBgwJBVV95cUxNQUdFRHRZSkw3ZzhsTHBsVWZXRXd2c0VpQXk1RXdXckpaaDBnRWNpWWhPNEJKczV2Q2g1N2k2TkJzZ3JHcmxfbGxUMlRxNmU4NFF5RDBCcGxEN2Y4ajBxYk4xczJjYlhLMWZydUVIREZob29hZGxudXhUTUlXR29MUjNKSU5LcmdHWUpab3BpV0pUT294WVRlQ0x4WHNNY0lHT3ZDeURaSHJyQ1A2TklqYXR4Yjlfc1lINjFaeUViTFZ0RDVtTXdwU3J6LXh3SmZ5UlA5eHJMeWRYV3ZCT0RiNms3OXdwaGk3N25RWExwemlsY3hYY0YwRTc4QVVnWFFxU1VZ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNblJjT1EwR1ZqNXp4Y3ZWeGV2T3JQQXYzTUQ2ci1wTFgwQV9TUmxZN1M3T2s2SlJob1JXdzQ0dHhnSzVTOVZGS2pTSHBXTzRUVzIyQ2hUbXJLbGtnbDRxMEs2Rmp3SE5hc19MMExHS0VpSzJsdzRFeGVnVy1SaDg4cmxTVkx4aENjOFdsdFlDWjlWaWczeGYxNkhDcDJ6QWFZdjN1aDh6ZE5ObnRpRmc1eVpHckVvdEt2OVNZemRjWUxMaTVfZFFaYzhsdnJMdUV5UF9SMVNIV29hRnFvc19ISGdmckIxREtpeFJMMDR6WdIBgwJBVV95cUxNQUdFRHRZSkw3ZzhsTHBsVWZXRXd2c0VpQXk1RXdXckpaaDBnRWNpWWhPNEJKczV2Q2g1N2k2TkJzZ3JHcmxfbGxUMlRxNmU4NFF5RDBCcGxEN2Y4ajBxYk4xczJjYlhLMWZydUVIREZob29hZGxudXhUTUlXR29MUjNKSU5LcmdHWUpab3BpV0pUT294WVRlQ0x4WHNNY0lHT3ZDeURaSHJyQ1A2TklqYXR4Yjlfc1lINjFaeUViTFZ0RDVtTXdwU3J6LXh3SmZ5UlA5eHJMeWRYV3ZCT0RiNms3OXdwaGk3N25RWExwemlsY3hYY0YwRTc4QVVnWFFxU1VZ?oc=5",
+   "title": "Fernando Lousada reivindica la independencia judicial: \"Creo que estamos erosionando el Estado de derecho\"",
+   "date_published": "2026-12-20T07:07:00Z",
+   "tags": [
+    "General",
+    "galicia"
+   ],
+   "_fuente": "Cadena SER",
+   "_importancia": 4
+  },
+  {
+   "id": "https://www.economistjurist.es/articulos-juridicos-destacados/12-sentencias-laborales-del-ts-que-han-marcado-2026/",
+   "url": "https://www.economistjurist.es/articulos-juridicos-destacados/12-sentencias-laborales-del-ts-que-han-marcado-2026/",
+   "title": "12 sentencias laborales del TS que han marcado 2026",
+   "date_published": "2026-12-20T07:00:45Z",
+   "tags": [
+    "Laboral",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 4
+  },
+  {
+   "id": "https://www.economistjurist.es/actualidad-juridica/actualidad-de-los-despachos/ey-abogados-refuerza-su-area-laboral-en-galicia-con-la-llegada-de-alba-louzao-ignacio-barrallo-y-cristina-bustabad/",
+   "url": "https://www.economistjurist.es/actualidad-juridica/actualidad-de-los-despachos/ey-abogados-refuerza-su-area-laboral-en-galicia-con-la-llegada-de-alba-louzao-ignacio-barrallo-y-cristina-bustabad/",
+   "title": "EY Abogados refuerza su área laboral en Galicia con la llegada de Alba Louzao, Ignacio Barrallo y Cristina Bustabad",
+   "date_published": "2026-12-20T07:00:37Z",
+   "tags": [
+    "Laboral",
+    "galicia"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 8
+  },
+  {
+   "id": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/si-el-fuego-empieza-en-tu-piso-es-tu-incendio-a-pagar-5-15950-euros-a-la-vecina/",
+   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/si-el-fuego-empieza-en-tu-piso-es-tu-incendio-a-pagar-5-15950-euros-a-la-vecina/",
+   "title": "Si el fuego empieza en tu piso, es tu incendio: a pagar 5.159,50 euros a la vecina",
+   "date_published": "2026-12-20T07:00:32Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/exige-ver-a-sus-hijas-tras-el-divorcio-pero-incumple-el-requisito-del-juez-un-curso-parental/",
+   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/exige-ver-a-sus-hijas-tras-el-divorcio-pero-incumple-el-requisito-del-juez-un-curso-parental/",
+   "title": "Exige ver a sus hijas tras el divorcio, pero incumple el requisito del juez: un curso parental",
+   "date_published": "2026-12-20T07:00:07Z",
+   "tags": [
+    "Civil",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://confilegal.com/20261220-celima-gallego-jjpd-derechos-fundamentales-prioridad-nacional-vox/",
+   "url": "https://confilegal.com/20261220-celima-gallego-jjpd-derechos-fundamentales-prioridad-nacional-vox/",
+   "title": "Celima Gallego (JJpD) pide a Feijóo no recortar derechos y ve «aroma algo inconstitucional» en la ‘prioridad nacional’",
+   "date_published": "2026-12-20T04:45:00Z",
+   "tags": [
+    "General",
+    "galicia"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 11
+  },
+  {
+   "id": "https://confilegal.com/20261220-mutua-universal-indemnizacion-incumplimiento-precontrato-laboral/",
+   "url": "https://confilegal.com/20261220-mutua-universal-indemnizacion-incumplimiento-precontrato-laboral/",
+   "title": "El caso de Mutua Universal: 11.876 euros de indemnización por echarse atrás en una contratación",
+   "date_published": "2026-12-20T04:44:00Z",
+   "tags": [
+    "Civil",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261220-gemini-grok-demandas-google-xai-responsabilidad-inteligencia-artificial/",
+   "url": "https://confilegal.com/20261220-gemini-grok-demandas-google-xai-responsabilidad-inteligencia-artificial/",
+   "title": "Gemini y Grok ante los tribunales: dos familias demandan a Google y xAI en apenas dos días por los daños causados presuntamente por sus IA",
+   "date_published": "2026-12-20T04:43:00Z",
+   "tags": [
+    "Civil",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261220-almenar-pisos-turisticos-propiedad-horizontal-decreto-maricarmen/",
+   "url": "https://confilegal.com/20261220-almenar-pisos-turisticos-propiedad-horizontal-decreto-maricarmen/",
+   "title": "Manuel Almenar disecciona siete años de vaivenes legales del alquiler turístico ante el Foro Jurídico Valenciano",
+   "date_published": "2026-12-20T04:41:00Z",
+   "tags": [
+    "Civil",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261220-multa-tiktok-diseno-adictivo-reglamento-servicios-digitales/",
+   "url": "https://confilegal.com/20261220-multa-tiktok-diseno-adictivo-reglamento-servicios-digitales/",
+   "title": "Opinión | La Comisión Europea multa a TikTok con 1910 millones €: el diseño adictivo deja de salir gratis",
+   "date_published": "2026-12-20T04:41:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261220-filtraciones-grabaciones-judiciales-abogados-redes-sociales/",
+   "url": "https://confilegal.com/20261220-filtraciones-grabaciones-judiciales-abogados-redes-sociales/",
+   "title": "Opinión | La Justicia bajo el imperio del «like»",
+   "date_published": "2026-12-20T04:40:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261220-constitucional-custodia-compartida-violencia-interes-superior-menor/",
+   "url": "https://confilegal.com/20261220-constitucional-custodia-compartida-violencia-interes-superior-menor/",
+   "title": "Opinión | Infancia: Proteger sin automatismos",
+   "date_published": "2026-12-20T04:39:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261220-supremo-condena-mediaset-cayetano-rivera-derecho-honor-intimidad/",
+   "url": "https://confilegal.com/20261220-supremo-condena-mediaset-cayetano-rivera-derecho-honor-intimidad/",
+   "title": "Vulnerar el honor no puede ser un negocio: El Supremo condena a Mediaset a pagar casi dos millones € a Cayetano Rivera Ordóñez",
+   "date_published": "2026-12-19T23:45:00Z",
+   "tags": [
+    "Penal",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMXd5RllvQjNheUoyejFiTGdrcGpWUE9odHJjdmotT0pPR2RUTmlwdm9NVHV0Vlg5YXRFeG1DbTA1aGZiNGd2eXZyVVNXYm4xYXpiamhMZTZpSHQ2SGRZNTNXQVhiNjkzYTFwUjB5UnpwQnJNa3hyZFEtZnBFQ0FoRXcyT2dWLXlLU3VWQkJB0gGTAUFVX3lxTFBZOTNTdlZTaE92dlptQ2Z1NXJSQXhyOUxxYTZ0SGFkMG9Wdk5FZ09GS0o5ZXoyNHdJZGdZeUx4bzhudzdrQXpJNUl1cGpfMkpUR2w0QkRsVVBUa2FfWEtaV3dGR1lTU0NBSnkyNmkyclBhSU1HWDZyQ3lvUm5xT1d3bFVwZEF5V1dLdi1lMTQ3STBJRQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMXd5RllvQjNheUoyejFiTGdrcGpWUE9odHJjdmotT0pPR2RUTmlwdm9NVHV0Vlg5YXRFeG1DbTA1aGZiNGd2eXZyVVNXYm4xYXpiamhMZTZpSHQ2SGRZNTNXQVhiNjkzYTFwUjB5UnpwQnJNa3hyZFEtZnBFQ0FoRXcyT2dWLXlLU3VWQkJB0gGTAUFVX3lxTFBZOTNTdlZTaE92dlptQ2Z1NXJSQXhyOUxxYTZ0SGFkMG9Wdk5FZ09GS0o5ZXoyNHdJZGdZeUx4bzhudzdrQXpJNUl1cGpfMkpUR2w0QkRsVVBUa2FfWEtaV3dGR1lTU0NBSnkyNmkyclBhSU1HWDZyQ3lvUm5xT1d3bFVwZEF5V1dLdi1lMTQ3STBJRQ?oc=5",
+   "title": "El TSXG reclama a la Xunta todo el expediente sobre el PAC de Moaña tras recibir la denuncia del Concello por presunto incumplimiento del convenio",
+   "date_published": "2026-12-19T18:01:01Z",
+   "tags": [
+    "Laboral",
+    "galicia"
+   ],
+   "_fuente": "Faro de Vigo",
+   "_importancia": 8
+  },
+  {
    "id": "https://www.economistjurist.es/actualidad-juridica/actualidad-de-los-despachos/deloitte-legal-incorpora-a-un-equipo-de-cuatro-profesionales-liderados-por-ricardo-alino-en-su-oficina-en-valencia/",
    "url": "https://www.economistjurist.es/actualidad-juridica/actualidad-de-los-despachos/deloitte-legal-incorpora-a-un-equipo-de-cuatro-profesionales-liderados-por-ricardo-alino-en-su-oficina-en-valencia/",
    "title": "Deloitte Legal incorpora a un equipo de cuatro profesionales liderados por Ricardo Aliño en su oficina en Valencia",
@@ -175,6 +343,18 @@
    "_importancia": 1
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPSnNmdTRzZmJ1aXd6UFhleWNBcW1KN0ZKU1FIMlE0TG5NdVZwTm04R0pGeFVJSEF3R1pLNHZMNktEUGpwT005ckZ6MEloVmpkSlg0dnowb0V2TkF6dlREbVUtMHJRVzhHODB2SnRLYVRGSEpLZWRKNzIweWhVS29aUFFoRVM0dktpZDhrUk9JMmxRU1VZYndQbFJZWHlIOVd0UFIyR1VmOVRBR19lNGQ1LV9iZkF4N3NCeDFkcDNfQ3paNER6N3ZjYUR4Y3lsZUFoYW50TTlxdUEzbG1nSUN4NDhsNkkzUjM4dlN30gHwAUFVX3lxTE5PS2MwUmFCbFA0NnRTOEFyNWstbHV6LXhTRGFXUjl4ZnNCTTk5MnBVX2pXUHFxdF9ENkgyMS1OYUg1eVQ3NExBUzhKcEdDU1B0ZkFYWWJOZHk2cC1yN0VfeS1qeERkeVpNMkVFc21uWS1QNEtnbVhQeGxRaHVXeEJlRDJfRHBwNTU5d040ZHNaUUZDNWxONnJoeWYybW02eENPMXVuSmMtV3hQM01wWVphTEZnb3ZPOHNsb1FGWFhUNDVWdGVHSDRoaEs5TS01Y0tPQ0lXXzdOaEp0Qy15cWxvMTJCckFXVDV1dnFvSm8wMQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPSnNmdTRzZmJ1aXd6UFhleWNBcW1KN0ZKU1FIMlE0TG5NdVZwTm04R0pGeFVJSEF3R1pLNHZMNktEUGpwT005ckZ6MEloVmpkSlg0dnowb0V2TkF6dlREbVUtMHJRVzhHODB2SnRLYVRGSEpLZWRKNzIweWhVS29aUFFoRVM0dktpZDhrUk9JMmxRU1VZYndQbFJZWHlIOVd0UFIyR1VmOVRBR19lNGQ1LV9iZkF4N3NCeDFkcDNfQ3paNER6N3ZjYUR4Y3lsZUFoYW50TTlxdUEzbG1nSUN4NDhsNkkzUjM4dlN30gHwAUFVX3lxTE5PS2MwUmFCbFA0NnRTOEFyNWstbHV6LXhTRGFXUjl4ZnNCTTk5MnBVX2pXUHFxdF9ENkgyMS1OYUg1eVQ3NExBUzhKcEdDU1B0ZkFYWWJOZHk2cC1yN0VfeS1qeERkeVpNMkVFc21uWS1QNEtnbVhQeGxRaHVXeEJlRDJfRHBwNTU5d040ZHNaUUZDNWxONnJoeWYybW02eENPMXVuSmMtV3hQM01wWVphTEZnb3ZPOHNsb1FGWFhUNDVWdGVHSDRoaEs5TS01Y0tPQ0lXXzdOaEp0Qy15cWxvMTJCckFXVDV1dnFvSm8wMQ?oc=5",
+   "title": "El TSXG ratifica los 13 años de cárcel para Santórum y el resto de presos por las 3,8 toneladas de cocaína del buque Karar",
+   "date_published": "2026-12-19T04:00:00Z",
+   "tags": [
+    "General",
+    "galicia"
+   ],
+   "_fuente": "Diario de Pontevedra",
+   "_importancia": 8
+  },
+  {
    "id": "https://confilegal.com/20261219-premios-merito-social-2026-graduados-sociales-ceuta/",
    "url": "https://confilegal.com/20261219-premios-merito-social-2026-graduados-sociales-ceuta/",
    "title": "Juan Jesús Vivas confía en que la solución a la crisis de Ceuta esté cerca con la llegada del nuevo Gobierno",
@@ -245,6 +425,42 @@
    ],
    "_fuente": "Economist & Jurist",
    "_importancia": 1
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVkx6NHcyTlJ3TnBQbmZWWEdsbC0xNFk0WklBR1BGOVQ3cThROGJ1VlByRmdoMHJvN2Q5NnRueVBRMmlfd2ZBS0txa0RYVy1IV25wb0xsaUR6YzNKWWk4Q2k4RHdpOVpIZDVLc0FtYzVrcUFaX20taUxmYmd3TERHcEN1b0ZZaDFnQVFDdW9fVU1maUlZ0gGaAUFVX3lxTE1WTENjV0tfN3ZPUE5aVEVaVEIyaXkwSlh1dXhhcUZkd0tOUFBnY0oyOWVlRXJtTEFTVnFzcDRIeWRPWmdnN012MHU1WE12b3lMTG5zWjU5NWQ2dUVtTXNQcWRaWXEtQ1lrV0FwWDJsLUJWTXI4M3pTNExqaXExNENJNXd4Ty1BU2hfdFJPRVBRZmtQR2ZKSTczYlE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVkx6NHcyTlJ3TnBQbmZWWEdsbC0xNFk0WklBR1BGOVQ3cThROGJ1VlByRmdoMHJvN2Q5NnRueVBRMmlfd2ZBS0txa0RYVy1IV25wb0xsaUR6YzNKWWk4Q2k4RHdpOVpIZDVLc0FtYzVrcUFaX20taUxmYmd3TERHcEN1b0ZZaDFnQVFDdW9fVU1maUlZ0gGaAUFVX3lxTE1WTENjV0tfN3ZPUE5aVEVaVEIyaXkwSlh1dXhhcUZkd0tOUFBnY0oyOWVlRXJtTEFTVnFzcDRIeWRPWmdnN012MHU1WE12b3lMTG5zWjU5NWQ2dUVtTXNQcWRaWXEtQ1lrV0FwWDJsLUJWTXI4M3pTNExqaXExNENJNXd4Ty1BU2hfdFJPRVBRZmtQR2ZKSTczYlE?oc=5",
+   "title": "El TSXG ratifica las penas de cárcel por las 3,8 toneladas de cocaína del Karar aunque rebaja las multas económicas",
+   "date_published": "2026-12-18T14:56:26Z",
+   "tags": [
+    "General",
+    "galicia"
+   ],
+   "_fuente": "Faro de Vigo",
+   "_importancia": 8
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQM3lhVWRNQldVTHNram5oUTl3by1jTkt5RkRrT203NzEtR1Uyb01FS0ZEaGhoMTZZeUREQkIwenh2OUhZYXlpcmJXc1ViTG1TNG1kTDB3R1dwcDRBVUZxc1cwV09aVThETFJSN0d5elhiMGdQMGlsQWNleWJ6UnZXM25NUGJ3b2xwT3Z4b05QdGR5X0twN252MUU2RTB0TktyM1VLVnh6cEZtajN0N2Vkc3dpcno4WHVjdjF6bzc4YlTSAcYBQVVfeXFMTlhldm1JZDlhRWVmcllYN3hOMkhVMnd5UmVCbXhpZkxlSGZ0amlfLWRsT3VVazRrZTNYOGNWX0VXSElMaWpLLUZsZE11bjdra2lrcjJ1ZHloWXRJUUM0emVHRUlQYXJUQ3NNdnM5SURmLWpLc3BfcGxpQWQ5VTlqLUJ3d2Y1NjFGRlp1UVdsdDlaWTBmREdPZEdaREpWNVhZQVlnOHVLQmwxU2hBbE1rcHNyWmhJNC1LRUNiLWk0dElkQng4UjNn?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQM3lhVWRNQldVTHNram5oUTl3by1jTkt5RkRrT203NzEtR1Uyb01FS0ZEaGhoMTZZeUREQkIwenh2OUhZYXlpcmJXc1ViTG1TNG1kTDB3R1dwcDRBVUZxc1cwV09aVThETFJSN0d5elhiMGdQMGlsQWNleWJ6UnZXM25NUGJ3b2xwT3Z4b05QdGR5X0twN252MUU2RTB0TktyM1VLVnh6cEZtajN0N2Vkc3dpcno4WHVjdjF6bzc4YlTSAcYBQVVfeXFMTlhldm1JZDlhRWVmcllYN3hOMkhVMnd5UmVCbXhpZkxlSGZ0amlfLWRsT3VVazRrZTNYOGNWX0VXSElMaWpLLUZsZE11bjdra2lrcjJ1ZHloWXRJUUM0emVHRUlQYXJUQ3NNdnM5SURmLWpLc3BfcGxpQWQ5VTlqLUJ3d2Y1NjFGRlp1UVdsdDlaWTBmREdPZEdaREpWNVhZQVlnOHVLQmwxU2hBbE1rcHNyWmhJNC1LRUNiLWk0dElkQng4UjNn?oc=5",
+   "title": "El TSXG ratifica la condena a Santórum y los demás procesados por la cocaína del Karar",
+   "date_published": "2026-12-18T14:44:47Z",
+   "tags": [
+    "Penal",
+    "galicia"
+   ],
+   "_fuente": "Demócrata",
+   "_importancia": 8
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUlIxX0xzeW16X0RITVpoTDIzZnM3OVRHQVNGeGZUMlF4RERHTTVtdlJYa290UTVhNlVOUHF5ZjY4SjN2V1VtVXVYODB5SGdRb3FBaTk1eVg3RE8xbU5wWnctS0JmeHN4RUdTREpmWXlSbG52OGFSS01ZbjRWNDdXb0EydF9wUElKZW5BVGhITnRDWlNvbkt2YjY3Rmt5dEd5WHJycw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUlIxX0xzeW16X0RITVpoTDIzZnM3OVRHQVNGeGZUMlF4RERHTTVtdlJYa290UTVhNlVOUHF5ZjY4SjN2V1VtVXVYODB5SGdRb3FBaTk1eVg3RE8xbU5wWnctS0JmeHN4RUdTREpmWXlSbG52OGFSS01ZbjRWNDdXb0EydF9wUElKZW5BVGhITnRDWlNvbkt2YjY3Rmt5dEd5WHJycw?oc=5",
+   "title": "El TSXG confirma las condenas por el alijo del Karar",
+   "date_published": "2026-12-18T14:39:00Z",
+   "tags": [
+    "Penal",
+    "galicia"
+   ],
+   "_fuente": "GaliciaPress",
+   "_importancia": 8
   },
   {
    "id": "https://www.economistjurist.es/entrevistas/alvaro-machado-de-vosseler-abogados-la-aseguradora-debe-soportar-el-riesgo-de-insolvencia-del-autor-y-no-la-victima/",
@@ -509,222 +725,6 @@
    ],
    "_fuente": "Iberley",
    "_importancia": 2
-  },
-  {
-   "id": "https://www.iberley.es/noticias/la-dgt-aclara-cuando-una-transferencia-familiar-puede-ser-donacion-37355",
-   "url": "https://www.iberley.es/noticias/la-dgt-aclara-cuando-una-transferencia-familiar-puede-ser-donacion-37355",
-   "title": "La DGT aclara cuándo una transferencia familiar puede ser donación",
-   "date_published": "2026-12-18T00:00:00Z",
-   "tags": [
-    "Tributario",
-    "españa"
-   ],
-   "_fuente": "Iberley",
-   "_importancia": 2
-  },
-  {
-   "id": "https://www.iberley.es/noticias/el-banco-espana-recomienda-cuando-avisar-sustituir-tarjetas-incidente-redsys-37399",
-   "url": "https://www.iberley.es/noticias/el-banco-espana-recomienda-cuando-avisar-sustituir-tarjetas-incidente-redsys-37399",
-   "title": "El Banco de España recomienda cuándo avisar y sustituir tarjetas tras el incidente de Redsys",
-   "date_published": "2026-12-18T00:00:00Z",
-   "tags": [
-    "Civil",
-    "españa"
-   ],
-   "_fuente": "Iberley",
-   "_importancia": 2
-  },
-  {
-   "id": "https://www.iberley.es/noticias/el-tc-avala-excluir-custodia-compartida-indicios-violencia-pero-no-forma-automatica-37398",
-   "url": "https://www.iberley.es/noticias/el-tc-avala-excluir-custodia-compartida-indicios-violencia-pero-no-forma-automatica-37398",
-   "title": "El TC avala excluir la custodia compartida ante indicios de violencia, pero no de forma automática",
-   "date_published": "2026-12-18T00:00:00Z",
-   "tags": [
-    "Civil",
-    "españa"
-   ],
-   "_fuente": "Iberley",
-   "_importancia": 2
-  },
-  {
-   "id": "https://www.iberley.es/noticias/el-ts-rechaza-como-accidente-laboral-infarto-un-autonomo-37377",
-   "url": "https://www.iberley.es/noticias/el-ts-rechaza-como-accidente-laboral-infarto-un-autonomo-37377",
-   "title": "El TS rechaza como accidente laboral el infarto de un autónomo",
-   "date_published": "2026-12-18T00:00:00Z",
-   "tags": [
-    "Laboral",
-    "españa"
-   ],
-   "_fuente": "Iberley",
-   "_importancia": 2
-  },
-  {
-   "id": "https://www.iberley.es/noticias/el-tsj-cataluna-anula-prueba-obtenida-correo-corporativo-37372",
-   "url": "https://www.iberley.es/noticias/el-tsj-cataluna-anula-prueba-obtenida-correo-corporativo-37372",
-   "title": "El TSJ de Cataluña anula la prueba obtenida del correo corporativo",
-   "date_published": "2026-12-18T00:00:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Iberley",
-   "_importancia": 2
-  },
-  {
-   "id": "https://confilegal.com/20261218-supremo-traslado-forzoso-137-trabajadores-konecta/",
-   "url": "https://confilegal.com/20261218-supremo-traslado-forzoso-137-trabajadores-konecta/",
-   "title": "El Supremo frena el traslado forzoso de 137 trabajadores del Grupo Konecta por injustificado y desproporcionado",
-   "date_published": "2026-12-17T23:45:00Z",
-   "tags": [
-    "Laboral",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://www.lawyerpress.com/2026/12/17/gibson-dunn-nombra-socio-a-steve-melrose-y-promueve-a-mario-pacini-a-of-counsel-en-madrid/",
-   "url": "https://www.lawyerpress.com/2026/12/17/gibson-dunn-nombra-socio-a-steve-melrose-y-promueve-a-mario-pacini-a-of-counsel-en-madrid/",
-   "title": "Gibson Dunn nombra socio a Steve Melrose y promueve a Mario Pacini a of counsel en Madrid",
-   "date_published": "2026-12-17T18:51:39Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Lawyerpress",
-   "_importancia": -3
-  },
-  {
-   "id": "https://www.lawyerpress.com/2026/12/17/forvis-mazars-abre-nuevas-oficinas-en-valencia-y-preve-ampliar-sus-servicios/",
-   "url": "https://www.lawyerpress.com/2026/12/17/forvis-mazars-abre-nuevas-oficinas-en-valencia-y-preve-ampliar-sus-servicios/",
-   "title": "Forvis Mazars abre nuevas oficinas en Valencia y prevé ampliar sus servicios",
-   "date_published": "2026-12-17T17:08:33Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Lawyerpress",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.lawyerpress.com/2026/12/17/la-abogacia-de-malaga-premia-al-hospital-civil-por-permitir-que-sus-pacientes-de-paliativos-se-despidan-de-sus-mascotas/",
-   "url": "https://www.lawyerpress.com/2026/12/17/la-abogacia-de-malaga-premia-al-hospital-civil-por-permitir-que-sus-pacientes-de-paliativos-se-despidan-de-sus-mascotas/",
-   "title": "La Abogacía de Málaga premia al Hospital Civil por permitir que sus pacientes de paliativos se despidan de sus mascotas",
-   "date_published": "2026-12-17T17:04:20Z",
-   "tags": [
-    "Civil",
-    "españa"
-   ],
-   "_fuente": "Lawyerpress",
-   "_importancia": 3
-  },
-  {
-   "id": "https://www.lawyerpress.com/2026/12/17/perdio-su-empresa-y-su-casa-tras-la-crisis-de-2008-y-consigue-cancelar-mas-de-975-000-euros-de-deuda/",
-   "url": "https://www.lawyerpress.com/2026/12/17/perdio-su-empresa-y-su-casa-tras-la-crisis-de-2008-y-consigue-cancelar-mas-de-975-000-euros-de-deuda/",
-   "title": "Perdió su empresa y su casa tras la crisis de 2008 y consigue cancelar más de 975.000 euros de deuda",
-   "date_published": "2026-12-17T16:52:38Z",
-   "tags": [
-    "Mercantil",
-    "españa"
-   ],
-   "_fuente": "Lawyerpress",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.lawyerpress.com/2026/12/17/el-icab-hace-balance-de-los-hitos-alcanzados-en-defensa-de-la-profesion-a-lo-largo-de-2026-y-anuncia-que-prepara-una-guia-de-uso-de-la-ia-en-el-ambito-juridico/",
-   "url": "https://www.lawyerpress.com/2026/12/17/el-icab-hace-balance-de-los-hitos-alcanzados-en-defensa-de-la-profesion-a-lo-largo-de-2026-y-anuncia-que-prepara-una-guia-de-uso-de-la-ia-en-el-ambito-juridico/",
-   "title": "El ICAB hace balance de los hitos alcanzados en defensa de la profesión a lo largo de 2026 y anuncia que prepara una guía de uso de la IA en el ámbito jurídico",
-   "date_published": "2026-12-17T15:55:02Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Lawyerpress",
-   "_importancia": 1
-  },
-  {
-   "id": "https://confilegal.com/20261217-la-fiscalia-pide-investigar-a-38-presuntos-vinculados-a-los-servicios-de-seguridad-marroquies-por-la-crisis-de-ceuta/",
-   "url": "https://confilegal.com/20261217-la-fiscalia-pide-investigar-a-38-presuntos-vinculados-a-los-servicios-de-seguridad-marroquies-por-la-crisis-de-ceuta/",
-   "title": "La Fiscalía pide investigar a 38 presuntos integrantes de los servicios de seguridad marroquíes por la crisis de Ceuta",
-   "date_published": "2026-12-17T15:32:49Z",
-   "tags": [
-    "Penal",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 4
-  },
-  {
-   "id": "https://confilegal.com/20261217-vox-muestra-su-absoluta-tranquilidad-ante-las-pesquisas-de-la-fiscalia-europea/",
-   "url": "https://confilegal.com/20261217-vox-muestra-su-absoluta-tranquilidad-ante-las-pesquisas-de-la-fiscalia-europea/",
-   "title": "Vox muestra su «absoluta tranquilidad» ante las pesquisas de la Fiscalía Europea",
-   "date_published": "2026-12-17T11:23:50Z",
-   "tags": [
-    "Penal",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 4
-  },
-  {
-   "id": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/guardar-silencio-para-ganar-ventaja-en-un-juicio-vulnera-la-buena-administracion-el-tsjc-avisa-a-los-ayuntamientos/",
-   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/guardar-silencio-para-ganar-ventaja-en-un-juicio-vulnera-la-buena-administracion-el-tsjc-avisa-a-los-ayuntamientos/",
-   "title": "Guardar silencio para ganar ventaja en un juicio vulnera la buena administración: el TSJC avisa a los ayuntamientos",
-   "date_published": "2026-12-17T11:00:32Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.economistjurist.es/entrevistas/tengase-en-cuenta-que-lo-que-no-se-relaciona-no-se-exonera-afirma-felix-salgado-suarez-socio-de-pradagayoso/",
-   "url": "https://www.economistjurist.es/entrevistas/tengase-en-cuenta-que-lo-que-no-se-relaciona-no-se-exonera-afirma-felix-salgado-suarez-socio-de-pradagayoso/",
-   "title": "«Téngase en cuenta que lo que no se relaciona no se exonera», afirma Félix Salgado Suárez, socio de PradaGayoso",
-   "date_published": "2026-12-17T11:00:16Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": -3
-  },
-  {
-   "id": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/roba-dos-bermudas-una-gorra-y-una-bandolera-en-bershka-y-la-policia-le-encuentra-ademas-una-sola-zapatilla-de-decathlon/",
-   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/roba-dos-bermudas-una-gorra-y-una-bandolera-en-bershka-y-la-policia-le-encuentra-ademas-una-sola-zapatilla-de-decathlon/",
-   "title": "Roba dos bermudas, una gorra y una bandolera en Bershka y la Policía le encuentra además una sola zapatilla de Decathlon",
-   "date_published": "2026-12-17T11:00:08Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.economistjurist.es/actualidad-juridica/el-constitucional-abre-la-puerta-a-la-custodia-compartida-pese-a-existir-un-procedimiento-penal-por-violencia-de-genero/",
-   "url": "https://www.economistjurist.es/actualidad-juridica/el-constitucional-abre-la-puerta-a-la-custodia-compartida-pese-a-existir-un-procedimiento-penal-por-violencia-de-genero/",
-   "title": "El Constitucional abre la puerta a la custodia compartida pese a existir un procedimiento penal por violencia de género",
-   "date_published": "2026-12-17T10:30:15Z",
-   "tags": [
-    "Penal",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": 7
-  },
-  {
-   "id": "https://www.lawyerpress.com/2026/12/17/eva-recaman-se-incorpora-a-tkl-think-legal-como-of-counsel-de-societario-e-insolvencias/",
-   "url": "https://www.lawyerpress.com/2026/12/17/eva-recaman-se-incorpora-a-tkl-think-legal-como-of-counsel-de-societario-e-insolvencias/",
-   "title": "Eva Recamán se incorpora a TKL – Think Legal como of counsel de Societario e Insolvencias",
-   "date_published": "2026-12-17T09:29:53Z",
-   "tags": [
-    "Mercantil",
-    "españa"
-   ],
-   "_fuente": "Lawyerpress",
-   "_importancia": -3
   }
  ]
 }
