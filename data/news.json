@@ -1,6 +1,285 @@
 {
- "updated": "2026-12-20T10:54:22Z",
+ "updated": "2026-12-21T13:09:21Z",
  "items": [
+  {
+   "title": "El perjudicado por la conducta del exfiscal general del Estado recurrirá su indulto",
+   "url": "https://www.economistjurist.es/actualidad-juridica/al-dia/el-perjudicado-por-la-conducta-del-exfiscal-general-del-estado-recurrira-su-indulto/",
+   "source": "Economist & Jurist",
+   "date": "2026-12-21T12:53:07Z",
+   "area": "tributario",
+   "scope": "españa",
+   "score": 1
+  },
+  {
+   "title": "El Ejecutivo de Sánchez indulta parcialmente a Álvaro García Ortiz alegando que su actuación buscó preservar el “prestigio institucional”",
+   "url": "https://www.economistjurist.es/noticias-juridicas/el-ejecutivo-de-sanchez-indulta-parcialmente-a-alvaro-garcia-ortiz-alegando-que-su-actuacion-busco-preservar-el-prestigio-institucional/",
+   "source": "Economist & Jurist",
+   "date": "2026-12-21T12:41:26Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 1
+  },
+  {
+   "title": "El Gobierno en funciones indulta a Álvaro García Ortiz, exFGE condenado por revelación de secretos",
+   "url": "https://confilegal.com/20261221-el-gobierno-en-funciones-indulta-a-alvaro-garcia-ortiz-exfge-condenado-por-un-delito-de-revelacion-de-secretos/",
+   "source": "Confilegal",
+   "date": "2026-12-21T12:05:37Z",
+   "area": "penal",
+   "scope": "españa",
+   "score": 2
+  },
+  {
+   "title": "«La ejecución de una sentencia firme tiene una función estrictamente realizativa», señala Jesús J. Martínez Estaire",
+   "url": "https://www.economistjurist.es/entrevistas/la-ejecucion-de-una-sentencia-firme-tiene-una-funcion-estrictamente-realizativa-senala-jesus-j-martinez-estaire/",
+   "source": "Economist & Jurist",
+   "date": "2026-12-21T11:00:52Z",
+   "area": "tributario",
+   "scope": "españa",
+   "score": 4
+  },
+  {
+   "title": "Leroy Merlin no puede negar una prima ya devengada a los trabajadores que no estén de alta el día del pago",
+   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/leroy-merlin-no-puede-negar-una-prima-ya-devengada-a-los-trabajadores-que-no-esten-de-alta-el-dia-del-pago/",
+   "source": "Economist & Jurist",
+   "date": "2026-12-21T11:00:29Z",
+   "area": "laboral",
+   "scope": "españa",
+   "score": 1
+  },
+  {
+   "title": "Tu agente de IA ya puede contratar por ti, pero ¿quién responde si se equivoca?",
+   "url": "https://www.economistjurist.es/articulos-juridicos-destacados/tu-agente-de-ia-ya-puede-contratar-por-ti-pero-quien-responde-si-se-equivoca/",
+   "source": "Economist & Jurist",
+   "date": "2026-12-21T11:00:14Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 1
+  },
+  {
+   "title": "Golpe al modelo turístico canario: el Supremo avala que un apartamento de un complejo sea vivienda vacacional",
+   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/golpe-al-modelo-turistico-canario-el-supremo-avala-que-un-apartamento-de-un-complejo-sea-vivienda-vacacional/",
+   "source": "Economist & Jurist",
+   "date": "2026-12-21T11:00:13Z",
+   "area": "civil",
+   "scope": "españa",
+   "score": 1
+  },
+  {
+   "title": "Demanda de nulidad de cláusulas abusivas en contratos con consumidores",
+   "url": "https://www.economistjurist.es/premium/sala-2-0/demanda-de-nulidad-de-clausulas-abusivas-en-contratos-con-consumidores/",
+   "source": "Economist & Jurist",
+   "date": "2026-12-21T10:13:14Z",
+   "area": "tributario",
+   "scope": "españa",
+   "score": 1
+  },
+  {
+   "title": "Jurídicamente Hablando by SIMÓ, con Juan Miguel Murcia: apuestas, amaños y corrupción en el deporte",
+   "url": "https://www.lawyerpress.com/2026/12/21/juridicamente-hablando-by-simo-con-juan-miguel-murcia-apuestas-amanos-y-corrupcion-en-el-deporte/",
+   "source": "Lawyerpress",
+   "date": "2026-12-21T08:59:07Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 1
+  },
+  {
+   "title": "La Abogacía Catalana pide al Estado que garantice el uso del catalán en los tribunales",
+   "url": "https://www.lawyerpress.com/2026/12/21/cicac-catalan-justicia-turno-oficio/",
+   "source": "Lawyerpress",
+   "date": "2026-12-21T08:54:04Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 3
+  },
+  {
+   "title": "Nuria Souto renueva como vicedecana del Colegio de Abogados de Zaragoza",
+   "url": "https://www.lawyerpress.com/2026/12/21/nuria-souto-renueva-como-vicedecana-del-colegio-de-abogados-de-zaragoza/",
+   "source": "Lawyerpress",
+   "date": "2026-12-21T08:47:38Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 3
+  },
+  {
+   "title": "La necropsia y los testigos en un juicio penal por la muerte de un gato",
+   "url": "https://www.lawyerpress.com/2026/12/21/la-necropsia-y-los-testigos-en-un-juicio-penal-por-la-muerte-de-un-gato/",
+   "source": "Lawyerpress",
+   "date": "2026-12-21T08:41:17Z",
+   "area": "penal",
+   "scope": "españa",
+   "score": 1
+  },
+  {
+   "title": "Kerem Shalom, donde Gaza se mide en camiones",
+   "url": "https://www.lawyerpress.com/2026/12/21/kerem-shalom-donde-gaza-se-mide-en-camiones/",
+   "source": "Lawyerpress",
+   "date": "2026-12-21T08:35:10Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 1
+  },
+  {
+   "title": "El nombre de usuario de ‘WhatsApp’ como activo de marca",
+   "url": "https://www.economistjurist.es/noticias-juridicas/el-nombre-de-usuario-de-whatsapp-como-activo-de-marca/",
+   "source": "Economist & Jurist",
+   "date": "2026-12-21T06:00:45Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 1
+  },
+  {
+   "title": "Le escribió «es de los dos», pero un mensaje de ‘WhatsApp’ no convierte un piso de soltero en ganancial",
+   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/le-escribio-es-de-los-dos-pero-un-mensaje-de-whatsapp-no-convierte-un-piso-de-soltero-en-ganancial/",
+   "source": "Economist & Jurist",
+   "date": "2026-12-21T06:00:42Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 1
+  },
+  {
+   "title": "El TJUE corrige al Tribunal General: sin la factura en el período, no hay deducción de IVA",
+   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/el-tjue-corrige-al-tribunal-general-sin-la-factura-en-el-periodo-no-hay-deduccion-de-iva/",
+   "source": "Economist & Jurist",
+   "date": "2026-12-21T06:00:09Z",
+   "area": "tributario",
+   "scope": "españa",
+   "score": 7
+  },
+  {
+   "title": "La auditoría española ante su gran encrucijada: crece como negocio, envejece como profesión y se enfrenta a la revolución de la IA",
+   "url": "https://confilegal.com/20261221-desafios-de-la-auditoria-en-espana/",
+   "source": "Confilegal",
+   "date": "2026-12-21T04:45:00Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 2
+  },
+  {
+   "title": "El Supremo aclara qué reuniones deben descontarse de las horas sindicales de los representantes de los trabajadores",
+   "url": "https://confilegal.com/20261221-supremo-credito-horario-sindical-comisiones-paritarias-conciliaciones/",
+   "source": "Confilegal",
+   "date": "2026-12-21T04:44:00Z",
+   "area": "laboral",
+   "scope": "españa",
+   "score": 2
+  },
+  {
+   "title": "Hacienda se quedará con 72.000 euros de cada décimo del Gordo de Navidad: ¿cuánto cobrarán realmente el resto de los premiados?",
+   "url": "https://confilegal.com/20261221-loteria-navidad-hacienda-cuanto-cobran-premiados/",
+   "source": "Confilegal",
+   "date": "2026-12-21T04:44:00Z",
+   "area": "tributario",
+   "scope": "españa",
+   "score": 5
+  },
+  {
+   "title": "La Sareb también pleitea con sus inquilinos: 1.349 viviendas judicializadas por impago y 149 recuperadas",
+   "url": "https://confilegal.com/20261221-sareb-viviendas-judicializadas-impago-alquiler-desahucios/",
+   "source": "Confilegal",
+   "date": "2026-12-21T04:43:00Z",
+   "area": "civil",
+   "scope": "españa",
+   "score": 2
+  },
+  {
+   "title": "Los afectados por OVB y FWU deben vigilar los plazos para reclamar judicialmente sus ahorros",
+   "url": "https://confilegal.com/20261221-afectados-ovb-fwu-plazos-reclamar-ahorros/",
+   "source": "Confilegal",
+   "date": "2026-12-21T04:43:00Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 2
+  },
+  {
+   "title": "Diego García arrasa en las elecciones al decanato de la Abogacía de Elche con el 73,85 % de los votos",
+   "url": "https://confilegal.com/20261221-diego-garcia-reelegido-decano-abogacia-elche/",
+   "source": "Confilegal",
+   "date": "2026-12-21T04:41:00Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 4
+  },
+  {
+   "title": "Opinión | Las comidas de Navidad y el team building",
+   "url": "https://confilegal.com/20261221-comidas-navidad-team-building-trabajo-en-equipo/",
+   "source": "Confilegal",
+   "date": "2026-12-21T04:41:00Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 2
+  },
+  {
+   "title": "Telefónica lidera el despliegue de 5G de altas prestaciones en el Metro de Madrid",
+   "url": "https://confilegal.com/20261221-telefonica-lidera-el-despliegue-de-5g-de-altas-prestaciones-en-el-metro-de-madrid/",
+   "source": "Confilegal",
+   "date": "2026-12-21T04:40:00Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 2
+  },
+  {
+   "title": "Opinión | 5 millones de asuntos pendientes: ¿cuánto cuesta no hacer justicia?",
+   "url": "https://confilegal.com/20261221-cinco-millones-asuntos-pendientes-coste-justicia/",
+   "source": "Confilegal",
+   "date": "2026-12-21T04:40:00Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 2
+  },
+  {
+   "title": "La intimidad de un torero en prime time: el TS le concede 1,8 millones por el lucro de las emisiones",
+   "url": "https://www.iberley.es/noticias/la-intimidad-un-torero-prime-time-ts-le-concede-1-8-millones-lucro-las-emisiones-37403",
+   "source": "Iberley",
+   "date": "2026-12-21T00:00:00Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 2
+  },
+  {
+   "title": "La Comisión Europea multa a TikTok con 1.910 millones de euros",
+   "url": "https://www.iberley.es/noticias/la-comision-europea-multa-tiktok-1-910-millones-euros-37405",
+   "source": "Iberley",
+   "date": "2026-12-21T00:00:00Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 2
+  },
+  {
+   "title": "El TS aclara cuándo puede reclamarse al Estado por el tramo autonómico del I. sobre Hidrocarburos",
+   "url": "https://www.iberley.es/noticias/el-ts-aclara-cuando-puede-reclamarse-estado-tramo-autonomico-i-hidrocarburos-37404",
+   "source": "Iberley",
+   "date": "2026-12-21T00:00:00Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 2
+  },
+  {
+   "title": "La DGT aclara si una cuenta de libre paso suiza se declara en el modelo 720",
+   "url": "https://www.iberley.es/noticias/la-dgt-aclara-si-una-cuenta-libre-paso-suiza-se-declara-modelo-720-37358",
+   "source": "Iberley",
+   "date": "2026-12-21T00:00:00Z",
+   "area": "tributario",
+   "scope": "españa",
+   "score": 2
+  },
+  {
+   "title": "Despido procedente por condonar intereses para impulsar ventas",
+   "url": "https://www.iberley.es/noticias/despido-procedente-condonar-intereses-impulsar-ventas-37400",
+   "source": "Iberley",
+   "date": "2026-12-21T00:00:00Z",
+   "area": "laboral",
+   "scope": "españa",
+   "score": 5
+  },
+  {
+   "title": "El TS aclara cuándo la actividad representativa consume crédito horario",
+   "url": "https://www.iberley.es/noticias/el-ts-aclara-cuando-actividad-representativa-consume-credito-horario-37373",
+   "source": "Iberley",
+   "date": "2026-12-21T00:00:00Z",
+   "area": "tributario",
+   "scope": "españa",
+   "score": 2
+  },
   {
    "title": "Fernando Lousada reivindica la independencia judicial: \"Creo que estamos erosionando el Estado de derecho\"",
    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNblJjT1EwR1ZqNXp4Y3ZWeGV2T3JQQXYzTUQ2ci1wTFgwQV9TUmxZN1M3T2s2SlJob1JXdzQ0dHhnSzVTOVZGS2pTSHBXTzRUVzIyQ2hUbXJLbGtnbDRxMEs2Rmp3SE5hc19MMExHS0VpSzJsdzRFeGVnVy1SaDg4cmxTVkx4aENjOFdsdFlDWjlWaWczeGYxNkhDcDJ6QWFZdjN1aDh6ZE5ObnRpRmc1eVpHckVvdEt2OVNZemRjWUxMaTVfZFFaYzhsdnJMdUV5UF9SMVNIV29hRnFvc19ISGdmckIxREtpeFJMMDR6WdIBgwJBVV95cUxNQUdFRHRZSkw3ZzhsTHBsVWZXRXd2c0VpQXk1RXdXckpaaDBnRWNpWWhPNEJKczV2Q2g1N2k2TkJzZ3JHcmxfbGxUMlRxNmU4NFF5RDBCcGxEN2Y4ajBxYk4xczJjYlhLMWZydUVIREZob29hZGxudXhUTUlXR29MUjNKSU5LcmdHWUpab3BpV0pUT294WVRlQ0x4WHNNY0lHT3ZDeURaSHJyQ1A2TklqYXR4Yjlfc1lINjFaeUViTFZ0RDVtTXdwU3J6LXh3SmZ5UlA5eHJMeWRYV3ZCT0RiNms3OXdwaGk3N25RWExwemlsY3hYY0YwRTc4QVVnWFFxU1VZ?oc=5",
@@ -1069,285 +1348,6 @@
    "source": "Lawyerpress",
    "date": "2026-12-16T12:31:54Z",
    "area": "general",
-   "scope": "españa",
-   "score": 1
-  },
-  {
-   "title": "El Colegio de Abogados de A Coruña y AEDAF acuerdan organizar formación tributaria conjunta",
-   "url": "https://www.lawyerpress.com/2026/12/16/el-colegio-de-abogados-de-a-coruna-y-aedaf-acuerdan-organizar-formacion-tributaria-conjunta/",
-   "source": "Lawyerpress",
-   "date": "2026-12-16T12:26:56Z",
-   "area": "tributario",
-   "scope": "galicia",
-   "score": 6
-  },
-  {
-   "title": "act legal Spain se incorpora a una plataforma de cooperación jurídica en Shanghái",
-   "url": "https://www.lawyerpress.com/2026/12/16/act-legal-spain-se-incorpora-a-una-plataforma-de-cooperacion-juridica-en-shanghai/",
-   "source": "Lawyerpress",
-   "date": "2026-12-16T12:21:30Z",
-   "area": "general",
-   "scope": "españa",
-   "score": -3
-  },
-  {
-   "title": "Las materias reforzadas en junta y consejo: recomendaciones para una adecuada regulación",
-   "url": "https://www.lawyerpress.com/2026/12/16/las-materias-reforzadas-en-junta-y-consejo-recomendaciones-para-una-adecuada-regulacion/",
-   "source": "Lawyerpress",
-   "date": "2026-12-16T12:05:14Z",
-   "area": "general",
-   "scope": "españa",
-   "score": 1
-  },
-  {
-   "title": "Demanda de defensa frente a un escrito de acusación",
-   "url": "https://www.economistjurist.es/premium/sala-2-0/demanda-de-defensa-frente-a-un-escrito-de-acusacion/",
-   "source": "Economist & Jurist",
-   "date": "2026-12-16T11:32:48Z",
-   "area": "general",
-   "scope": "españa",
-   "score": 1
-  },
-  {
-   "title": "Sin pensión de 4.000 euros, pero al frente del consejo: la salida que el Supremo señala a una exesposa",
-   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/sin-pension-de-4-000-euros-pero-al-frente-del-consejo-la-salida-que-el-supremo-senala-a-una-exesposa/",
-   "source": "Economist & Jurist",
-   "date": "2026-12-16T11:00:56Z",
-   "area": "laboral",
-   "scope": "españa",
-   "score": 1
-  },
-  {
-   "title": "Ana Escribá, directora del Grado en Derecho de la VIU: «No debemos formar juristas dependientes de la IA, sino juristas capaces de utilizarla con criterio»",
-   "url": "https://www.economistjurist.es/zbloque-1/ana-escriba-directora-del-grado-en-derecho-de-la-viu-no-debemos-formar-juristas-dependientes-de-la-ia-sino-juristas-capaces-de-utilizarla-con-criterio/",
-   "source": "Economist & Jurist",
-   "date": "2026-12-16T11:00:43Z",
-   "area": "general",
-   "scope": "españa",
-   "score": 1
-  },
-  {
-   "title": "La justicia rechaza suspender las obras de varios pisos turísticos y locales comerciales pese a que se abrieron huecos hacia el patio interior de la comunidad",
-   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/la-justicia-rechaza-suspender-las-obras-de-varios-pisos-turisticos-y-locales-comerciales-pese-a-que-se-abrieron-huecos-hacia-el-patio-interior-de-la-comunidad/",
-   "source": "Economist & Jurist",
-   "date": "2026-12-16T11:00:30Z",
-   "area": "general",
-   "scope": "españa",
-   "score": 1
-  },
-  {
-   "title": "La Audiencia Nacional absuelve al exministro Jorge Fernández Díaz de la acusación de 10 delitos, pero le condena por la comisión de tres a 12 años de cárcel",
-   "url": "https://www.economistjurist.es/articulos-juridicos-destacados/la-audiencia-nacional-absuelve-al-exministro-jorge-fernandez-diaz-de-la-acusacion-de-10-delitos-pero-le-condena-por-la-comision-de-tres-a-12-anos-de-carcel/",
-   "source": "Economist & Jurist",
-   "date": "2026-12-16T11:00:18Z",
-   "area": "penal",
-   "scope": "españa",
-   "score": 7
-  },
-  {
-   "title": "El Tribunal Supremo declara que la contratación de emergencia no exime de obtener una concesión para ocupar el dominio público marítimo-terrestre",
-   "url": "https://www.economistjurist.es/articulos-juridicos-destacados/el-tribunal-supremo-declara-que-la-contratacion-de-emergencia-no-exime-de-obtener-una-concesion-para-ocupar-el-dominio-publico-maritimo-terrestre/",
-   "source": "Economist & Jurist",
-   "date": "2026-12-16T06:00:53Z",
-   "area": "general",
-   "scope": "españa",
-   "score": 7
-  },
-  {
-   "title": "El TSJ de Madrid declara improcedente el despido de un alto directivo de Acciona: deberá readmitirlo o indemnizarlo con 1,85 millones",
-   "url": "https://confilegal.com/20261216-despido-improcedente-directivo-acciona-indemnizacion/",
-   "source": "Confilegal",
-   "date": "2026-12-16T04:45:00Z",
-   "area": "laboral",
-   "scope": "españa",
-   "score": 5
-  },
-  {
-   "title": "Apenas 120.000€ de indemnización por la muerte de un joven al que la sanidad pública no detectó un tumor cerebral",
-   "url": "https://confilegal.com/20261216-apenas-120-000e-de-indemnizacion-por-la-muerte-de-un-joven-al-que-la-sanidad-publica-no-detecto-un-tumor-cerebral/",
-   "source": "Confilegal",
-   "date": "2026-12-16T04:44:00Z",
-   "area": "civil",
-   "scope": "españa",
-   "score": 2
-  },
-  {
-   "title": "Diego García, candidato a renovar como decano del Colegio de Abogados de Elche: «Nuestro mejor aval es el trabajo bien hecho»",
-   "url": "https://confilegal.com/20261216-diego-garcia-reeleccion-decano-abogacia-elche/",
-   "source": "Confilegal",
-   "date": "2026-12-16T04:43:00Z",
-   "area": "general",
-   "scope": "españa",
-   "score": 4
-  },
-  {
-   "title": "El ICAM aprueba un presupuesto de 34,9 millones para 2027 con una subida de cuotas del 3,9 %",
-   "url": "https://confilegal.com/20261216-icam-presupuesto-2027-cuotas-cuota-cero-icam-digital/",
-   "source": "Confilegal",
-   "date": "2026-12-16T04:42:00Z",
-   "area": "general",
-   "scope": "españa",
-   "score": 7
-  },
-  {
-   "title": "Lefebvre nombra a Guillaume Deroubaix nuevo consejero delegado en plena carrera por la inteligencia artificial",
-   "url": "https://confilegal.com/20261216-guillaume-deroubaix-consejero-delegado-grupo-lefebvre-julien-tanguy/",
-   "source": "Confilegal",
-   "date": "2026-12-16T04:41:00Z",
-   "area": "general",
-   "scope": "españa",
-   "score": -2
-  },
-  {
-   "title": "Opinión | Cambiar de residencia fiscal tras la STS 1262/2026: Ausencias esporádicas, núcleo económico y Derecho fiscal internacional",
-   "url": "https://confilegal.com/20261216-residencia-fiscal-agencia-tributaria-caso-shakira/",
-   "source": "Confilegal",
-   "date": "2026-12-16T04:40:00Z",
-   "area": "tributario",
-   "scope": "españa",
-   "score": 2
-  },
-  {
-   "title": "Opinión | La intangibilidad de la labor profesional del abogado",
-   "url": "https://confilegal.com/20261216-intangibilidad-labor-profesional-abogado/",
-   "source": "Confilegal",
-   "date": "2026-12-16T04:40:00Z",
-   "area": "general",
-   "scope": "españa",
-   "score": 2
-  },
-  {
-   "title": "Opinión | La ley ampara, sin duda alguna, el retorno del ministro Marlaska a la carrera judicial; ese es el problema",
-   "url": "https://confilegal.com/20261216-marlaska-retorno-judicatura-politizacion-judicial/",
-   "source": "Confilegal",
-   "date": "2026-12-16T04:40:00Z",
-   "area": "general",
-   "scope": "españa",
-   "score": 2
-  },
-  {
-   "title": "Publicado el Real Decreto sobre revalorización de pensiones para 2027",
-   "url": "https://www.iberley.es/noticias/publicado-real-decreto-revalorizacion-pensiones-2027-37385",
-   "source": "Iberley",
-   "date": "2026-12-16T00:00:00Z",
-   "area": "laboral",
-   "scope": "españa",
-   "score": 7
-  },
-  {
-   "title": "El TJUE desestima recurso por vulneración del principio de subsidiariedad",
-   "url": "https://www.iberley.es/noticias/el-tjue-desestima-recurso-vulneracion-principio-subsidiariedad-37390",
-   "source": "Iberley",
-   "date": "2026-12-16T00:00:00Z",
-   "area": "general",
-   "scope": "españa",
-   "score": 8
-  },
-  {
-   "title": "El TJUE declara que Eslovaquia discriminó a alumnos gitanos",
-   "url": "https://www.iberley.es/noticias/el-tjue-declara-que-eslovaquia-discrimino-alumnos-gitanos-37389",
-   "source": "Iberley",
-   "date": "2026-12-16T00:00:00Z",
-   "area": "general",
-   "scope": "españa",
-   "score": 8
-  },
-  {
-   "title": "La cesta de Navidad, ¿tengo que declararla?",
-   "url": "https://www.iberley.es/noticias/la-cesta-navidad-tengo-que-declararla-37378",
-   "source": "Iberley",
-   "date": "2026-12-16T00:00:00Z",
-   "area": "general",
-   "scope": "españa",
-   "score": 2
-  },
-  {
-   "title": "La DGT aclara el IVA de los servicios de cementerio municipal",
-   "url": "https://www.iberley.es/noticias/la-dgt-aclara-iva-los-servicios-cementerio-municipal-37344",
-   "source": "Iberley",
-   "date": "2026-12-16T00:00:00Z",
-   "area": "tributario",
-   "scope": "españa",
-   "score": 2
-  },
-  {
-   "title": "El CGPJ aprueba el plan de formación de la 77 promoción de jueces, que incorpora la inteligencia artificial",
-   "url": "https://confilegal.com/20261216-cgpj-plan-docente-escuela-judicial-77-promocion-carrera-judicial/",
-   "source": "Confilegal",
-   "date": "2026-12-16T00:00:00Z",
-   "area": "general",
-   "scope": "españa",
-   "score": 5
-  },
-  {
-   "title": "Una mujer tendrá que demoler algunos cierres de su finca de Narón tras un fallo del TSXG",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNOUJZLS1CRVNLY04xYzlIQ0ZFYUo3QTNIb3hZODFJcDA3REJ5Vk5ybDZBdE5qVWRNdzdBY0twN0FlblZNa05vbkNpcUV3VVlmaXdneWlxMEZKMWtROFJCVUVIdG4tenNRcUVOVWhPdDM2ajc3OFd2LUR4YU1GcDBOdXpUZE9FUTd0U2VScWNSUTYtWVVST0YxREVZVkx1Q21uRmV4dXdoekozSWU0YU1ONG1ZZ3M5LXQxUlN5c1ZVUlNDTmtYc2Ewb1BiWTVPMklLRzlEb2RvQ3phNGdjbDE4MExrM3ZiWFdZaFk0cEZOQVY?oc=5",
-   "source": "Diario de Ferrol",
-   "date": "2026-12-15T20:53:38Z",
-   "area": "general",
-   "scope": "galicia",
-   "score": 8
-  },
-  {
-   "title": "El ICAM aprueba un presupuesto de 34,9 millones para 2027 y sube las cuotas un 3,9 %",
-   "url": "https://www.lawyerpress.com/2026/12/15/el-icam-aprueba-un-presupuesto-de-349-millones-para-2027-y-sube-las-cuotas-un-39/",
-   "source": "Lawyerpress",
-   "date": "2026-12-15T19:04:39Z",
-   "area": "general",
-   "scope": "españa",
-   "score": 6
-  },
-  {
-   "title": "Opinión | El empeño en indultar al exfiscal general antes de entregar el poder",
-   "url": "https://confilegal.com/20261215-el-empeno-en-indultar-al-ex-fiscal-general-del-estado/",
-   "source": "Confilegal",
-   "date": "2026-12-15T17:42:52Z",
-   "area": "tributario",
-   "scope": "españa",
-   "score": 2
-  },
-  {
-   "title": "El juez que dicta sentencia con inteligencia artificial: datos vulnerados, jurisprudencia inventada y sentencias impugnables",
-   "url": "https://www.economistjurist.es/articulos-juridicos-destacados/el-juez-que-dicta-sentencia-con-inteligencia-artificial-datos-vulnerados-jurisprudencia-inventada-y-sentencias-impugnables/",
-   "source": "Economist & Jurist",
-   "date": "2026-12-15T15:00:47Z",
-   "area": "general",
-   "scope": "españa",
-   "score": 4
-  },
-  {
-   "title": "José María Alonso renueva su presidencia del CIIAM a partir del 1 de enero de 2027",
-   "url": "https://www.economistjurist.es/noticias-juridicas/jose-maria-alonso-renueva-su-presidencia-del-ciiam-a-partir-del-1-de-enero-de-2027/",
-   "source": "Economist & Jurist",
-   "date": "2026-12-15T15:00:42Z",
-   "area": "general",
-   "scope": "españa",
-   "score": 1
-  },
-  {
-   "title": "Los estudiantes de Derecho de toda España ya pueden publicar en la VI Revista Jurídica CONEDE",
-   "url": "https://www.economistjurist.es/noticias-juridicas/los-estudiantes-de-derecho-de-toda-espana-ya-pueden-publicar-en-la-vi-revista-juridica-conede/",
-   "source": "Economist & Jurist",
-   "date": "2026-12-15T15:00:31Z",
-   "area": "general",
-   "scope": "españa",
-   "score": 1
-  },
-  {
-   "title": "Si la impermeabilización falla, ¿pueden los vecinos negarse a pagar a la constructora?",
-   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/si-la-impermeabilizacion-falla-pueden-los-vecinos-negarse-a-pagar-a-la-constructora/",
-   "source": "Economist & Jurist",
-   "date": "2026-12-15T15:00:20Z",
-   "area": "general",
-   "scope": "españa",
-   "score": 1
-  },
-  {
-   "title": "Recurso contencioso administrativo frente al silencio administrativo",
-   "url": "https://www.economistjurist.es/premium/sala-2-0/recurso-contencioso-administrativo-frente-al-silencio-administrativo/",
-   "source": "Economist & Jurist",
-   "date": "2026-12-15T14:04:11Z",
-   "area": "administrativo",
    "scope": "españa",
    "score": 1
   }
