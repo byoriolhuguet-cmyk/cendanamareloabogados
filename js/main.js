@@ -99,7 +99,7 @@
   };
 
   /* Revelado al entrar en pantalla */
-  var items = document.querySelectorAll('.reveal, .firma-art, .tess, .footer-mark');
+  var items = document.querySelectorAll('.reveal, .footer-mark');
   if (hasIO && !reduce) {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) {

@@ -6,9 +6,7 @@ Uso:  sh scripts/build.sh        (genera el HTML y minifica CSS/JS)
 Contenido editable: scripts/content.py y scripts/legal_content.py. Noticias: data/news.json (scripts/news.py).
 Rutas absolutas que conservan las URL de la web anterior.
 """
-import hashlib
 import json
-import math
 import os
 import re
 import sys
@@ -111,43 +109,6 @@ def office(cls='', eager=False):
             'alt="Entrada del despacho Cendán &amp; Amarelo Abogados en Lugo, con el logotipo en la mampara de cristal"></picture>')
 
 
-def tess(key, cols=19, peak=6, cls=''):
-    """Retícula de teselas inspirada en el isotipo: rombos a 45°, el mismo degradado
-    (melocotón arriba, naranja abajo) y la fila inferior cortada por una línea base.
-    No es el logotipo: cada página tiene su propia composición (semilla = ruta)."""
-    rnd = int(hashlib.md5(key.encode()).hexdigest(), 16)
-    r = 10                      # semidiagonal del módulo
-    t = r * .84                 # tesela con junta, como en el logotipo
-    H = r * (peak + 1)
-    centre = .35 + (rnd % 30) / 100          # cumbre desplazada según la página
-    heights = []
-    for m in range(cols):
-        d = abs(m / (cols - 1) - centre)
-        jitter = (rnd >> (m * 3)) % 3 - 1
-        heights.append(max(0, round(peak * (1 - d * 1.7)) + jitter))
-    def keep(m, n):             # huecos como los del isotipo: cuanto más alto, más aire
-        return n <= 1 or (rnd >> ((m * 7 + n * 13) % 120)) % 10 < 9 - n
-    cells = [(m, n) for m in range(cols) for n in range(peak + 1) if (m + n) % 2 == 0 and n <= heights[m] and keep(m, n)]
-    # una tesela suelta sobre la cumbre, como la del ángulo superior del logotipo
-    top = max(range(cols), key=lambda m: heights[m])
-    fm = min(cols - 1, top + 2 + rnd % 2)
-    fn = heights[top] + 1 + (fm + heights[top] + 1) % 2
-    if fn <= peak + 1:
-        cells.append((fm, fn))
-    cells.sort(key=lambda c: (c[1], abs(c[0] - top)))
-    W = r * (cols - 1)
-    uid = 'g' + hashlib.md5(key.encode()).hexdigest()[:6]
-    polys = ''.join(
-        f'<polygon style="--i:{i}" points="{m*r:g},{H - n*r - t:.1f} {m*r + t:.1f},{H - n*r:g} {m*r:g},{H - n*r + t:.1f} {m*r - t:.1f},{H - n*r:g}"/>'
-        for i, (m, n) in enumerate(cells))
-    top_y = H - (peak + 2) * r
-    return (f'<svg class="tess {cls}" viewBox="{-r} {top_y:g} {W + 2 * r:g} {H - top_y:g}" aria-hidden="true" focusable="false" preserveAspectRatio="xMidYMax meet">'
-            f'<defs><linearGradient id="{uid}" x1="0" y1="{top_y:g}" x2="0" y2="{H:g}" gradientUnits="userSpaceOnUse">'
-            f'<stop offset="0" stop-color="#fae0cb"/><stop offset=".55" stop-color="#f0a273"/><stop offset="1" stop-color="#e8702a"/></linearGradient>'
-            f'<clipPath id="{uid}c"><rect x="{-r}" y="{top_y:g}" width="{W + 2 * r:g}" height="{H - top_y:g}"/></clipPath></defs>'
-            f'<g fill="url(#{uid})" clip-path="url(#{uid}c)">{polys}</g></svg>')
-
-
 def photo(name, alt, eager=False):
     """Fotografía apaisada de 1100x731 con versión móvil."""
     load = 'fetchpriority="high"' if eager else 'loading="lazy"'
@@ -244,35 +205,24 @@ def stats_band(dark=False):
     </section>'''
 
 
+def sec_head(n, label, title, hid, link=''):
+    """Cabecera de sección: número, rótulo y título; el enlace opcional va a la derecha."""
+    num = f'<span>{n:02d}</span>' if n else ''
+    return (f'<header class="sec-head"><p class="sec-label">{num}{label}</p>'
+            f'<h2 id="{hid}" class="display-lg reveal">{title}</h2>{link}</header>')
+
+
+def creds():
+    """Credenciales del despacho en una fila sobria (los años se calculan solos desde 1973)."""
+    items = [('1973', 'Año de fundación'), (f'+{datetime.now().year - 1973}', 'Años de ejercicio'), ('6', 'Áreas de práctica'),
+             ('5', 'Abogados colegiados'), ('+500', 'Clientes de confianza')]
+    return '<dl class="creds">' + ''.join(f'<div class="reveal" style="--d:{k * 70}ms"><dt>{t}</dt><dd>{v}</dd></div>' for k, (v, t) in enumerate(items)) + '</dl>'
+
+
 def manifesto(text):
     """Frase que se rellena palabra a palabra al hacer scroll (animación ligada al scroll, sin JS)."""
     words = ' '.join(f'<span>{w}</span>' for w in text.split())
     return f'<p class="manifesto"><span class="sr-only">{text}</span><span aria-hidden="true">{words}</span></p>'
-
-
-def areas_track():
-    """Las seis áreas a la vista, en una rejilla de tarjetas."""
-    cards = ''
-    for i, a in enumerate(AREAS):
-        keys = ''.join(f'<li>{k}</li>' for k in KEYS[a['id']])
-        cards += f'''
-            <li class="acard reveal" style="--d:{(i % 3) * 90}ms"><a href="/{a["slug"]}/" data-cursor="Ver el área">
-              <span class="acard-n">{i + 1:02d}</span>
-              <h3 class="acard-name">{a["name"]}</h3>
-              <p class="acard-short">{a["short"]}</p>
-              <ul class="acard-keys">{keys}</ul>
-              <span class="acard-go">Ver el área {ARROW}</span>
-            </a></li>'''
-    return f'''<div class="atrack" data-track>
-        <div class="atrack-sticky">
-          <div class="wrap atrack-head">
-            <h2 id="h-areas" class="display-lg">Seis áreas, un solo equipo.</h2>
-            <a class="link" href="/areas-de-practica/">Todas las áreas {ARROW}</a>
-          </div>
-          <div class="wrap"><ol class="atrack-list" role="list">{cards}
-          </ol></div>
-        </div>
-      </div>'''
 
 
 # ---------------------------------------------------------------- Cabecera con menús desplegables
@@ -291,6 +241,10 @@ def header(active):
         return (f'<button class="nav-link nav-drop" type="button" aria-expanded="false" aria-controls="{panel}"{mark}>'
                 f'{label}{ico("ph_caret_down", "ico caret")}</button>')
     return f'''  <header class="site-header" data-header>
+    <div class="topbar"><div class="wrap topbar-in">
+      <p>Avenida de A Coruña, 10-14 · 27003 Lugo</p>
+      <p><a href="tel:{PHONE_TEL}">{PHONE_HTML}</a><a href="mailto:{EMAIL}">{EMAIL}</a></p>
+    </div></div>
     <div class="wrap header-bar">
       <a class="brand" href="/">{logo_img(eager=True)}</a>
       <nav class="nav" id="nav" aria-label="Principal">
@@ -342,7 +296,7 @@ def header(active):
 def footer():
     areas = ''.join(f'<li><a href="/{a["slug"]}/">{a["name"]}</a></li>' for a in AREAS)
     team = ''.join(f'<li><a href="/equipo-profesional/{s}/">{n}</a></li>' for s, n, _ in TEAM)
-    return f'''  <footer class="site-footer dark">
+    return f'''  <footer class="site-footer">
     <div class="wrap">
       <div class="footer-top">
         <a class="footer-brand" href="/">{logo_img()}</a>
@@ -409,8 +363,7 @@ def footer():
 
 def finale(title='Hablemos de su caso.', text='Primera valoración sin compromiso. Le respondemos en el menor plazo posible.'):
     """Cierre de cada página: formulario completo y datos de contacto."""
-    return f'''    <section class="finale dark" id="consulta-final" aria-labelledby="fin-title">
-      <div class="lines" aria-hidden="true"></div>
+    return f'''    <section class="finale" id="consulta-final" aria-labelledby="fin-title">
       <div class="wrap finale-grid">
         <div class="finale-copy">
           <p class="eyebrow">Contacto</p>
@@ -424,7 +377,6 @@ def finale(title='Hablemos de su caso.', text='Primera valoración sin compromis
           </dl>
         </div>
         <div class="finale-form card reveal">
-          <!--tess:tess-card-->
           <p class="form-title">Escríbanos</p>
           {contact_form('form-fin')}
         </div>
@@ -436,8 +388,7 @@ def page_hero(eyebrow, title, lead, crumbs, art=''):
     trail = '<li><a href="/">Inicio</a></li>' + ''.join(
         f'<li><a href="{u}">{n}</a></li>' if i < len(crumbs) - 1 else f'<li aria-current="page">{n}</li>'
         for i, (n, u) in enumerate(crumbs))
-    return f'''    <section class="phero dark">
-      <div class="lines" aria-hidden="true"></div>
+    return f'''    <section class="phero">
       <div class="wrap phero-grid">
         <div class="phero-copy">
           <nav class="crumbs" aria-label="Migas de pan"><ol>{trail}</ol></nav>
@@ -446,7 +397,7 @@ def page_hero(eyebrow, title, lead, crumbs, art=''):
           {f'<p class="lead">{lead}</p>' if lead else ''}
           <div class="actions">{btn(CTA, '#consulta-final', 'accent')}<a class="btn btn-line" href="tel:{PHONE_TEL}">{ico('phone')}<span>{PHONE_HTML}</span></a></div>
         </div>
-        {art or '<!--tess:tess-phero-->'}
+        {art}
       </div>
     </section>'''
 
@@ -612,7 +563,7 @@ def page(path, title, desc, main, active='', crumbs=None, schema=None, home=Fals
   <link rel="alternate" type="application/feed+json" title="Actualidad jurídica (JSON)" href="/actualidad-juridica/noticias.json">
   <link rel="service-desc" type="application/openapi+json" href="/openapi.json">
   <link rel="preload" href="/assets/img/logo-original.webp" as="image" type="image/webp" fetchpriority="high">
-  <link rel="preload" href="/assets/fonts/cinzel.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/hanken.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/eb-garamond.woff2" as="font" type="font/woff2" crossorigin>
   <style>{CSS}</style>
   <script>(function(d){{d.classList.add('js');{intro_js}{a11y_js}}})(document.documentElement)</script>
@@ -636,8 +587,6 @@ def page(path, title, desc, main, active='', crumbs=None, schema=None, home=Fals
 </html>
 '''
     html = re.sub(r'(<p class="statement[^>]*>[^<]*?)Cendán &amp; Amarelo', r'\1Cendán <span class="amp">&amp;</span> Amarelo', html)
-    html = re.sub(r'<!--tess:([\w-]+)-->', lambda m: tess(path + m.group(1), cls=m.group(1),
-                  **({'cols': 15, 'peak': 4} if m.group(1) == 'tess-foot' else {})), html)
     if path == '/404.html':
         out = os.path.join(ROOT, '404.html')
     elif path == '/':
@@ -659,39 +608,33 @@ def build_home():
     top = top_news(5)
     news_block = news_list(top, 'news-compact') if top else '<p class="lead">Cada mañana, lo más importante del mundo jurídico en Galicia y España.</p>'
     upd = f'<p class="news-date">{fecha(NEWS["updated"], weekday=True).capitalize()}</p>' if NEWS.get('updated') else ''
-    main = f'''    <section class="hero dark" aria-labelledby="h1" id="consulta">
-      <div class="lines" aria-hidden="true"></div>
+    main = f'''    <section class="hero" aria-labelledby="h1" id="consulta">
       <div class="wrap hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow">Abogados en Lugo · Desde 1973</p>
-          <h1 id="h1" class="display-hero"><span class="ln"><span>Despacho</span></span> <span class="ln"><span>de abogados</span></span> <span class="ln"><span><em>en Lugo</em><span class="dot">.</span></span></span></h1>
-          <p class="lead">Asesoramiento jurídico a empresas y particulares en Galicia y en toda España, de forma personal e individualizada.</p>
-          <ul class="hero-facts" role="list">
-            <li><strong>1973</strong> año de fundación</li>
-            <li><strong>6</strong> áreas de práctica</li>
-            <li><strong>5</strong> abogados</li>
-          </ul>
-          <a class="hero-phone" href="tel:{PHONE_TEL}">{ico('phone')}<span>{PHONE_HTML}</span></a>
+          <p class="eyebrow">Abogados en Lugo · Galicia y España</p>
+          <h1 id="h1" class="display-hero">Despacho de abogados en Lugo, <em>desde 1973</em>.</h1>
+          <p class="lead">Asesoramos a empresas y particulares de Galicia y de toda España, de forma personal e individualizada, con la experiencia de más de cinco décadas de ejercicio.</p>
+          <div class="actions">
+            <a class="btn btn-accent" href="#form-hero"><span>{CTA}</span><i>{ARROW}</i></a>
+            <a class="link" href="/despacho-abogados-lugo/">Conocer la firma {ARROW}</a>
+          </div>
         </div>
         <div class="hero-form card" id="consulta-hero">
-          <!--tess:tess-card-->
-          <p class="form-title">Primera valoración<br>sin compromiso</p>
-          <p class="form-sub">Déjenos sus datos y le llamamos.</p>
+          <p class="form-title">Primera valoración sin compromiso</p>
+          <p class="form-sub">Déjenos sus datos y un abogado del despacho le llamará.</p>
           {contact_form('form-hero', compact=True)}
         </div>
       </div>
-      <a class="hero-scroll" href="#h-galeria" aria-label="Seguir leyendo"><span></span></a>
+      <div class="wrap">{creds()}</div>
     </section>
 
 {gallery()}
 
     <section class="section firma" aria-labelledby="h-firma">
-      <div class="wrap firma-grid">
-        <div class="firma-copy">
-          <h2 id="h-firma" class="eyebrow">La firma</h2>
+      <div class="wrap split-grid">
+        {sec_head(1, 'La firma', 'Un equipo altamente cualificado al servicio de sus clientes.', 'h-firma')}
+        <div class="split-body">
           {manifesto('Fundada en 1973 por el letrado Antonio Cendán Corredoira, la firma ha crecido respondiendo a las demandas de sus clientes, incorporando abogados especializados en cada materia.')}
-        </div>
-        <div class="firma-side">
           <ul class="values" role="list">
             <li class="reveal">Perseguimos la más alta calidad en el servicio</li>
             <li class="reveal" style="--d:90ms">Especialización y experiencia</li>
@@ -702,45 +645,38 @@ def build_home():
       </div>
     </section>
 
-{stats_band()}
-
-    <section class="areas-sec dark" aria-labelledby="h-areas">
-      {areas_track()}
+    <section class="section section-paper" aria-labelledby="h-areas">
+      <div class="wrap">
+        {sec_head(2, 'Áreas de práctica', 'Seis áreas, un solo equipo.', 'h-areas', f'<a class="link" href="/areas-de-practica/">Todas las áreas {ARROW}</a>')}
+        {areas_rows()}
+      </div>
     </section>
 
     <section class="section method" aria-labelledby="h-metodo">
-      <div class="wrap method-grid">
-        <div class="method-head">
-          <h2 id="h-metodo" class="display-lg reveal">Cómo trabajamos.</h2>
-          <p class="reveal">Un compromiso sin fisuras con nuestros clientes, sin más límites que los que impone la ética profesional.</p>
-        </div>
-        {method_stack()}
+      <div class="wrap split-grid">
+        {sec_head(3, 'Cómo trabajamos', 'Un compromiso sin fisuras, sin más límites que la ética profesional.', 'h-metodo')}
+        <div class="split-body">{method_stack()}</div>
       </div>
     </section>
 
     <section class="section section-team" aria-labelledby="h-equipo">
       <div class="wrap">
-        <div class="head-row">
-          <h2 id="h-equipo" class="display-lg reveal">El equipo.</h2>
-          <a class="link reveal" href="/equipo-profesional/">Conocer al equipo {ARROW}</a>
-        </div>
+        {sec_head(4, 'Equipo profesional', 'Abogados colegiados en Lugo.', 'h-equipo', f'<a class="link" href="/equipo-profesional/">Conocer al equipo {ARROW}</a>')}
         {team_rail()}
       </div>
     </section>
 
     <section class="section section-paper" aria-labelledby="h-actualidad">
       <div class="wrap">
-        <div class="head-row">
-          <div><p class="eyebrow">Hoy en el mundo jurídico</p><h2 id="h-actualidad" class="display-lg reveal">Actualidad.</h2>{upd}</div>
-          <a class="link reveal" href="/actualidad-juridica/">Todas las noticias {ARROW}</a>
-        </div>
+        {sec_head(5, 'Actualidad jurídica', 'Lo más relevante del día en Galicia y España.', 'h-actualidad', f'<a class="link" href="/actualidad-juridica/">Todas las noticias {ARROW}</a>')}
+        {upd}
         <div class="home-news">{news_block}{guide_cards(GUIDES[:2])}</div>
       </div>
     </section>
 
     <section class="section" aria-labelledby="h-faq">
       <div class="wrap faq-grid">
-        <div><h2 id="h-faq" class="display-lg reveal">Preguntas frecuentes.</h2><a class="link reveal" href="/contacto/#preguntas">Más preguntas {ARROW}</a></div>
+        <div>{sec_head(0, 'Preguntas frecuentes', 'Lo que suelen preguntarnos.', 'h-faq')}<a class="link" href="/contacto/#preguntas">Más preguntas {ARROW}</a></div>
         <div class="faq">{faq_list(FAQ[:4])}</div>
       </div>
     </section>
@@ -748,7 +684,7 @@ def build_home():
 {finale()}'''
     faq_ld = {'@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': r}} for q, r in FAQ[:4]]}
     speak = {'@type': 'WebPage', 'url': DOMAIN + '/', 'name': 'Despacho de abogados en Lugo', 'inLanguage': 'es-ES',
-             'about': {'@id': DOMAIN + '/#despacho'}, 'speakable': {'@type': 'SpeakableSpecification', 'cssSelector': ['#h1', '.hero .lead', '.manifesto', '.stats']}}
+             'about': {'@id': DOMAIN + '/#despacho'}, 'speakable': {'@type': 'SpeakableSpecification', 'cssSelector': ['#h1', '.hero .lead', '.manifesto', '.creds']}}
     page('/', 'Despacho de abogados en Lugo · Galicia y España | Cendán & Amarelo Abogados',
          'Cendán & Amarelo, despacho de abogados en Lugo desde 1973. Derecho penal económico, mercantil, tributario, civil, administrativo y laboral para empresas y particulares de Galicia y toda España.',
          main, home=True, intro=intro, schema=[faq_ld, speak])
@@ -1117,7 +1053,7 @@ def build_contacto():
             <div class="reveal"><dt>{ico('clock')}Horario</dt><dd>Lunes a jueves, de 9:00 a 14:30 y de 16:00 a 19:30<br>Viernes, de 9:00 a 15:00</dd></div>
           </dl>
         </div>
-        <div class="contact-form reveal" id="consulta-final"><!--tess:tess-card--><p class="form-title">Formulario de contacto</p>{contact_form('form-contacto')}</div>
+        <div class="contact-form reveal" id="consulta-final"><p class="form-title">Formulario de contacto</p>{contact_form('form-contacto')}</div>
       </div>
     </section>
 
