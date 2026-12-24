@@ -133,6 +133,22 @@
     });
   }
 
+  /* Equipo: filtro por área */
+  var tChips = document.querySelectorAll('[data-team-filter]');
+  if (tChips.length) {
+    var cards = document.querySelectorAll('[data-team] .tcard');
+    tChips.forEach(function (c) {
+      c.addEventListener('click', function () {
+        var f = c.getAttribute('data-team-filter');
+        tChips.forEach(function (o) { o.setAttribute('aria-pressed', String(o === c)); });
+        cards.forEach(function (li) {
+          var ok = f === 'all' || (' ' + li.getAttribute('data-areas') + ' ').indexOf(' ' + f + ' ') > -1;
+          li.hidden = !ok; if (ok) li.classList.add('is-in');
+        });
+      });
+    });
+  }
+
   /* Formularios: validación en línea; envío a /api/contact y, si no está disponible, por correo */
   document.querySelectorAll('[data-form]').forEach(function (form) {
     var status = form.querySelector('.f-status');

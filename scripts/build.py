@@ -167,11 +167,13 @@ def gallery():
                       'Edificios de oficinas: asesoramiento a empresas'),
          'Empresas', 'Compañías de ámbito regional y nacional'),
     ]
+    (_, band_img, band_t, band_c), *rest = items
     figs = ''.join(f'''
           <figure class="gal-item {cls} reveal" style="--d:{n * 120}ms">{img}<figcaption><strong>{t}</strong>{c}</figcaption></figure>'''
-                   for n, (cls, img, t, c) in enumerate(items))
-    return f'''    <section class="section gallery" aria-labelledby="h-galeria">
-      <div class="wrap">
+                   for n, (cls, img, t, c) in enumerate(rest))
+    return f'''    <section class="gallery" aria-labelledby="h-galeria">
+      <div class="wrap"><figure class="gal-band">{band_img}<figcaption><strong>{band_t}</strong>{band_c}</figcaption></figure></div>
+      <div class="wrap gal-rest">
         <div class="head-row"><h2 id="h-galeria" class="display-lg reveal">El despacho.</h2><p class="gallery-lead reveal">Un despacho de Lugo que asesora a empresas y particulares de Galicia y de toda España.</p></div>
         <div class="gal-grid">{figs}
         </div>
@@ -440,14 +442,34 @@ def areas_rows(level='h3'):
 def tcard(i, s, n, r, level):
     areas = ', '.join(AREA_LABEL[x] for x in LAWYERS[s]['areas']) or 'Equipo jurídico'
     return f'''
-          <li class="tcard reveal" style="--d:{i * 80}ms"><a href="/equipo-profesional/{s}/" data-cursor="Ver perfil">
+          <li class="tcard reveal" style="--d:{i * 80}ms" data-areas="{' '.join(LAWYERS[s]['areas'])}"><a href="/equipo-profesional/{s}/" data-cursor="Ver perfil">
             {picture(s, f'{n}, {r.lower()} de Cendán &amp; Amarelo Abogados', 'tcard-ph')}
             <div class="tcard-body"><span class="tcard-role">{r}</span><{level}>{n}</{level}><span class="tcard-areas">{areas}</span></div>
           </a></li>'''
 
 
-def team_rail(level='h3'):
-    return '<ul class="team-grid" role="list">' + ''.join(tcard(i, s, n, r, level) for i, (s, n, r) in enumerate(TEAM)) + '\n        </ul>'
+def team_finder():
+    """Filtro del equipo por área, como el buscador de profesionales de los grandes despachos."""
+    used = [a for a in AREAS if any(a['id'] in LAWYERS[s]['areas'] for s, _, _ in TEAM)]
+    chips = ('<button type="button" class="chip" aria-pressed="true" data-team-filter="all">Todo el equipo</button>'
+             + ''.join(f'<button type="button" class="chip" aria-pressed="false" data-team-filter="{a["id"]}">{AREA_LABEL[a["id"]]}</button>' for a in used))
+    return f'<div class="team-finder"><p class="team-finder-label">Encuentre a su abogado</p><div class="chips" role="group" aria-label="Filtrar el equipo por área">{chips}</div></div>'
+
+
+def team_rail(level='h3', finder=True):
+    grid = '<ul class="team-grid" role="list" data-team>' + ''.join(tcard(i, s, n, r, level) for i, (s, n, r) in enumerate(TEAM)) + '\n        </ul>'
+    return (team_finder() if finder else '') + grid
+
+
+def careers():
+    """Trabaje con nosotros."""
+    return f'''    <section class="careers" aria-labelledby="h-talento">
+      <div class="wrap careers-in">
+        <div><p class="sec-label">Talento</p><h2 id="h-talento" class="display-md reveal">Trabaje con nosotros.</h2></div>
+        <p class="reveal">Buscamos abogados con vocación, rigor y compromiso con el cliente, que quieran crecer en un despacho con más de cincuenta años de ejercicio.</p>
+        <a class="btn btn-line" href="mailto:{EMAIL}?subject=Curr%C3%ADculum"><span>Enviar currículum</span><i>{ARROW}</i></a>
+      </div>
+    </section>'''
 
 
 def faq_list(items):
@@ -666,6 +688,8 @@ def build_home():
       </div>
     </section>
 
+{careers()}
+
     <section class="section section-paper" aria-labelledby="h-actualidad">
       <div class="wrap">
         {sec_head(5, 'Actualidad jurídica', 'Lo más relevante del día en Galicia y España.', 'h-actualidad', f'<a class="link" href="/actualidad-juridica/">Todas las noticias {ARROW}</a>')}
@@ -728,7 +752,7 @@ def build_firma():
 
     <section class="section section-paper section-team" aria-labelledby="h-equipo">
       <div class="wrap"><div class="head-row"><h2 id="h-equipo" class="display-lg reveal">El equipo.</h2><a class="link reveal" href="/equipo-profesional/">Ver el equipo {ARROW}</a></div>
-        {team_rail()}
+        {team_rail(finder=False)}
       </div>
     </section>
 
@@ -817,7 +841,7 @@ def build_equipo():
     main = f'''{page_hero('Equipo profesional', 'Conozca a nuestros expertos', 'Experimentados profesionales que han ido engrosando nuestro número de socios a medida que asumían responsabilidades y acreditaban sus méritos.', crumbs)}
 
     <section class="section">
-      <div class="wrap"><ul class="team-grid" role="list">{grid}</ul></div>
+      <div class="wrap">{team_finder()}<ul class="team-grid" role="list" data-team>{grid}</ul></div>
     </section>
 
     <section class="section section-paper" aria-labelledby="h-form">

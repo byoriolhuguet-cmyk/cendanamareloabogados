@@ -190,12 +190,28 @@ body.menu-open { overflow: hidden; }
 .office { display: block; overflow: hidden; background: var(--paper); aspect-ratio: 1200 / 769; }
 .office img { width: 100%; height: 100%; object-fit: cover; }
 
-/* Galería */
-.gallery { padding: clamp(4rem, 8vw, 6.5rem) 0 0; }
+/* Galería: la foto del despacho a todo el ancho y otras dos debajo */
+.gallery { padding: clamp(3rem, 6vw, 4.5rem) 0 0; }
+.gal-band { margin: 0; }
+.gal-band .office { aspect-ratio: 16 / 10; }
+.gal-band img { object-position: 50% 45%; }
+.gal-band figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem 1rem; padding-top: .85rem; padding-bottom: .85rem; border-bottom: 1px solid var(--line); color: var(--muted); font-size: .95rem; }
+.gal-band figcaption strong { font: 600 .7rem/1.7 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--ink); }
+.gal-rest { padding-top: clamp(3.5rem, 7vw, 5.5rem); }
 .gallery-lead { color: var(--muted); max-width: 30rem; font: 400 1.15rem/1.55 var(--serif); }
 .gal-grid { display: grid; gap: 2rem; }
 .gal-item { margin: 0; }
 .gal-item .office { aspect-ratio: 16 / 10; }
+/* Equipo: filtro por área */
+.team-finder { display: grid; gap: .5rem; margin: -1rem 0 2rem; }
+.team-finder-label { font: 600 .7rem/1.4 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+.team-finder .chips { margin: 0; }
+.tcard[hidden] { display: none; }
+/* Trabaje con nosotros */
+.careers { padding: clamp(3.5rem, 7vw, 5rem) 0; border-top: 1px solid var(--line); }
+.careers-in { display: grid; gap: 1.25rem; align-items: center; }
+.careers-in p:not(.sec-label) { color: var(--muted); max-width: 40rem; font: 400 1.2rem/1.55 var(--serif); }
+.careers-in .btn { justify-self: start; }
 .gal-item figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem 1rem; margin-top: .85rem; padding-top: .75rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .95rem; }
 .gal-item figcaption strong { font: 600 .7rem/1.7 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--ink); }
 
@@ -563,8 +579,7 @@ html.a11y-font .lead, html.a11y-font .statement, html.a11y-font .manifesto, html
   .footer-grid { grid-template-columns: repeat(2, 1fr); }
   .cta-float { right: 1.5rem; bottom: 1.5rem; }
   .gal-grid { grid-template-columns: 1fr 1fr; }
-  .gal-a { grid-column: 1 / -1; }
-  .gal-a .office { aspect-ratio: 21 / 9; }
+  .gal-band .office { aspect-ratio: 21 / 9; }
 }
 
 /* ---------- Escritorio (>= 1024px) ---------- */
@@ -620,9 +635,10 @@ html.a11y-font .lead, html.a11y-font .statement, html.a11y-font .manifesto, html
   .sec-head .link, .head-row .link { justify-self: end; }
   .split-grid { grid-template-columns: 5fr 7fr; gap: 6rem; align-items: start; }
   .split-grid .sec-head { position: sticky; top: calc(var(--header-h) + var(--topbar-h) + 2rem); grid-template-columns: 1fr; margin-bottom: 0; }
-  .gal-grid { grid-template-columns: 7fr 5fr; grid-template-rows: auto auto; gap: 2rem 3rem; }
-  .gal-a { grid-column: auto; grid-row: span 2; }
-  .gal-a .office { aspect-ratio: auto; height: calc(100% - 3.25rem); min-height: 28rem; }
+  .gal-grid { grid-template-columns: 1fr 1fr; gap: 3rem; }
+  .gal-band .office { aspect-ratio: 21 / 8; }
+  .careers-in { grid-template-columns: 4fr 6fr auto; gap: 4rem; }
+  .team-finder { grid-template-columns: auto 1fr; align-items: center; gap: 1.5rem; }
   .stats-grid { grid-template-columns: repeat(4, 1fr); }
   .stat { padding: 0 2rem; border-top: 0; border-left: 1px solid var(--line); }
   .stat:first-child { padding-left: 0; border-left: 0; }
