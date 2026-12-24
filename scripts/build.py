@@ -300,6 +300,7 @@ def footer():
     team = ''.join(f'<li><a href="/equipo-profesional/{s}/">{n}</a></li>' for s, n, _ in TEAM)
     return f'''  <footer class="site-footer">
     <div class="wrap">
+      <a class="footer-cta" href="/contacto/" data-cursor="Contactar"><span>¿Hablamos de <em>su caso</em>?</span><i>{ARROW}</i></a>
       <div class="footer-top">
         <a class="footer-brand" href="/">{logo_img()}</a>
         <p class="footer-claim">Despacho de abogados en Lugo desde 1973. Asesoramiento a empresas y particulares en Galicia y en toda España.</p>
@@ -640,6 +641,7 @@ def build_home():
             <a class="btn btn-accent" href="#form-hero"><span>{CTA}</span><i>{ARROW}</i></a>
             <a class="link" href="/despacho-abogados-lugo/">Conocer la firma {ARROW}</a>
           </div>
+          <p class="status" data-status><i></i><span>L a J 9:00–14:30 y 16:00–19:30 · V 9:00–15:00</span></p>
         </div>
         <div class="hero-form card" id="consulta-hero">
           <p class="form-title">Primera valoración sin compromiso</p>

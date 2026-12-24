@@ -133,6 +133,20 @@
     });
   }
 
+  /* Horario en directo (hora de Madrid) */
+  var st = document.querySelector('[data-status]');
+  if (st) {
+    try {
+      var parts = new Intl.DateTimeFormat('es-ES', { timeZone: 'Europe/Madrid', weekday: 'short', hour: '2-digit', minute: '2-digit', hour12: false }).formatToParts(new Date());
+      var get = function (t) { var x = parts.filter(function (p) { return p.type === t; })[0]; return x ? x.value : ''; };
+      var wd = get('weekday').toLowerCase().slice(0, 2), m = (+get('hour')) * 60 + (+get('minute'));
+      var days = { lu: 1, ma: 2, mi: 3, ju: 4, vi: 5 }, d = days[wd];
+      var open = d && (d < 5 ? (m >= 540 && m < 870) || (m >= 960 && m < 1170) : (m >= 540 && m < 900));
+      st.classList.toggle('is-open', !!open);
+      st.querySelector('span').innerHTML = open ? '<strong>Abierto ahora</strong> · 982 223 053' : '<strong>Fuera de horario</strong> · déjenos su consulta';
+    } catch (e) {}
+  }
+
   /* Equipo: filtro por área */
   var tChips = document.querySelectorAll('[data-team-filter]');
   if (tChips.length) {
