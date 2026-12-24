@@ -165,6 +165,7 @@ body.menu-open { overflow: hidden; }
 .status.is-open i { background: #2e8b57; box-shadow: 0 0 0 0 rgba(46, 139, 87, .5); }
 .status strong { color: var(--ink); font-weight: 600; }
 .hero-grid { display: grid; gap: 3rem; align-items: center; }
+.js .hero-copy > .status { animation-delay: .28s; }
 .hero h1 { max-width: 15ch; }
 .hero .lead { margin-top: 1.6rem; }
 .hero-form { position: relative; padding: 1.75rem 1.4rem 1.5rem; border: 1px solid var(--line); border-top: 2px solid var(--orange); background: rgba(255, 255, 255, .92); box-shadow: 0 40px 80px -50px rgba(21, 32, 46, .5); }
@@ -699,3 +700,69 @@ html.a11y-font .lead, html.a11y-font .statement, html.a11y-font .manifesto, html
 }
 @media (min-width: 1280px) { .nav-list { gap: 2rem; } }
 @media (min-width: 1440px) { .nav-phone { display: inline-flex; } }
+
+/* ===== Recursos modernos (contenidos y formales) ===== */
+/* Explorador de áreas */
+.ax-list { list-style: none; padding: 0; border-top: 1px solid var(--ink); }
+.ax-item { border-bottom: 1px solid var(--line-strong); }
+.ax-tab { position: relative; display: grid; grid-template-columns: 2.75rem 1fr auto; align-items: center; gap: .35rem 1rem; padding: 1.35rem 0; }
+.ax-n { font: 400 .9rem/1 var(--serif); color: var(--orange-text); font-variant-numeric: tabular-nums; }
+.ax-name { font: 400 clamp(1.3rem, 2.3vw, 1.75rem)/1.2 var(--serif); letter-spacing: -.025em; transition: color .3s, transform .45s var(--ease); }
+.ax-go { display: grid; place-items: center; width: 40px; height: 40px; border: 1px solid var(--line-strong); border-radius: 50%; transition: background-color .3s, border-color .3s, color .3s; }
+.ax-short { grid-column: 2 / -1; color: var(--muted); font-size: .98rem; }
+.ax-stage { display: none; }
+.ax-panel[hidden] { display: none !important; }
+@media (min-width: 1024px) {
+  .ax { display: grid; grid-template-columns: 5fr 6fr; gap: 4.5rem; align-items: start; }
+  .ax-short { display: none; }
+  .ax-tab { padding: 1.6rem 0; }
+  .ax-tab::after { content: ""; position: absolute; left: 0; bottom: -1px; height: 1px; width: 100%; background: var(--ink); transform: scaleX(0); transform-origin: left; transition: transform .6s var(--ease); }
+  .ax-item.is-on .ax-tab::after { transform: scaleX(1); }
+  .ax-item:not(.is-on) .ax-name { color: var(--muted); }
+  .ax-item.is-on .ax-name { transform: translateX(.5rem); }
+  .ax-item.is-on .ax-go { background: var(--ink); border-color: var(--ink); color: var(--white); }
+  .ax-stage { display: grid; position: sticky; top: calc(var(--header-h) + 2rem); min-height: 27rem; background: var(--white); border: 1px solid var(--line); border-top: 2px solid var(--orange); overflow: hidden; }
+  .ax-panel { grid-area: 1 / 1; position: relative; display: flex; flex-direction: column; gap: 1.1rem; padding: 2.75rem 3rem 3rem; }
+  .ax-panel.is-in { animation: ax-in .6s var(--ease) both; }
+  .ax-big { position: absolute; right: 1.5rem; top: -1.5rem; font: 200 11rem/1 var(--serif); letter-spacing: -.06em; color: transparent; -webkit-text-stroke: 1px var(--line-strong); pointer-events: none; }
+  .ax-pname { font: 300 clamp(2rem, 3vw, 2.6rem)/1.05 var(--serif); letter-spacing: -.035em; color: var(--ink); max-width: 14ch; position: relative; }
+  .ax-pshort { color: var(--muted); max-width: 30rem; font-size: 1.05rem; position: relative; }
+  .ax-keys { list-style: none; padding: 0; margin: .5rem 0 1rem; display: grid; gap: 0; border-top: 1px solid var(--line); position: relative; }
+  .ax-keys li { padding: .75rem 0; border-bottom: 1px solid var(--line); color: var(--text); display: flex; gap: .75rem; align-items: center; }
+  .ax-keys li::before { content: ""; width: .6rem; height: 1px; background: var(--orange); }
+  .ax-panel .btn { align-self: flex-start; margin-top: auto; }
+}
+@keyframes ax-in { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+
+/* Cinta de titulares */
+.ticker { display: flex; align-items: stretch; margin-top: 0; border-bottom: 1px solid var(--line); overflow: hidden; font-size: .92rem; }
+.ticker-label { flex: none; display: inline-flex; align-items: center; gap: .55rem; padding: .9rem 1.25rem .9rem 0; margin-right: 1.25rem; border-right: 1px solid var(--line); font: 600 .68rem/1 var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--ink); }
+.ticker-label i { width: 7px; height: 7px; border-radius: 50%; background: var(--orange); animation: pulse 2.4s infinite; }
+.ticker-view { flex: 1; min-width: 0; overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 4%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 4%, #000 92%, transparent); }
+.ticker-track { display: flex; width: max-content; }
+.ticker ul { list-style: none; display: flex; padding: 0; margin: 0; }
+.ticker li { display: inline-flex; align-items: center; gap: .7rem; padding: .9rem 2.5rem .9rem 0; white-space: nowrap; color: var(--text); }
+.ticker li a:hover { color: var(--orange-text); }
+.ticker .tag { font-size: .62rem; }
+@keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(232, 112, 42, .45); } 70% { box-shadow: 0 0 0 8px rgba(232, 112, 42, 0); } 100% { box-shadow: 0 0 0 0 rgba(232, 112, 42, 0); } }
+@keyframes marquee { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: no-preference) {
+  .ticker-track { animation: marquee 70s linear infinite; }
+  .ticker:hover .ticker-track, .ticker:focus-within .ticker-track { animation-play-state: paused; }
+}
+@media (prefers-reduced-motion: reduce) { .ticker-view { overflow-x: auto; } .ticker ul[aria-hidden] { display: none; } }
+
+/* Frase que se rellena al hacer scroll */
+.js .manifesto.fill [aria-hidden] span { color: #8b9099; transition: color .35s; }
+.js .manifesto.fill [aria-hidden] span.on { color: var(--ink); }
+
+/* La foto del despacho se abre al hacer scroll */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .gal-band .office { animation: band-open linear both; animation-timeline: view(); animation-range: entry 5% cover 42%; }
+    .gal-band img { animation: band-zoom linear both; animation-timeline: view(); animation-range: entry 0% exit 100%; }
+  }
+}
+@keyframes band-open { from { clip-path: inset(0 10% 0 10%); } to { clip-path: inset(0 0 0 0); } }
+@keyframes band-zoom { from { transform: scale(1.14); } to { transform: scale(1); } }
+.gal-band .office { overflow: hidden; }

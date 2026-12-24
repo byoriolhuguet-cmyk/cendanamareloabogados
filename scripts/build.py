@@ -218,7 +218,7 @@ def creds():
     """Credenciales del despacho en una fila sobria (los años se calculan solos desde 1973)."""
     items = [('1973', 'Año de fundación'), (f'+{datetime.now().year - 1973}', 'Años de ejercicio'), ('6', 'Áreas de práctica'),
              ('5', 'Abogados colegiados'), ('+500', 'Clientes de confianza')]
-    return '<dl class="creds">' + ''.join(f'<div class="reveal" style="--d:{k * 70}ms"><dt>{t}</dt><dd>{v}</dd></div>' for k, (v, t) in enumerate(items)) + '</dl>'
+    return '<dl class="creds">' + ''.join(f'<div class="reveal" style="--d:{k * 70}ms"><dt>{t}</dt><dd{' data-count="' + v.lstrip('+') + '"' + (' data-prefix="+"' if v.startswith('+') else '') if v != '1973' else ''}>{v}</dd></div>' for k, (v, t) in enumerate(items)) + '</dl>'
 
 
 def manifesto(text):
@@ -440,6 +440,45 @@ def areas_rows(level='h3'):
     return f'<ol class="arows" role="list">{rows}\n        </ol>'
 
 
+def areas_explorer(level='h3'):
+    """Explorador de áreas: lista a la izquierda y panel de detalle que cambia al pasar el ratón (en móvil, lista con resumen)."""
+    tabs, panels = '', ''
+    for i, a in enumerate(AREAS):
+        keys = ''.join(f'<li>{k}</li>' for k in KEYS[a['id']])
+        on = ' is-on' if i == 0 else ''
+        tabs += f'''
+            <li class="ax-item{on}"><a class="ax-tab" href="/{a["slug"]}/" data-ax="{i}">
+              <span class="ax-n">{i + 1:02d}</span><{level} class="ax-name">{a["name"]}</{level}><span class="ax-go">{ARROW}</span>
+              <span class="ax-short">{a["short"]}</span></a></li>'''
+        panels += f'''
+          <div class="ax-panel{on}" data-ax-p="{i}"{'' if i == 0 else ' hidden'}>
+            <p class="ax-big" aria-hidden="true">{i + 1:02d}</p>
+            <p class="ax-pname">{a["name"]}</p>
+            <p class="ax-pshort">{a["short"]}</p>
+            <ul class="ax-keys" role="list">{keys}</ul>
+            <a class="btn btn-accent" href="/{a["slug"]}/"><span>Ver {a["name"]}</span><i>{ARROW}</i></a>
+          </div>'''
+    return f'''<div class="ax">
+          <ol class="ax-list" role="list">{tabs}
+          </ol>
+          <div class="ax-stage">{panels}
+          </div>
+        </div>'''
+
+
+def ticker():
+    """Cinta con los titulares del día (se detiene al pasar el ratón; estática con «reducir movimiento»)."""
+    items = top_news(8, 72)
+    if not items:
+        return ''
+    li = ''.join(f'<li><span class="tag">{AREA_LABEL.get(i.get("area", "general"), "General")}</span><a href="{h(i["url"])}" rel="noopener nofollow" target="_blank">{h(i["title"])}</a></li>' for i in items)
+    dup = ''.join(f'<li><span class="tag">{AREA_LABEL.get(i.get("area", "general"), "General")}</span><span>{h(i["title"])}</span></li>' for i in items)
+    return f'''<div class="ticker" role="region" aria-label="Titulares jurídicos de hoy">
+        <a class="ticker-label" href="/actualidad-juridica/"><i></i>Actualidad</a>
+        <div class="ticker-view"><div class="ticker-track"><ul role="list">{li}</ul><ul role="list" aria-hidden="true">{dup}</ul></div></div>
+      </div>'''
+
+
 def tcard(i, s, n, r, level):
     areas = ', '.join(AREA_LABEL[x] for x in LAWYERS[s]['areas']) or 'Equipo jurídico'
     return f'''
@@ -650,6 +689,7 @@ def build_home():
         </div>
       </div>
       <div class="wrap">{creds()}</div>
+      <div class="wrap">{ticker()}</div>
     </section>
 
 {gallery()}
@@ -672,7 +712,7 @@ def build_home():
     <section class="section section-paper" aria-labelledby="h-areas">
       <div class="wrap">
         {sec_head(2, 'Áreas de práctica', 'Seis áreas, un solo equipo.', 'h-areas', f'<a class="link" href="/areas-de-practica/">Todas las áreas {ARROW}</a>')}
-        {areas_rows()}
+        {areas_explorer()}
       </div>
     </section>
 

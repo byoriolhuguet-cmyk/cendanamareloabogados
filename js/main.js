@@ -133,6 +133,39 @@
     });
   }
 
+  var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* Explorador de áreas */
+  var axTabs = document.querySelectorAll('[data-ax]');
+  if (axTabs.length) {
+    var setAx = function (i) {
+      axTabs.forEach(function (t) { t.parentNode.classList.toggle('is-on', t.getAttribute('data-ax') === i); });
+      document.querySelectorAll('[data-ax-p]').forEach(function (p) {
+        var on = p.getAttribute('data-ax-p') === i;
+        if (on && p.hidden) { p.hidden = false; p.classList.remove('is-in'); void p.offsetWidth; p.classList.add('is-in'); }
+        if (!on) { p.hidden = true; p.classList.remove('is-in'); }
+      });
+    };
+    axTabs.forEach(function (t) {
+      var go = function () { setAx(t.getAttribute('data-ax')); };
+      t.addEventListener('mouseenter', go); t.addEventListener('focus', go);
+    });
+  }
+
+  /* Frase de la firma que se rellena palabra a palabra */
+  var man = document.querySelector('.manifesto');
+  if (man && !still) {
+    var ws = man.querySelectorAll('[aria-hidden] span'); man.classList.add('fill');
+    var tick = false;
+    var paint = function () {
+      tick = false; var r = man.getBoundingClientRect(), vh = window.innerHeight;
+      var k = Math.max(0, Math.min(1, (vh * .82 - r.top) / (r.height + vh * .3))), n = Math.round(k * ws.length);
+      ws.forEach(function (w, i) { w.classList.toggle('on', i < n); });
+    };
+    window.addEventListener('scroll', function () { if (!tick) { tick = true; requestAnimationFrame(paint); } }, { passive: true });
+    paint();
+  }
+
   /* Horario en directo (hora de Madrid) */
   var st = document.querySelector('[data-status]');
   if (st) {
