@@ -232,30 +232,6 @@
     });
   });
 
-  /* Cursor minimalista: un punto que sigue al ratón y se abre en aro sobre enlaces (sólo ratón) */
-  if (finePointer && !reduce) {
-    var dot = document.createElement('div');
-    dot.className = 'cursor-dot';
-    dot.setAttribute('aria-hidden', 'true');
-    document.body.append(dot);
-    doc.classList.add('has-cursor');
-    var mx = 0, my = 0, pending = false;
-    document.addEventListener('pointermove', function (e) {
-      if (e.pointerType !== 'mouse') return;
-      mx = e.clientX; my = e.clientY;
-      doc.classList.add('cursor-on');
-      doc.classList.toggle('cursor-text', !!e.target.closest('input:not([type=checkbox]), textarea, select'));
-      doc.classList.toggle('cursor-link', !!e.target.closest('a, button, summary, label'));
-      var lab = e.target.closest('[data-cursor]');
-      if (lab) dot.setAttribute('data-label', lab.getAttribute('data-cursor'));
-      doc.classList.toggle('cursor-label', !!lab);
-      if (pending) return;
-      pending = true;
-      requestAnimationFrame(function () { dot.style.transform = 'translate3d(' + mx + 'px,' + my + 'px,0)'; pending = false; });
-    }, { passive: true });
-    doc.addEventListener('mouseleave', function () { doc.classList.remove('cursor-on'); });
-  }
-
   /* Animaciones continuas (relevo de fotos, brillo de teselas) sólo cuando la página ya ha cargado */
   if (!reduce) window.addEventListener('load', function () { setTimeout(function () { doc.classList.add('is-live'); }, 2500); });
 
@@ -277,15 +253,20 @@
     var load = function () { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } };
     var st = load();
     var apply = function () {
-      ['gray', 'contrast', 'invert', 'light', 'links', 'font'].forEach(function (k) {
+      ['gray', 'contrast', 'invert', 'light', 'links', 'font', 'spacing', 'lines', 'headings', 'focus', 'bigcursor', 'guide', 'still', 'noimg'].forEach(function (k) {
         doc.classList.toggle('a11y-' + k, !!st[k]);
         var b = a11y.querySelector('[data-a11y-opt="' + k + '"]');
         if (b) b.setAttribute('aria-pressed', String(!!st[k]));
       });
       doc.style.fontSize = st.size ? (100 + st.size * 12.5) + '%' : '';
+      var sz = a11y.querySelector('[data-a11y-size]'); if (sz) sz.textContent = (100 + (st.size || 0) * 12.5) + ' %';
+      guide.hidden = !st.guide;
       try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {}
     };
-    var setOpen = function (open) { aBtn.setAttribute('aria-expanded', String(open)); panel.hidden = !open; };
+    var guide = document.createElement('div'); guide.className = 'a11y-ruler'; guide.hidden = true; guide.setAttribute('aria-hidden', 'true'); document.body.append(guide);
+    document.addEventListener('pointermove', function (e) { if (!guide.hidden) guide.style.transform = 'translateY(' + (e.clientY - 18) + 'px)'; }, { passive: true });
+    var setOpen = function (open) { aBtn.setAttribute('aria-expanded', String(open)); panel.hidden = !open; if (open) { var f = panel.querySelector('button'); if (f) f.focus(); } };
+    panel.querySelector('[data-a11y-close]').addEventListener('click', function () { setOpen(false); aBtn.focus(); });
     aBtn.addEventListener('click', function () { setOpen(panel.hidden); });
     a11y.addEventListener('click', function (e) {
       var b = e.target.closest('button[data-a11y-opt], button[data-a11y-act]');

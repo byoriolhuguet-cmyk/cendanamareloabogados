@@ -345,20 +345,18 @@ def footer():
     <p class="footer-mark" aria-hidden="true"><span class="fm-name">Cendán<span class="amp">&amp;</span>Amarelo</span><span class="fm-sub">Abogados</span></p>
   </footer>
   <div class="a11y" data-a11y>
-    <button class="a11y-btn" type="button" aria-expanded="false" aria-controls="a11y-panel" aria-label="Herramientas de accesibilidad">{ico('ph_access')}</button>
-    <div class="a11y-panel" id="a11y-panel" role="group" aria-labelledby="a11y-title" hidden>
-      <p class="a11y-title" id="a11y-title">Herramientas de accesibilidad</p>
-      <ul role="list">
-        <li><button type="button" data-a11y-act="bigger">{ico('ph_zoom_in')}<span>Aumentar texto</span></button></li>
-        <li><button type="button" data-a11y-act="smaller">{ico('ph_zoom_out')}<span>Disminuir texto</span></button></li>
-        <li><button type="button" data-a11y-opt="gray" aria-pressed="false">{ico('ph_gray')}<span>Escala de grises</span></button></li>
-        <li><button type="button" data-a11y-opt="contrast" aria-pressed="false">{ico('ph_contrast')}<span>Alto contraste</span></button></li>
-        <li><button type="button" data-a11y-opt="invert" aria-pressed="false">{ico('ph_eye')}<span>Contraste negativo</span></button></li>
-        <li><button type="button" data-a11y-opt="light" aria-pressed="false">{ico('ph_bulb')}<span>Fondo claro</span></button></li>
-        <li><button type="button" data-a11y-opt="links" aria-pressed="false">{ico('ph_link')}<span>Subrayar enlaces</span></button></li>
-        <li><button type="button" data-a11y-opt="font" aria-pressed="false">{ico('ph_text')}<span>Fuente legible</span></button></li>
-        <li><button type="button" data-a11y-act="reset">{ico('ph_reset')}<span>Restablecer</span></button></li>
-      </ul>
+    <button class="a11y-btn" type="button" aria-expanded="false" aria-controls="a11y-panel">{ico('ph_access')}<span>Accesibilidad</span></button>
+    <div class="a11y-panel" id="a11y-panel" role="dialog" aria-labelledby="a11y-title" hidden>
+      <div class="a11y-head"><p class="a11y-title" id="a11y-title">Accesibilidad</p><button type="button" class="a11y-close" data-a11y-close aria-label="Cerrar">{ico('ph_x')}</button></div>
+      <p class="a11y-size">Tamaño del texto: <strong data-a11y-size>100 %</strong></p>
+      <p class="a11y-group">Texto</p>
+      <ul class="a11y-grid" role="list"><li><button type="button" data-a11y-act="bigger">{ico('ph_zoom_in')}<span>Aumentar texto</span></button></li><li><button type="button" data-a11y-act="smaller">{ico('ph_zoom_out')}<span>Reducir texto</span></button></li><li><button type="button" data-a11y-opt="spacing" aria-pressed="false">{ico('ph_spacing')}<span>Espaciado de letras</span></button></li><li><button type="button" data-a11y-opt="lines" aria-pressed="false">{ico('ph_rows')}<span>Interlineado</span></button></li><li><button type="button" data-a11y-opt="font" aria-pressed="false">{ico('ph_text')}<span>Fuente legible</span></button></li></ul>
+      <p class="a11y-group">Color</p>
+      <ul class="a11y-grid" role="list"><li><button type="button" data-a11y-opt="contrast" aria-pressed="false">{ico('ph_contrast')}<span>Alto contraste</span></button></li><li><button type="button" data-a11y-opt="invert" aria-pressed="false">{ico('ph_eye')}<span>Contraste negativo</span></button></li><li><button type="button" data-a11y-opt="gray" aria-pressed="false">{ico('ph_gray')}<span>Escala de grises</span></button></li><li><button type="button" data-a11y-opt="light" aria-pressed="false">{ico('ph_bulb')}<span>Fondo claro</span></button></li></ul>
+      <p class="a11y-group">Navegación</p>
+      <ul class="a11y-grid" role="list"><li><button type="button" data-a11y-opt="links" aria-pressed="false">{ico('ph_link')}<span>Subrayar enlaces</span></button></li><li><button type="button" data-a11y-opt="headings" aria-pressed="false">{ico('ph_highlight')}<span>Resaltar títulos</span></button></li><li><button type="button" data-a11y-opt="focus" aria-pressed="false">{ico('ph_keyboard')}<span>Resaltar foco</span></button></li><li><button type="button" data-a11y-opt="bigcursor" aria-pressed="false">{ico('ph_cursor')}<span>Cursor grande</span></button></li><li><button type="button" data-a11y-opt="guide" aria-pressed="false">{ico('ph_ruler')}<span>Guía de lectura</span></button></li><li><button type="button" data-a11y-opt="still" aria-pressed="false">{ico('ph_pause')}<span>Detener animaciones</span></button></li><li><button type="button" data-a11y-opt="noimg" aria-pressed="false">{ico('ph_noimg')}<span>Ocultar imágenes</span></button></li></ul>
+      <button type="button" class="a11y-reset" data-a11y-act="reset">{ico('ph_reset')}<span>Restablecer todo</span></button>
+      <p class="a11y-note">Sus preferencias se guardan en este navegador. <a href="/accesibilidad/">Declaración de accesibilidad</a></p>
     </div>
   </div>
   <a class="cta-float" href="#consulta-final" data-cta-float><i aria-hidden="true"></i><span>{CTA}</span></a>'''
@@ -590,7 +588,7 @@ def page(path, title, desc, main, active='', crumbs=None, schema=None, home=Fals
     ld = json.dumps({'@context': 'https://schema.org', '@graph': graph}, ensure_ascii=False, indent=1)
     intro_js = ("try{if(!sessionStorage.getItem('ca-intro')){d.classList.add('is-intro');sessionStorage.setItem('ca-intro','1')}}catch(e){}" if home else '')
     # preferencias de accesibilidad antes de pintar, para que no parpadee
-    a11y_js = ("try{var a=JSON.parse(localStorage.getItem('ca-a11y'))||{};['gray','contrast','invert','light','links','font'].forEach(function(k){if(a[k])d.classList.add('a11y-'+k)});"
+    a11y_js = ("try{var a=JSON.parse(localStorage.getItem('ca-a11y'))||{};['gray','contrast','invert','light','links','font','spacing','lines','headings','focus','bigcursor','still','noimg','guide'].forEach(function(k){if(a[k])d.classList.add('a11y-'+k)});"
                "if(a.size)d.style.fontSize=(100+a.size*12.5)+'%'}catch(e){}")
     html = f'''<!doctype html>
 <html lang="es">
