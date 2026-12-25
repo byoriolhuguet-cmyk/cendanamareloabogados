@@ -7,6 +7,198 @@
  "description": "Noticias jurídicas de Galicia y España seleccionadas cada mañana. Cada entrada enlaza a su fuente original.",
  "items": [
   {
+   "id": "https://www.economistjurist.es/premium/sala-2-0/demanda-de-reclamacion-de-cantidad-por-incumplimiento-contractual/",
+   "url": "https://www.economistjurist.es/premium/sala-2-0/demanda-de-reclamacion-de-cantidad-por-incumplimiento-contractual/",
+   "title": "Demanda de reclamación de cantidad por incumplimiento contractual",
+   "date_published": "2026-12-25T10:00:32Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.economistjurist.es/actualidad-juridica/varapalo-a-bruselas-el-tribunal-general-declara-que-la-comision-incumplio-su-deber-de-actualizar-el-calendario-de-una-iniciativa-ciudadana/",
+   "url": "https://www.economistjurist.es/actualidad-juridica/varapalo-a-bruselas-el-tribunal-general-declara-que-la-comision-incumplio-su-deber-de-actualizar-el-calendario-de-una-iniciativa-ciudadana/",
+   "title": "Varapalo a Bruselas: el Tribunal General declara que la Comisión incumplió su deber de actualizar el calendario de una iniciativa ciudadana",
+   "date_published": "2026-12-25T08:00:50Z",
+   "tags": [
+    "Tributario",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.economistjurist.es/actualidad-juridica/al-dia/entro-en-1977-y-se-marcho-tras-copiar-23-009-archivos-el-juez-le-obliga-a-devolver-los-dos-usb-sin-escucharle/",
+   "url": "https://www.economistjurist.es/actualidad-juridica/al-dia/entro-en-1977-y-se-marcho-tras-copiar-23-009-archivos-el-juez-le-obliga-a-devolver-los-dos-usb-sin-escucharle/",
+   "title": "Entró en 1977 y se marchó tras copiar 23.009 archivos: el juez le obliga a devolver los dos USB sin escucharle",
+   "date_published": "2026-12-25T08:00:43Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.economistjurist.es/articulos-juridicos-destacados/del-amparo-a-bassa-al-archivo-de-junqueras-romeva-y-turull-asi-se-cierran-los-recursos-del-proces-en-el-constitucional/",
+   "url": "https://www.economistjurist.es/articulos-juridicos-destacados/del-amparo-a-bassa-al-archivo-de-junqueras-romeva-y-turull-asi-se-cierran-los-recursos-del-proces-en-el-constitucional/",
+   "title": "Del amparo a Bassa al archivo de Junqueras, Romeva y Turull: así se cierran los recursos del procés en el Constitucional",
+   "date_published": "2026-12-25T08:00:38Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 7
+  },
+  {
+   "id": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/el-nuevo-asilo-europeo-a-prueba-el-viaje-de-una-militante-amenazada-de-quito-a-barajas-y-de-vuelta/",
+   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/el-nuevo-asilo-europeo-a-prueba-el-viaje-de-una-militante-amenazada-de-quito-a-barajas-y-de-vuelta/",
+   "title": "El nuevo asilo europeo, a prueba: el viaje de una militante amenazada de Quito a Barajas y de vuelta",
+   "date_published": "2026-12-25T08:00:12Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://confilegal.com/20261225-supremo-multa-man-compradores-cartel-camiones-mala-fe-procesal/",
+   "url": "https://confilegal.com/20261225-supremo-multa-man-compradores-cartel-camiones-mala-fe-procesal/",
+   "title": "Cártel de los camiones: El Supremo multa a MAN y a tres compradores con el 20 % de la indemnización por no intentar alcanzar un acuerdo",
+   "date_published": "2026-12-25T04:45:00Z",
+   "tags": [
+    "Civil",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261225-supremo-desahucio-precario-torero-mozo-espadas-usucapion/",
+   "url": "https://confilegal.com/20261225-supremo-desahucio-precario-torero-mozo-espadas-usucapion/",
+   "title": "El Supremo avala el desahucio del piso cedido al mozo de espadas de un torero pese a una sentencia favorable a sus hijos",
+   "date_published": "2026-12-25T04:44:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 5
+  },
+  {
+   "id": "https://confilegal.com/20261225-abogado-condenado-apropiacion-indebida-200000-euros-marbella/",
+   "url": "https://confilegal.com/20261225-abogado-condenado-apropiacion-indebida-200000-euros-marbella/",
+   "title": "Tres años de prisión para un abogado que se apropió de 200.000 euros destinados a salvar una vivienda",
+   "date_published": "2026-12-25T04:43:00Z",
+   "tags": [
+    "Penal",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261225-desheredar-hijo-falta-relacion-familiar-tribunal-supremo/",
+   "url": "https://confilegal.com/20261225-desheredar-hijo-falta-relacion-familiar-tribunal-supremo/",
+   "title": "¿Puede un padre desheredar a un hijo que lleva años sin visitarlo? Lo que dice el Tribunal Supremo",
+   "date_published": "2026-12-25T04:42:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 8
+  },
+  {
+   "id": "https://confilegal.com/20261225-ahorrar-dinero-para-los-hijos-sale-caro-hacienda-considera-cada-ingreso-como-una-donacion/",
+   "url": "https://confilegal.com/20261225-ahorrar-dinero-para-los-hijos-sale-caro-hacienda-considera-cada-ingreso-como-una-donacion/",
+   "title": "Ahorrar dinero para los hijos sale caro: Hacienda considera cada ingreso como una donación",
+   "date_published": "2026-12-25T04:41:00Z",
+   "tags": [
+    "Tributario",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 5
+  },
+  {
+   "id": "https://confilegal.com/20261225-entropia-empresarial-compliance-controles-internos/",
+   "url": "https://confilegal.com/20261225-entropia-empresarial-compliance-controles-internos/",
+   "title": "Opinión | El Compliance y la entropía empresarial",
+   "date_published": "2026-12-25T04:40:00Z",
+   "tags": [
+    "Penal",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261225-futuro-consejo-general-poder-judicial-villagomez/",
+   "url": "https://confilegal.com/20261225-futuro-consejo-general-poder-judicial-villagomez/",
+   "title": "Opinión | ¿Sigue teniendo sentido el Consejo General del Poder Judicial?",
+   "date_published": "2026-12-25T04:39:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261224-rey-felipe-vi-discurso-navidad-2026-unidad-mundial/",
+   "url": "https://confilegal.com/20261224-rey-felipe-vi-discurso-navidad-2026-unidad-mundial/",
+   "title": "El Rey apela a la unidad poniendo el ejemplo de la victoria de la Selección Española en el Mundial",
+   "date_published": "2026-12-24T20:29:08Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAzSjZpWEM3S05LUENKamxZYWpPQXZOVmo2NmlGUWNSNW5QdGNlbG92aXViOG1HdHprbEdLSEhBTDRxTFV6cVpPNkxxVnVzSXVuSzJXaGFlSlVRYVptN0dnSjN1T1pMZU1ZLTQwckdDRnZUNFctTl9vNG5XQQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAzSjZpWEM3S05LUENKamxZYWpPQXZOVmo2NmlGUWNSNW5QdGNlbG92aXViOG1HdHprbEdLSEhBTDRxTFV6cVpPNkxxVnVzSXVuSzJXaGFlSlVRYVptN0dnSjN1T1pMZU1ZLTQwckdDRnZUNFctTl9vNG5XQQ?oc=5",
+   "title": "Ryanair multa TSXG: el tribunal gallego confirma los 30.000 euros por impedir las elecciones sindicales en Lavacolla",
+   "date_published": "2026-12-24T19:28:18Z",
+   "tags": [
+    "General",
+    "galicia"
+   ],
+   "_fuente": "MONCLOA.COM",
+   "_importancia": 8
+  },
+  {
+   "id": "https://confilegal.com/20261224-andersen-ficha-rita-chertorivski-cultura-entretenimiento/",
+   "url": "https://confilegal.com/20261224-andersen-ficha-rita-chertorivski-cultura-entretenimiento/",
+   "title": "Andersen ficha a Rita Chertorivski para atraer a España producciones audiovisuales de Estados Unidos e Hispanoamérica",
+   "date_published": "2026-12-24T12:41:36Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": -2
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdXBjelR4WFNFWVNFQjN4clNoRjJUcHp5dkcxY3dmSmZPYUh2VGxPWVc3MjdtTEF2bWFob01LSldBOE5Gb19LSUdYQTdfc21Ib1pSc2RDaVVIdVhzQWFkRW82Zk91bk9IUDhuSjVaLXJtYWdqbkl3S2JRNS1XTUI2Rmd3VUdjVi0xODhXb3k4LWdWcDJCUjQ3cGZxaExzem9IajJQMDU0bUwyVlo1LTcxWHlDNNIBuAFBVV95cUxNcGpwaFlFYzNBcV8xWlR5akp5LUNpc0o3NTBkQ2JVN0lOa0dYYl8ycmRLSkxSX0tlMHhMNjNjVDItUmZPMjc0TUJoT2JYdVZRNnQzQjlmRVhUT0hHek10R2VuREd6WmVmZXNEeVB3T3luSm1Iajl0VU4xWGNSVk5aUm1PNW92V2tnVlVBeHFSWEh2dW9SbXc4eXg3M3ZTVnBadHJGLVp4dWx3cFNDUmpDT0dJY2kweFUy?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdXBjelR4WFNFWVNFQjN4clNoRjJUcHp5dkcxY3dmSmZPYUh2VGxPWVc3MjdtTEF2bWFob01LSldBOE5Gb19LSUdYQTdfc21Ib1pSc2RDaVVIdVhzQWFkRW82Zk91bk9IUDhuSjVaLXJtYWdqbkl3S2JRNS1XTUI2Rmd3VUdjVi0xODhXb3k4LWdWcDJCUjQ3cGZxaExzem9IajJQMDU0bUwyVlo1LTcxWHlDNNIBuAFBVV95cUxNcGpwaFlFYzNBcV8xWlR5akp5LUNpc0o3NTBkQ2JVN0lOa0dYYl8ycmRLSkxSX0tlMHhMNjNjVDItUmZPMjc0TUJoT2JYdVZRNnQzQjlmRVhUT0hHek10R2VuREd6WmVmZXNEeVB3T3luSm1Iajl0VU4xWGNSVk5aUm1PNW92V2tnVlVBeHFSWEh2dW9SbXc4eXg3M3ZTVnBadHJGLVp4dWx3cFNDUmpDT0dJY2kweFUy?oc=5",
+   "title": "Varapalo judicial a Ryanair en Santiago: el TSXG confirma una multa de 30.000 euros por impedir elecciones sindicales en su base de Lavacolla",
+   "date_published": "2026-12-24T11:11:24Z",
+   "tags": [
+    "General",
+    "galicia"
+   ],
+   "_fuente": "El Correo Gallego",
+   "_importancia": 8
+  },
+  {
    "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdXBjelR4WFNFWVNFQjN4clNoRjJUcHp5dkcxY3dmSmZPYUh2VGxPWVc3MjdtTEF2bWFob01LSldBOE5Gb19LSUdYQTdfc21Ib1pSc2RDaVVIdVhzQWFkRW82Zk91bk9IUDhuSjVaLXJtYWdqbkl3S2JRNS1XTUI2Rmd3VUdjVi0xODhXb3k4LWdWcDJCUjQ3cGZxaExzem9IajJQMDU0bUwyVlo1LTcxWHlDNNIBuAFBVV95cUxNcGpwaFlFYzNBcV8xWlR5akp5LUNpc0o3NTBkQ2JVN0lOa0dYYl8ycmRLSkxSX0tlMHhMNjNjVDItUmZPMjc0TUJoT2JYdVZRNnQzQjlmRVhUT0hHek10R2VuREd6WmVmZXNEeVB3T3luSm1Iajl0VU4xWGNSVk5aUm1PNW92V2tnVlVBeHFSWEh2dW9SbXc4eXg3M3ZTVnBadHJGLVp4dWx3cFNDUmpDT0dJY2kweFUy?oc=5",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdXBjelR4WFNFWVNFQjN4clNoRjJUcHp5dkcxY3dmSmZPYUh2VGxPWVc3MjdtTEF2bWFob01LSldBOE5Gb19LSUdYQTdfc21Ib1pSc2RDaVVIdVhzQWFkRW82Zk91bk9IUDhuSjVaLXJtYWdqbkl3S2JRNS1XTUI2Rmd3VUdjVi0xODhXb3k4LWdWcDJCUjQ3cGZxaExzem9IajJQMDU0bUwyVlo1LTcxWHlDNNIBuAFBVV95cUxNcGpwaFlFYzNBcV8xWlR5akp5LUNpc0o3NTBkQ2JVN0lOa0dYYl8ycmRLSkxSX0tlMHhMNjNjVDItUmZPMjc0TUJoT2JYdVZRNnQzQjlmRVhUT0hHek10R2VuREd6WmVmZXNEeVB3T3luSm1Iajl0VU4xWGNSVk5aUm1PNW92V2tnVlVBeHFSWEh2dW9SbXc4eXg3M3ZTVnBadHJGLVp4dWx3cFNDUmpDT0dJY2kweFUy?oc=5",
    "title": "Varapalo judicial a Ryanair en Santiago: el TSXG confirma una multa de 30.000 euros por impedir elecciones sindicales en 2022",
@@ -533,198 +725,6 @@
    ],
    "_fuente": "Lawyerpress",
    "_importancia": -3
-  },
-  {
-   "id": "https://www.lawyerpress.com/2026/12/23/le-vaciaron-la-cuenta-con-un-sms-y-una-llamada-del-banco-un-juzgado-obliga-a-bbva-a-devolverle-todo-el-dinero-de-una-estafa/",
-   "url": "https://www.lawyerpress.com/2026/12/23/le-vaciaron-la-cuenta-con-un-sms-y-una-llamada-del-banco-un-juzgado-obliga-a-bbva-a-devolverle-todo-el-dinero-de-una-estafa/",
-   "title": "Le vaciaron la cuenta con un SMS y una llamada «del banco»: un juzgado obliga a BBVA a devolverle todo el dinero de una estafa",
-   "date_published": "2026-12-23T09:38:59Z",
-   "tags": [
-    "Penal",
-    "españa"
-   ],
-   "_fuente": "Lawyerpress",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.lawyerpress.com/2026/12/23/eulalia-barros-nueva-presidenta-del-consell-de-ladvocacia-catalana/",
-   "url": "https://www.lawyerpress.com/2026/12/23/eulalia-barros-nueva-presidenta-del-consell-de-ladvocacia-catalana/",
-   "title": "Eulàlia Barros, nueva presidenta del Consell de l’Advocacia Catalana",
-   "date_published": "2026-12-23T09:35:46Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Lawyerpress",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.lawyerpress.com/2026/12/23/soriano-i-piqueras-lanza-un-programa-con-ia-y-honorarios-por-fases-para-victimas-de-estafa/",
-   "url": "https://www.lawyerpress.com/2026/12/23/soriano-i-piqueras-lanza-un-programa-con-ia-y-honorarios-por-fases-para-victimas-de-estafa/",
-   "title": "Soriano i Piqueras lanza un programa con IA y honorarios por fases para víctimas de estafa",
-   "date_published": "2026-12-23T09:30:22Z",
-   "tags": [
-    "Penal",
-    "españa"
-   ],
-   "_fuente": "Lawyerpress",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.lawyerpress.com/2026/12/23/ayuda-t-pymes-toma-una-participacion-mayoritaria-en-la-filial-contable-de-abast/",
-   "url": "https://www.lawyerpress.com/2026/12/23/ayuda-t-pymes-toma-una-participacion-mayoritaria-en-la-filial-contable-de-abast/",
-   "title": "Ayuda T Pymes toma una participación mayoritaria en la filial contable de Abast",
-   "date_published": "2026-12-23T09:24:06Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Lawyerpress",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.lawyerpress.com/2026/12/23/cristina-gonzalez-beilfuss-recibe-el-xviii-premio-puig-salellas-del-colegio-notarial-de-cataluna/",
-   "url": "https://www.lawyerpress.com/2026/12/23/cristina-gonzalez-beilfuss-recibe-el-xviii-premio-puig-salellas-del-colegio-notarial-de-cataluna/",
-   "title": "Cristina González Beilfuss recibe el XVIII Premio Puig Salellas del Colegio Notarial de Cataluña",
-   "date_published": "2026-12-23T09:17:32Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Lawyerpress",
-   "_importancia": -3
-  },
-  {
-   "id": "https://www.lawyerpress.com/2026/12/23/limites-a-las-medidas-cautelares-en-disputas-de-distribucion-no-cabe-restringir-una-actividad-empresarial-como-mecanismo-de-presion/",
-   "url": "https://www.lawyerpress.com/2026/12/23/limites-a-las-medidas-cautelares-en-disputas-de-distribucion-no-cabe-restringir-una-actividad-empresarial-como-mecanismo-de-presion/",
-   "title": "Límites a las medidas cautelares en disputas de distribución: no cabe restringir una actividad empresarial como mecanismo de presión",
-   "date_published": "2026-12-23T09:08:56Z",
-   "tags": [
-    "Mercantil",
-    "españa"
-   ],
-   "_fuente": "Lawyerpress",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.lawyerpress.com/2026/12/23/eduardo-simo-en-una-macrocausa-el-primer-trabajo-es-encontrar-a-tu-cliente-dentro-del-atestado/",
-   "url": "https://www.lawyerpress.com/2026/12/23/eduardo-simo-en-una-macrocausa-el-primer-trabajo-es-encontrar-a-tu-cliente-dentro-del-atestado/",
-   "title": "Eduardo Simó: «En una macrocausa, el primer trabajo es encontrar a tu cliente dentro del atestado»",
-   "date_published": "2026-12-23T09:02:49Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Lawyerpress",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.lawyerpress.com/2026/12/23/trasladar-la-residencia-a-espana-los-errores-juridicos-que-conviene-evitar-antes-de-la-mudanza/",
-   "url": "https://www.lawyerpress.com/2026/12/23/trasladar-la-residencia-a-espana-los-errores-juridicos-que-conviene-evitar-antes-de-la-mudanza/",
-   "title": "Trasladar la residencia a España: los errores jurídicos que conviene evitar antes de la mudanza",
-   "date_published": "2026-12-23T08:53:52Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Lawyerpress",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.economistjurist.es/actualidad-juridica/actualidad-de-los-despachos/perez-llorca-refuerza-su-estructura-en-iberoamerica-con-el-nombramiento-de-16-socios-y-la-designacion-de-10-nuevos-counsels/",
-   "url": "https://www.economistjurist.es/actualidad-juridica/actualidad-de-los-despachos/perez-llorca-refuerza-su-estructura-en-iberoamerica-con-el-nombramiento-de-16-socios-y-la-designacion-de-10-nuevos-counsels/",
-   "title": "Pérez-Llorca refuerza su estructura en Iberoamérica con el nombramiento de 16 socios y la designación de 10 nuevos ‘counsels’",
-   "date_published": "2026-12-23T06:00:43Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": -3
-  },
-  {
-   "id": "https://www.economistjurist.es/articulos-juridicos-destacados/una-posible-triquinuela-de-delcy-rodriguez-para-evitar-la-exceptio-veritatis-de-victor-de-aldama/",
-   "url": "https://www.economistjurist.es/articulos-juridicos-destacados/una-posible-triquinuela-de-delcy-rodriguez-para-evitar-la-exceptio-veritatis-de-victor-de-aldama/",
-   "title": "Una posible triquiñuela de Delcy Rodríguez para evitar la ‘exceptio veritatis’ de Víctor de Aldama",
-   "date_published": "2026-12-23T06:00:34Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/el-agente-puede-rellenar-tu-formulario-del-seguro-de-vida-pero-si-lo-firmas-respondes-tu/",
-   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/el-agente-puede-rellenar-tu-formulario-del-seguro-de-vida-pero-si-lo-firmas-respondes-tu/",
-   "title": "El agente puede rellenar tu formulario del seguro de vida, pero si lo firmas, respondes tú",
-   "date_published": "2026-12-23T06:00:17Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/procedente-el-despido-de-una-trabajadora-de-mercadona-por-bailar-bachata-mientras-estaba-de-baja-por-cervicalgia/",
-   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/procedente-el-despido-de-una-trabajadora-de-mercadona-por-bailar-bachata-mientras-estaba-de-baja-por-cervicalgia/",
-   "title": "Procedente el despido de una trabajadora de Mercadona por bailar bachata mientras estaba de baja por cervicalgia",
-   "date_published": "2026-12-23T06:00:14Z",
-   "tags": [
-    "Laboral",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": 4
-  },
-  {
-   "id": "https://confilegal.com/20261223-el-supremo-rechaza-el-desahucio-de-un-inquilino-de-renta-antigua-que-ingreso-en-una-residencia/",
-   "url": "https://confilegal.com/20261223-el-supremo-rechaza-el-desahucio-de-un-inquilino-de-renta-antigua-que-ingreso-en-una-residencia/",
-   "title": "El Supremo rechaza el desahucio de un inquilino de renta antigua que ingresó en una residencia",
-   "date_published": "2026-12-23T04:45:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://confilegal.com/20261223-carrefour-obligada-a-pagar-los-honorarios-de-un-perito-a-pesar-de-no-usar-su-informe-en-un-pleito/",
-   "url": "https://confilegal.com/20261223-carrefour-obligada-a-pagar-los-honorarios-de-un-perito-a-pesar-de-no-usar-su-informe-en-un-pleito/",
-   "title": "Carrefour, obligada a pagar los honorarios de un perito a pesar de no usar su informe en un pleito",
-   "date_published": "2026-12-23T04:44:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://confilegal.com/20261223-dla-piper-reordenacion-deuda-gonzalez-byass-123-millones/",
-   "url": "https://confilegal.com/20261223-dla-piper-reordenacion-deuda-gonzalez-byass-123-millones/",
-   "title": "DLA Piper asesora a Santander, BBVA y CaixaBank en la reordenación de 123 millones de deuda de González Byass",
-   "date_published": "2026-12-23T04:43:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://confilegal.com/20261223-cristina-gonzalez-beilfuss-premio-puig-salellas-2026/",
-   "url": "https://confilegal.com/20261223-cristina-gonzalez-beilfuss-premio-puig-salellas-2026/",
-   "title": "La catedrática Cristina González Beilfuss, distinguida con el máximo galardón del notariado catalán",
-   "date_published": "2026-12-23T04:42:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
   }
  ]
 }
