@@ -1,6 +1,258 @@
 {
- "updated": "2026-12-30T12:55:40Z",
+ "updated": "2026-12-31T13:14:05Z",
  "items": [
+  {
+   "title": "Un próspero año 2027 y muchas noticias buenas",
+   "url": "https://www.lawyerpress.com/2026/12/31/un-prospero-ano-2027-y-muchas-noticias-buenas/",
+   "source": "Lawyerpress",
+   "date": "2026-12-31T13:06:19Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 1
+  },
+  {
+   "title": "Adamuz: ADIF solicita autorización judicial para reparar raíles, traviesas y seis fibras ópticas dañadas",
+   "url": "https://confilegal.com/20261231-adamuz-adif-solicita-autorizacion-judicial-para-reparar-railes-traviesas-y-seis-fibras-opticas-danadas/",
+   "source": "Confilegal",
+   "date": "2026-12-31T11:40:16Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 2
+  },
+  {
+   "title": "Opinión | El año termina, la espera, no",
+   "url": "https://confilegal.com/20261231-justicia-2027-independencia-agilidad-derechos-ciudadanos/",
+   "source": "Confilegal",
+   "date": "2026-12-31T09:41:38Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 2
+  },
+  {
+   "title": "Recurso de reposición contra decreto o providencia",
+   "url": "https://www.economistjurist.es/premium/sala-2-0/recurso-de-reposicion-contra-decreto-o-providencia/",
+   "source": "Economist & Jurist",
+   "date": "2026-12-31T09:00:39Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 1
+  },
+  {
+   "title": "Los peligros legales de hacer regalos",
+   "url": "https://www.economistjurist.es/articulos-juridicos-destacados/los-peligros-legales-de-hacer-regalos/",
+   "source": "Economist & Jurist",
+   "date": "2026-12-31T08:00:37Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 1
+  },
+  {
+   "title": "Acudir a una conciliación innecesaria puede hacer perder el plazo para impugnar un despido",
+   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/acudir-a-una-conciliacion-innecesaria-puede-hacer-perder-el-plazo-para-impugnar-un-despido/",
+   "source": "Economist & Jurist",
+   "date": "2026-12-31T08:00:19Z",
+   "area": "laboral",
+   "scope": "españa",
+   "score": 4
+  },
+  {
+   "title": "Eduardo Rodríguez de Brujón y Fernández, socio director en Quercus&Superbia Jurídico: «Nadie puede ejercitar una acción que no sabe que tiene»",
+   "url": "https://www.economistjurist.es/tribunal-supremo/eduardo-rodriguez-de-brujon-y-fernandez-socio-director-en-quercussuperbia-juridico-nadie-puede-ejercitar-una-accion-que-no-sabe-que-tiene/",
+   "source": "Economist & Jurist",
+   "date": "2026-12-31T08:00:09Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 1
+  },
+  {
+   "title": "Los expertos tecnológicos empiezan a apostar por la inteligencia artificial china mientras la abogacía española sigue mirando a Estados Unidos",
+   "url": "https://www.economistjurist.es/articulos-juridicos-destacados/los-expertos-tecnologicos-empiezan-a-apostar-por-la-inteligencia-artificial-china-mientras-la-abogacia-espanola-sigue-mirando-a-estados-unidos/",
+   "source": "Economist & Jurist",
+   "date": "2026-12-31T08:00:06Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 3
+  },
+  {
+   "title": "El turno de oficio como salida para el abogado que empieza",
+   "url": "https://www.economistjurist.es/tribuna-joven-jurista/el-turno-de-oficio-como-salida-para-el-abogado-que-empieza/",
+   "source": "Economist & Jurist",
+   "date": "2026-12-31T04:00:51Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 1
+  },
+  {
+   "title": "Cliente extranjero: atenderlo bien empieza por saber explicar",
+   "url": "https://www.economistjurist.es/tribuna-joven-jurista/cliente-extranjero-atenderlo-bien-empieza-por-saber-explicar/",
+   "source": "Economist & Jurist",
+   "date": "2026-12-31T04:00:45Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 1
+  },
+  {
+   "title": "Laboralista o penalista: qué ofrece hoy cada especialidad a quien empieza",
+   "url": "https://www.economistjurist.es/tribuna-joven-jurista/laboralista-o-penalista-que-ofrece-hoy-cada-especialidad-a-quien-empieza/",
+   "source": "Economist & Jurist",
+   "date": "2026-12-31T04:00:17Z",
+   "area": "penal",
+   "scope": "españa",
+   "score": 1
+  },
+  {
+   "title": "Impuesto sobre Sucesiones: el TEAC admite la inscripción de uniones de hecho en otro registro oficial",
+   "url": "https://www.iberley.es/noticias/impuesto-sucesiones-teac-admite-inscripcion-uniones-hecho-otro-registro-oficial-37395",
+   "source": "Iberley",
+   "date": "2026-12-31T00:00:00Z",
+   "area": "tributario",
+   "scope": "españa",
+   "score": 2
+  },
+  {
+   "title": "Deducción por eficiencia energética: la DGT señala que el certificado fija el ejercicio",
+   "url": "https://www.iberley.es/noticias/deduccion-eficiencia-energetica-dgt-senala-que-certificado-fija-ejercicio-37411",
+   "source": "Iberley",
+   "date": "2026-12-31T00:00:00Z",
+   "area": "tributario",
+   "scope": "españa",
+   "score": 2
+  },
+  {
+   "title": "AEPD: ¿Quién responde por los datos en un seguro contratado con un DNI ajeno?",
+   "url": "https://www.iberley.es/noticias/aepd-quien-responde-los-datos-un-seguro-contratado-un-dni-ajeno-37437",
+   "source": "Iberley",
+   "date": "2026-12-31T00:00:00Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 2
+  },
+  {
+   "title": "Homicidio agravado: el Supremo distingue duda y error sobre la edad",
+   "url": "https://www.iberley.es/noticias/homicidio-agravado-supremo-distingue-duda-error-edad-37453",
+   "source": "Iberley",
+   "date": "2026-12-31T00:00:00Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 2
+  },
+  {
+   "title": "BND 17/2026 con los cambios de cotización desde el 1 de enero de 2027",
+   "url": "https://www.iberley.es/noticias/bnd-17-2026-los-cambios-cotizacion-1-enero-2027-37451",
+   "source": "Iberley",
+   "date": "2026-12-31T00:00:00Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 2
+  },
+  {
+   "title": "Accesibilidad cognitiva: obligaciones desde enero de 2027",
+   "url": "https://www.iberley.es/noticias/accesibilidad-cognitiva-obligaciones-enero-2027-37446",
+   "source": "Iberley",
+   "date": "2026-12-31T00:00:00Z",
+   "area": "tributario",
+   "scope": "españa",
+   "score": 2
+  },
+  {
+   "title": "Alegar «miedo» de tu ex con orden de alejamiento no justifica meter a un tercero en la vivienda familiar tras un divorcio",
+   "url": "https://confilegal.com/20261231-alegar-miedo-de-tu-ex-con-orden-de-alejamiento-no-justifica-meter-a-un-tercero-en-la-vivienda-familiar-tras-un-divorcio/",
+   "source": "Confilegal",
+   "date": "2026-12-30T23:36:00Z",
+   "area": "civil",
+   "scope": "españa",
+   "score": 2
+  },
+  {
+   "title": "Segundo ciberataque a Hacienda: los técnicos reclaman cortafuegos y alertan de posibles fraudes fiscales",
+   "url": "https://confilegal.com/20261231-segundo-ciberataque-a-hacienda-los-tecnicos-reclaman-cortafuegos-y-alertan-de-posibles-fraudes-fiscales/",
+   "source": "Confilegal",
+   "date": "2026-12-30T23:35:00Z",
+   "area": "penal",
+   "scope": "españa",
+   "score": 5
+  },
+  {
+   "title": "Opinión | Suecia lleva el Derecho penal al límite: pérdida de la ciudadanía y cárcel para menores desde los 14 años",
+   "url": "https://confilegal.com/20261231-suecia-reformas-penales-retirada-ciudadania-menores/",
+   "source": "Confilegal",
+   "date": "2026-12-30T23:30:00Z",
+   "area": "penal",
+   "scope": "españa",
+   "score": 2
+  },
+  {
+   "title": "Opinión | El valor del conocimiento y de la experiencia",
+   "url": "https://confilegal.com/20261231-edadismo-institucional-jubilacion-forzosa-espana/",
+   "source": "Confilegal",
+   "date": "2026-12-30T23:30:00Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 2
+  },
+  {
+   "title": "Opinión | El Consejo Fiscal: un contrapeso por recuperar",
+   "url": "https://confilegal.com/20261231-consejo-fiscal-contrapeso-independencia-ministerio-fiscal/",
+   "source": "Confilegal",
+   "date": "2026-12-30T23:17:00Z",
+   "area": "tributario",
+   "scope": "españa",
+   "score": 2
+  },
+  {
+   "title": "Opinión | En precario",
+   "url": "https://confilegal.com/20261231-precario-geopolitico-alianzas-internacionales-2027/",
+   "source": "Confilegal",
+   "date": "2026-12-30T23:15:00Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 2
+  },
+  {
+   "title": "Ábalos, Fernández Díaz, Zapatero, Puigdemont: el año en que todo pasó por los tribunales",
+   "url": "https://confilegal.com/20261231-balance-judicial-espana-2026-principales-hitos/",
+   "source": "Confilegal",
+   "date": "2026-12-30T23:15:00Z",
+   "area": "general",
+   "scope": "españa",
+   "score": 2
+  },
+  {
+   "title": "El TSXG rechaza la reclamación de 1,6 millones de euros por los terrenos del campo de fútbol de A Graña",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZ0V5eE55MHNyMlpSeGNIb0NhaGhnY2hwSklCb01SWlR2SnV6UklXeGVfYVZyRGJaVTBIcVRLVlNMQkRid2t2TWx6dmtfamNMWUFiTUhfa3FaVkNWWmRuLXB1b2JxekFKcXBhRkZnX21FUXNkQ1NoY2JSTGZhX2NpaHpTMURiQQ?oc=5",
+   "source": "La Carriola de Marín",
+   "date": "2026-12-30T23:02:00Z",
+   "area": "general",
+   "scope": "galicia",
+   "score": 8
+  },
+  {
+   "title": "Baltasar Garzón acusa al Supremo de incumplir el dictamen de la ONU al rechazar la revisión de su condena",
+   "url": "https://confilegal.com/20261230-baltasar-garzon-acusa-al-supremo-de-incumplir-el-dictamen-de-la-onu-al-rechazar-la-revision-de-su-condena/",
+   "source": "Confilegal",
+   "date": "2026-12-30T15:27:10Z",
+   "area": "penal",
+   "scope": "españa",
+   "score": 2
+  },
+  {
+   "title": "Demostraron que las obras agrietaron tres pisos, pero se quedaron sin indemnización al no acreditar el coste de la reparación",
+   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/demostraron-que-las-obras-agrietaron-tres-pisos-pero-se-quedaron-sin-indemnizacion-al-no-acreditar-el-coste-de-la-reparacion/",
+   "source": "Economist & Jurist",
+   "date": "2026-12-30T13:00:44Z",
+   "area": "civil",
+   "scope": "españa",
+   "score": 1
+  },
+  {
+   "title": "El TSJ de Cataluña confirma una multa de 37.500 euros a Endesa por anunciar tarifas de luz sin impuestos",
+   "url": "https://www.economistjurist.es/actualidad-juridica/el-tsj-de-cataluna-confirma-una-multa-de-37-500-euros-a-endesa-por-anunciar-tarifas-de-luz-sin-impuestos/",
+   "source": "Economist & Jurist",
+   "date": "2026-12-30T13:00:22Z",
+   "area": "tributario",
+   "scope": "españa",
+   "score": 1
+  },
   {
    "title": "Las primeras 72 horas de un detenido en una causa de la Audiencia Nacional",
    "url": "https://www.lawyerpress.com/2026/12/30/las-primeras-72-horas-de-un-detenido-en-una-causa-de-la-audiencia-nacional/",
@@ -1098,258 +1350,6 @@
    "area": "civil",
    "scope": "españa",
    "score": 2
-  },
-  {
-   "title": "El TSXG anula definitivamente el estudio de detalle que promovía 16 adosados en Cimadevila (Cangas)",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQT19JVGlhT3ZQUGZyc1lNc0p0LTJEY05qdEJSMmxkWlZ6b25ldEpVSC1iTks1Y05xUmJfU0pDYVFMNGxsdHBRWlVKaFl5c0hfaTRLZVluQVQxWnNHemo3dDV6bERvTDhSMU54aWF4UnJMUzRaUDgzdnR5M0w2V2VGeDkxanlLVzF6VTVHcE92N1JUTXFrakxiVlBSSFl2VDdQYnkxZkxNSdIBrAFBVV95cUxOTEFaYUpoZVRJc0xmQk5pZ0lDZEswdEFHN1FpOGJRLWFXVlhqS2NNX0pvLUNoMTlLSk5VSWRxTWVid3g0MExuZUk4TzNsVHpyMTRHLTBTeHN2Y19FS3BtTjJSLVMteHk3NXNYa0wyaTZOVk9qVXZzaWc5UEp1c2lwVmdXT1pDQTRpOU9YY2Y3ek9MbVBHMGZSNzJ4dzRhNDllenp6ODNuOXk5QjZw?oc=5",
-   "source": "Faro de Vigo",
-   "date": "2026-12-26T20:00:54Z",
-   "area": "tributario",
-   "scope": "galicia",
-   "score": 8
-  },
-  {
-   "title": "El TSXG rechaza el recurso de la empresa del campo de fútbol de Bueu, que reclamaba al Concello más de 1,5 millones de euros",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNF93Wjc1QTFqSTdnRnRrS1piYVowcWpFZkZIcWlLMno3NHd6a1ZEVmZ2aWhiaXBWV3ZzdHN0VVpEWk1uVmhOYTNVN1BhcFZCUzY2cWVHeU50X3NjU1JxdHdrVWJoblM2ZXVGeGNBbUlqTXpNUVJMNTdYYnJSdE1mcXJseVVjUlRldzA3WTJ4ZGdMYlB4MGlVeEhfSy1nTTdzWmfSAacBQVVfeXFMTUNMSHFYZU96ZGhKTnVrWWpvU3hsVnpBVkwyeEZyZFZnRVVIVGd4M2NhaUR4T18xTUhIWmlYcUk2SE5Jd1drYU5LSlpBWl9aeVdORjl6Rmo5aGswTXRUZmh0b2ZvTXFIUDRIV0plMElKTzZrYmRUMkRRSWpIQ3YzRnJCeEFseHFxUVlHR3I3TmhYamtxNFdEWXJzcTEtVmQ1RlNsYnJId1U?oc=5",
-   "source": "Faro de Vigo",
-   "date": "2026-12-26T18:30:22Z",
-   "area": "mercantil",
-   "scope": "galicia",
-   "score": 8
-  },
-  {
-   "title": "Jonatan Valle, exfutbolista del Lugo y del Bergantiños, será juzgado por tráfico de drogas en febrero",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQaWc3NmVBZm1OM1oyMExQcDBNQjIwbldaX25HMEpiN2haUmFFUDBCYlBVYi14elp6Z2pXTTE0VlU5X3Z2X2VhX2N0LVM2SEVvSVluMkRiU3prbTV2ZTByNHFDOHBNenVKRzhjUXVxeVBQTG41ekZPLWx1NXlzeTVPczEzb0k0a3g2THBrVU9XeGwwSXpPT2ZxLXktRTMydmRpaGNheTBwOG55ZVJfRDNWZ1ZKUXc1M2loRmtUeVZfcXJtektGLVVJSkpLYUVpbFlTTjlaYl9RLUFsU0ZqbnZNQjdMTEQzYzh6Zk5fUS0xcng1Wnl3U0HSAZICQVVfeXFMUGFDTFVobTZPbkFjUXVUXzhudTUwWnIwTUFTSlpwVmh5V29qYjNOUXlSalFpTGwyajhiS19sNWczcS1kWlBKRHAtOUpUeXQ1S0tqcUw5NnAtZ0dRRDRGTzJVS29hSmQteHZsdzlLcHFlX2RMYnBzMlVlRmZmNnB0Q3dTTmg5cVVPUXZ0RjhNaUo5YVNmWHpaa1pETDg3X3hwNUNmOEc1c25maUhGRUR6NzBSRWNMYmxDOFFoYW1MYVdLZHlvNkwwWGtSMVB3aDRJTWlKZ1JMV2J6UF9GMHI3Unh2SVNIWVpqZ0Q3WTdGcVJoNk5aQjRCNWRCTDFrTGJ1V1JZMVBYcEpyTUZPZnd4S3hrQQ?oc=5",
-   "source": "La Voz de Galicia",
-   "date": "2026-12-26T16:19:09Z",
-   "area": "general",
-   "scope": "galicia",
-   "score": 8
-  },
-  {
-   "title": "Cataluña subirá un 8,5 % todos los módulos del turno de oficio en 2027",
-   "url": "https://www.lawyerpress.com/2026/12/26/cataluna-subira-un-85-todos-los-modulos-del-turno-de-oficio-en-2027/",
-   "source": "Lawyerpress",
-   "date": "2026-12-26T11:20:32Z",
-   "area": "general",
-   "scope": "españa",
-   "score": 1
-  },
-  {
-   "title": "Gaona prevé superar los 5,7 millones de euros de ingresos en 2026",
-   "url": "https://www.lawyerpress.com/2026/12/26/gaona-preve-superar-los-57-millones-de-euros-de-ingresos-en-2026/",
-   "source": "Lawyerpress",
-   "date": "2026-12-26T11:16:08Z",
-   "area": "general",
-   "scope": "españa",
-   "score": 1
-  },
-  {
-   "title": "El ICAM cierra 2026 con mejoras en el turno de oficio y reclama refuerzos para los juzgados de lo Social",
-   "url": "https://www.lawyerpress.com/2026/12/26/el-icam-cierra-2026-con-mejoras-en-el-turno-de-oficio-y-reclama-refuerzos-para-los-juzgados-de-lo-social/",
-   "source": "Lawyerpress",
-   "date": "2026-12-26T11:12:09Z",
-   "area": "general",
-   "scope": "españa",
-   "score": 1
-  },
-  {
-   "title": "Jones Day nombra socia a Marta de Cara en Madrid en una promoción mundial de 43 abogados",
-   "url": "https://www.lawyerpress.com/2026/12/26/jones-day-nombra-socia-a-marta-de-cara-en-madrid-en-una-promocion-mundial-de-43-abogados/",
-   "source": "Lawyerpress",
-   "date": "2026-12-26T11:06:27Z",
-   "area": "general",
-   "scope": "españa",
-   "score": -3
-  },
-  {
-   "title": "El Notariado valenciano y la Generalitat renuevan el convenio para inscribir las voluntades anticipadas por vía telemática",
-   "url": "https://www.lawyerpress.com/2026/12/26/el-notariado-valenciano-y-la-generalitat-renuevan-el-convenio-para-inscribir-las-voluntades-anticipadas-por-via-telematica/",
-   "source": "Lawyerpress",
-   "date": "2026-12-26T10:56:21Z",
-   "area": "laboral",
-   "scope": "españa",
-   "score": 1
-  },
-  {
-   "title": "El Supremo avala contar como días en España las estancias esporádicas en el extranjero para determinar la residencia fiscal",
-   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/el-supremo-avala-contar-como-dias-en-espana-las-estancias-esporadicas-en-el-extranjero-para-determinar-la-residencia-fiscal/",
-   "source": "Economist & Jurist",
-   "date": "2026-12-26T08:00:48Z",
-   "area": "tributario",
-   "scope": "españa",
-   "score": 1
-  },
-  {
-   "title": "El peligro de tener animales",
-   "url": "https://www.economistjurist.es/actualidad-juridica/el-peligro-de-tener-animales/",
-   "source": "Economist & Jurist",
-   "date": "2026-12-26T08:00:17Z",
-   "area": "general",
-   "scope": "españa",
-   "score": 1
-  },
-  {
-   "title": "«Booking ha limitado la libertad de los hoteles para fijar precios y distribuir sus ventas», sostienen Juan Álvarez y María Varela, de Eskariam",
-   "url": "https://www.economistjurist.es/articulos-juridicos-destacados/derecho-comunitario/booking-ha-limitado-la-libertad-de-los-hoteles-para-fijar-precios-y-distribuir-sus-ventas-sostienen-juan-alvarez-y-maria-varela-de-eskariam/",
-   "source": "Economist & Jurist",
-   "date": "2026-12-26T08:00:12Z",
-   "area": "general",
-   "scope": "españa",
-   "score": 1
-  },
-  {
-   "title": "Todos tenemos derecho a pedir información pública: la Administración no puede rechazar la solicitud sin justificarlo",
-   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/todos-tenemos-derecho-a-pedir-informacion-publica-la-administracion-no-puede-rechazar-la-solicitud-sin-justificarlo/",
-   "source": "Economist & Jurist",
-   "date": "2026-12-26T08:00:02Z",
-   "area": "general",
-   "scope": "españa",
-   "score": 1
-  },
-  {
-   "title": "Campofrío, obligado por el Supremo a cumplir con los 5 días de permiso por hospitalización de un familiar",
-   "url": "https://confilegal.com/20261226-el-supremo-obliga-a-campofrio-a-cumplir-con-los-5-dias-de-permiso-por-hospitalizacion-de-un-familiar/",
-   "source": "Confilegal",
-   "date": "2026-12-26T04:45:00Z",
-   "area": "civil",
-   "scope": "españa",
-   "score": 2
-  },
-  {
-   "title": "La defensa de Fergie Chambers impugna en Irlanda el registro de su casa de Dublín a petición de EE.UU.",
-   "url": "https://confilegal.com/20261226-fergie-chambers-impugna-registro-casa-dublin/",
-   "source": "Confilegal",
-   "date": "2026-12-26T04:44:00Z",
-   "area": "general",
-   "scope": "españa",
-   "score": 2
-  },
-  {
-   "title": "La presidenta del Supremo de Arkansas, suspendida tras un escándalo de manipulación de exámenes de acceso a la abogacía que salpica a su hijo",
-   "url": "https://confilegal.com/20261226-presidenta-supremo-arkansas-suspendida-manipulacion-examenes-abogacia/",
-   "source": "Confilegal",
-   "date": "2026-12-26T04:43:00Z",
-   "area": "general",
-   "scope": "españa",
-   "score": 4
-  },
-  {
-   "title": "Opinión | Los diez mandamientos del nuevo dogma penal y el silencio de los ignavos del Derecho",
-   "url": "https://confilegal.com/20261226-diez-mandamientos-dogma-penal-silencio-ignavos-derecho/",
-   "source": "Confilegal",
-   "date": "2026-12-26T04:40:00Z",
-   "area": "penal",
-   "scope": "españa",
-   "score": 2
-  },
-  {
-   "title": "Opinión | Adiós a Clint Eastwood, el hombre que rescató al padre",
-   "url": "https://confilegal.com/20261226-clint-eastwood-justicia-libertad-paternidad-legado/",
-   "source": "Confilegal",
-   "date": "2026-12-26T04:40:00Z",
-   "area": "general",
-   "scope": "españa",
-   "score": 2
-  },
-  {
-   "title": "Opinión | Antes de conocer la sentencia",
-   "url": "https://confilegal.com/20261226-antes-conocer-sentencia-amabilidad-jueces-fiscales/",
-   "source": "Confilegal",
-   "date": "2026-12-26T04:40:00Z",
-   "area": "general",
-   "scope": "españa",
-   "score": 5
-  },
-  {
-   "title": "Opinión | Feliz Navidad (sin perdón)",
-   "url": "https://confilegal.com/20261226-aconfesionalidad-estado-libertad-religiosa-navidad/",
-   "source": "Confilegal",
-   "date": "2026-12-26T04:40:00Z",
-   "area": "general",
-   "scope": "españa",
-   "score": 2
-  },
-  {
-   "title": "El juzgado absuelve a un hostelero de Sarria acusado de agresión sexual a una camarera",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcGtuZnljUTYwdUpMeEgwempkdW9sWS1lYkJqY2pNalVCemQwTFNoRDg5ZTRXTi1IRkZiN3ZqQmd0b243UUs4bEFPUzdybUVBTzJmRmdxT2hocFZpWmxzMWVackRIM1RzaDE4Y3FYdXJUSlBpbDhGWExjQnIwaWt1RmZyQUpqdEpfeGstZnBpM1NydEEyU0Y1eGMyTmk0TzJla2FOaDdkSHFxUWpqTHFrQ0kzelRYM1dVRm9fV0w3WV9oaWJu0gHKAUFVX3lxTE15RXRnQk9zQ1hWd0pQTnkyckl4bVNSTEY2WGk5QlBoZl95VHVPUEJIeDFzeEJycnZuS3JSVDBmLTFacEY5bW1TOUtBWUxpMnB5aVkwckk4STNMX2pHbDVCbXlqVUNkczV5VjhtVVZnclBEcW1yaV9KQ1QzcGxEVXprVkJoWlhnY2RIRDRfMy1XdTBoQzdXVno2WUN5TlBzRWFUUVRXTVZSU1dvRXd4b0twSHdPVDFrV1ZsM3l3OVZqNGxRT1pma1dGX3c?oc=5",
-   "source": "El Progreso de Lugo",
-   "date": "2026-12-26T04:00:00Z",
-   "area": "general",
-   "scope": "galicia",
-   "score": 4
-  },
-  {
-   "title": "El Supremo condena por «sexting» a una mujer que difundió imágenes íntimas de un hombre capturadas durante una videollamada",
-   "url": "https://confilegal.com/20261226-supremo-condena-sexting-imagenes-intimas-videollamada-whatsapp/",
-   "source": "Confilegal",
-   "date": "2026-12-25T23:45:00Z",
-   "area": "penal",
-   "scope": "españa",
-   "score": 2
-  },
-  {
-   "title": "Demanda de reclamación de cantidad por incumplimiento contractual",
-   "url": "https://www.economistjurist.es/premium/sala-2-0/demanda-de-reclamacion-de-cantidad-por-incumplimiento-contractual/",
-   "source": "Economist & Jurist",
-   "date": "2026-12-25T10:00:32Z",
-   "area": "general",
-   "scope": "españa",
-   "score": 1
-  },
-  {
-   "title": "Varapalo a Bruselas: el Tribunal General declara que la Comisión incumplió su deber de actualizar el calendario de una iniciativa ciudadana",
-   "url": "https://www.economistjurist.es/actualidad-juridica/varapalo-a-bruselas-el-tribunal-general-declara-que-la-comision-incumplio-su-deber-de-actualizar-el-calendario-de-una-iniciativa-ciudadana/",
-   "source": "Economist & Jurist",
-   "date": "2026-12-25T08:00:50Z",
-   "area": "tributario",
-   "scope": "españa",
-   "score": 1
-  },
-  {
-   "title": "Entró en 1977 y se marchó tras copiar 23.009 archivos: el juez le obliga a devolver los dos USB sin escucharle",
-   "url": "https://www.economistjurist.es/actualidad-juridica/al-dia/entro-en-1977-y-se-marcho-tras-copiar-23-009-archivos-el-juez-le-obliga-a-devolver-los-dos-usb-sin-escucharle/",
-   "source": "Economist & Jurist",
-   "date": "2026-12-25T08:00:43Z",
-   "area": "general",
-   "scope": "españa",
-   "score": 1
-  },
-  {
-   "title": "Del amparo a Bassa al archivo de Junqueras, Romeva y Turull: así se cierran los recursos del procés en el Constitucional",
-   "url": "https://www.economistjurist.es/articulos-juridicos-destacados/del-amparo-a-bassa-al-archivo-de-junqueras-romeva-y-turull-asi-se-cierran-los-recursos-del-proces-en-el-constitucional/",
-   "source": "Economist & Jurist",
-   "date": "2026-12-25T08:00:38Z",
-   "area": "general",
-   "scope": "españa",
-   "score": 7
-  },
-  {
-   "title": "El nuevo asilo europeo, a prueba: el viaje de una militante amenazada de Quito a Barajas y de vuelta",
-   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/el-nuevo-asilo-europeo-a-prueba-el-viaje-de-una-militante-amenazada-de-quito-a-barajas-y-de-vuelta/",
-   "source": "Economist & Jurist",
-   "date": "2026-12-25T08:00:12Z",
-   "area": "general",
-   "scope": "españa",
-   "score": 1
-  },
-  {
-   "title": "Cártel de los camiones: El Supremo multa a MAN y a tres compradores con el 20 % de la indemnización por no intentar alcanzar un acuerdo",
-   "url": "https://confilegal.com/20261225-supremo-multa-man-compradores-cartel-camiones-mala-fe-procesal/",
-   "source": "Confilegal",
-   "date": "2026-12-25T04:45:00Z",
-   "area": "civil",
-   "scope": "españa",
-   "score": 2
-  },
-  {
-   "title": "El Supremo avala el desahucio del piso cedido al mozo de espadas de un torero pese a una sentencia favorable a sus hijos",
-   "url": "https://confilegal.com/20261225-supremo-desahucio-precario-torero-mozo-espadas-usucapion/",
-   "source": "Confilegal",
-   "date": "2026-12-25T04:44:00Z",
-   "area": "general",
-   "scope": "españa",
-   "score": 5
   }
  ]
 }

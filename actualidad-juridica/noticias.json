@@ -7,6 +7,342 @@
  "description": "Noticias jurídicas de Galicia y España seleccionadas cada mañana. Cada entrada enlaza a su fuente original.",
  "items": [
   {
+   "id": "https://www.lawyerpress.com/2026/12/31/un-prospero-ano-2027-y-muchas-noticias-buenas/",
+   "url": "https://www.lawyerpress.com/2026/12/31/un-prospero-ano-2027-y-muchas-noticias-buenas/",
+   "title": "Un próspero año 2027 y muchas noticias buenas",
+   "date_published": "2026-12-31T13:06:19Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Lawyerpress",
+   "_importancia": 1
+  },
+  {
+   "id": "https://confilegal.com/20261231-adamuz-adif-solicita-autorizacion-judicial-para-reparar-railes-traviesas-y-seis-fibras-opticas-danadas/",
+   "url": "https://confilegal.com/20261231-adamuz-adif-solicita-autorizacion-judicial-para-reparar-railes-traviesas-y-seis-fibras-opticas-danadas/",
+   "title": "Adamuz: ADIF solicita autorización judicial para reparar raíles, traviesas y seis fibras ópticas dañadas",
+   "date_published": "2026-12-31T11:40:16Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261231-justicia-2027-independencia-agilidad-derechos-ciudadanos/",
+   "url": "https://confilegal.com/20261231-justicia-2027-independencia-agilidad-derechos-ciudadanos/",
+   "title": "Opinión | El año termina, la espera, no",
+   "date_published": "2026-12-31T09:41:38Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://www.economistjurist.es/premium/sala-2-0/recurso-de-reposicion-contra-decreto-o-providencia/",
+   "url": "https://www.economistjurist.es/premium/sala-2-0/recurso-de-reposicion-contra-decreto-o-providencia/",
+   "title": "Recurso de reposición contra decreto o providencia",
+   "date_published": "2026-12-31T09:00:39Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.economistjurist.es/articulos-juridicos-destacados/los-peligros-legales-de-hacer-regalos/",
+   "url": "https://www.economistjurist.es/articulos-juridicos-destacados/los-peligros-legales-de-hacer-regalos/",
+   "title": "Los peligros legales de hacer regalos",
+   "date_published": "2026-12-31T08:00:37Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/acudir-a-una-conciliacion-innecesaria-puede-hacer-perder-el-plazo-para-impugnar-un-despido/",
+   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/acudir-a-una-conciliacion-innecesaria-puede-hacer-perder-el-plazo-para-impugnar-un-despido/",
+   "title": "Acudir a una conciliación innecesaria puede hacer perder el plazo para impugnar un despido",
+   "date_published": "2026-12-31T08:00:19Z",
+   "tags": [
+    "Laboral",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 4
+  },
+  {
+   "id": "https://www.economistjurist.es/tribunal-supremo/eduardo-rodriguez-de-brujon-y-fernandez-socio-director-en-quercussuperbia-juridico-nadie-puede-ejercitar-una-accion-que-no-sabe-que-tiene/",
+   "url": "https://www.economistjurist.es/tribunal-supremo/eduardo-rodriguez-de-brujon-y-fernandez-socio-director-en-quercussuperbia-juridico-nadie-puede-ejercitar-una-accion-que-no-sabe-que-tiene/",
+   "title": "Eduardo Rodríguez de Brujón y Fernández, socio director en Quercus&Superbia Jurídico: «Nadie puede ejercitar una acción que no sabe que tiene»",
+   "date_published": "2026-12-31T08:00:09Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.economistjurist.es/articulos-juridicos-destacados/los-expertos-tecnologicos-empiezan-a-apostar-por-la-inteligencia-artificial-china-mientras-la-abogacia-espanola-sigue-mirando-a-estados-unidos/",
+   "url": "https://www.economistjurist.es/articulos-juridicos-destacados/los-expertos-tecnologicos-empiezan-a-apostar-por-la-inteligencia-artificial-china-mientras-la-abogacia-espanola-sigue-mirando-a-estados-unidos/",
+   "title": "Los expertos tecnológicos empiezan a apostar por la inteligencia artificial china mientras la abogacía española sigue mirando a Estados Unidos",
+   "date_published": "2026-12-31T08:00:06Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 3
+  },
+  {
+   "id": "https://www.economistjurist.es/tribuna-joven-jurista/el-turno-de-oficio-como-salida-para-el-abogado-que-empieza/",
+   "url": "https://www.economistjurist.es/tribuna-joven-jurista/el-turno-de-oficio-como-salida-para-el-abogado-que-empieza/",
+   "title": "El turno de oficio como salida para el abogado que empieza",
+   "date_published": "2026-12-31T04:00:51Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.economistjurist.es/tribuna-joven-jurista/cliente-extranjero-atenderlo-bien-empieza-por-saber-explicar/",
+   "url": "https://www.economistjurist.es/tribuna-joven-jurista/cliente-extranjero-atenderlo-bien-empieza-por-saber-explicar/",
+   "title": "Cliente extranjero: atenderlo bien empieza por saber explicar",
+   "date_published": "2026-12-31T04:00:45Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.economistjurist.es/tribuna-joven-jurista/laboralista-o-penalista-que-ofrece-hoy-cada-especialidad-a-quien-empieza/",
+   "url": "https://www.economistjurist.es/tribuna-joven-jurista/laboralista-o-penalista-que-ofrece-hoy-cada-especialidad-a-quien-empieza/",
+   "title": "Laboralista o penalista: qué ofrece hoy cada especialidad a quien empieza",
+   "date_published": "2026-12-31T04:00:17Z",
+   "tags": [
+    "Penal",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.iberley.es/noticias/impuesto-sucesiones-teac-admite-inscripcion-uniones-hecho-otro-registro-oficial-37395",
+   "url": "https://www.iberley.es/noticias/impuesto-sucesiones-teac-admite-inscripcion-uniones-hecho-otro-registro-oficial-37395",
+   "title": "Impuesto sobre Sucesiones: el TEAC admite la inscripción de uniones de hecho en otro registro oficial",
+   "date_published": "2026-12-31T00:00:00Z",
+   "tags": [
+    "Tributario",
+    "españa"
+   ],
+   "_fuente": "Iberley",
+   "_importancia": 2
+  },
+  {
+   "id": "https://www.iberley.es/noticias/deduccion-eficiencia-energetica-dgt-senala-que-certificado-fija-ejercicio-37411",
+   "url": "https://www.iberley.es/noticias/deduccion-eficiencia-energetica-dgt-senala-que-certificado-fija-ejercicio-37411",
+   "title": "Deducción por eficiencia energética: la DGT señala que el certificado fija el ejercicio",
+   "date_published": "2026-12-31T00:00:00Z",
+   "tags": [
+    "Tributario",
+    "españa"
+   ],
+   "_fuente": "Iberley",
+   "_importancia": 2
+  },
+  {
+   "id": "https://www.iberley.es/noticias/aepd-quien-responde-los-datos-un-seguro-contratado-un-dni-ajeno-37437",
+   "url": "https://www.iberley.es/noticias/aepd-quien-responde-los-datos-un-seguro-contratado-un-dni-ajeno-37437",
+   "title": "AEPD: ¿Quién responde por los datos en un seguro contratado con un DNI ajeno?",
+   "date_published": "2026-12-31T00:00:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Iberley",
+   "_importancia": 2
+  },
+  {
+   "id": "https://www.iberley.es/noticias/homicidio-agravado-supremo-distingue-duda-error-edad-37453",
+   "url": "https://www.iberley.es/noticias/homicidio-agravado-supremo-distingue-duda-error-edad-37453",
+   "title": "Homicidio agravado: el Supremo distingue duda y error sobre la edad",
+   "date_published": "2026-12-31T00:00:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Iberley",
+   "_importancia": 2
+  },
+  {
+   "id": "https://www.iberley.es/noticias/bnd-17-2026-los-cambios-cotizacion-1-enero-2027-37451",
+   "url": "https://www.iberley.es/noticias/bnd-17-2026-los-cambios-cotizacion-1-enero-2027-37451",
+   "title": "BND 17/2026 con los cambios de cotización desde el 1 de enero de 2027",
+   "date_published": "2026-12-31T00:00:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Iberley",
+   "_importancia": 2
+  },
+  {
+   "id": "https://www.iberley.es/noticias/accesibilidad-cognitiva-obligaciones-enero-2027-37446",
+   "url": "https://www.iberley.es/noticias/accesibilidad-cognitiva-obligaciones-enero-2027-37446",
+   "title": "Accesibilidad cognitiva: obligaciones desde enero de 2027",
+   "date_published": "2026-12-31T00:00:00Z",
+   "tags": [
+    "Tributario",
+    "españa"
+   ],
+   "_fuente": "Iberley",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261231-alegar-miedo-de-tu-ex-con-orden-de-alejamiento-no-justifica-meter-a-un-tercero-en-la-vivienda-familiar-tras-un-divorcio/",
+   "url": "https://confilegal.com/20261231-alegar-miedo-de-tu-ex-con-orden-de-alejamiento-no-justifica-meter-a-un-tercero-en-la-vivienda-familiar-tras-un-divorcio/",
+   "title": "Alegar «miedo» de tu ex con orden de alejamiento no justifica meter a un tercero en la vivienda familiar tras un divorcio",
+   "date_published": "2026-12-30T23:36:00Z",
+   "tags": [
+    "Civil",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261231-segundo-ciberataque-a-hacienda-los-tecnicos-reclaman-cortafuegos-y-alertan-de-posibles-fraudes-fiscales/",
+   "url": "https://confilegal.com/20261231-segundo-ciberataque-a-hacienda-los-tecnicos-reclaman-cortafuegos-y-alertan-de-posibles-fraudes-fiscales/",
+   "title": "Segundo ciberataque a Hacienda: los técnicos reclaman cortafuegos y alertan de posibles fraudes fiscales",
+   "date_published": "2026-12-30T23:35:00Z",
+   "tags": [
+    "Penal",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 5
+  },
+  {
+   "id": "https://confilegal.com/20261231-suecia-reformas-penales-retirada-ciudadania-menores/",
+   "url": "https://confilegal.com/20261231-suecia-reformas-penales-retirada-ciudadania-menores/",
+   "title": "Opinión | Suecia lleva el Derecho penal al límite: pérdida de la ciudadanía y cárcel para menores desde los 14 años",
+   "date_published": "2026-12-30T23:30:00Z",
+   "tags": [
+    "Penal",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261231-edadismo-institucional-jubilacion-forzosa-espana/",
+   "url": "https://confilegal.com/20261231-edadismo-institucional-jubilacion-forzosa-espana/",
+   "title": "Opinión | El valor del conocimiento y de la experiencia",
+   "date_published": "2026-12-30T23:30:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261231-consejo-fiscal-contrapeso-independencia-ministerio-fiscal/",
+   "url": "https://confilegal.com/20261231-consejo-fiscal-contrapeso-independencia-ministerio-fiscal/",
+   "title": "Opinión | El Consejo Fiscal: un contrapeso por recuperar",
+   "date_published": "2026-12-30T23:17:00Z",
+   "tags": [
+    "Tributario",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261231-precario-geopolitico-alianzas-internacionales-2027/",
+   "url": "https://confilegal.com/20261231-precario-geopolitico-alianzas-internacionales-2027/",
+   "title": "Opinión | En precario",
+   "date_published": "2026-12-30T23:15:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20261231-balance-judicial-espana-2026-principales-hitos/",
+   "url": "https://confilegal.com/20261231-balance-judicial-espana-2026-principales-hitos/",
+   "title": "Ábalos, Fernández Díaz, Zapatero, Puigdemont: el año en que todo pasó por los tribunales",
+   "date_published": "2026-12-30T23:15:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZ0V5eE55MHNyMlpSeGNIb0NhaGhnY2hwSklCb01SWlR2SnV6UklXeGVfYVZyRGJaVTBIcVRLVlNMQkRid2t2TWx6dmtfamNMWUFiTUhfa3FaVkNWWmRuLXB1b2JxekFKcXBhRkZnX21FUXNkQ1NoY2JSTGZhX2NpaHpTMURiQQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZ0V5eE55MHNyMlpSeGNIb0NhaGhnY2hwSklCb01SWlR2SnV6UklXeGVfYVZyRGJaVTBIcVRLVlNMQkRid2t2TWx6dmtfamNMWUFiTUhfa3FaVkNWWmRuLXB1b2JxekFKcXBhRkZnX21FUXNkQ1NoY2JSTGZhX2NpaHpTMURiQQ?oc=5",
+   "title": "El TSXG rechaza la reclamación de 1,6 millones de euros por los terrenos del campo de fútbol de A Graña",
+   "date_published": "2026-12-30T23:02:00Z",
+   "tags": [
+    "General",
+    "galicia"
+   ],
+   "_fuente": "La Carriola de Marín",
+   "_importancia": 8
+  },
+  {
+   "id": "https://confilegal.com/20261230-baltasar-garzon-acusa-al-supremo-de-incumplir-el-dictamen-de-la-onu-al-rechazar-la-revision-de-su-condena/",
+   "url": "https://confilegal.com/20261230-baltasar-garzon-acusa-al-supremo-de-incumplir-el-dictamen-de-la-onu-al-rechazar-la-revision-de-su-condena/",
+   "title": "Baltasar Garzón acusa al Supremo de incumplir el dictamen de la ONU al rechazar la revisión de su condena",
+   "date_published": "2026-12-30T15:27:10Z",
+   "tags": [
+    "Penal",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/demostraron-que-las-obras-agrietaron-tres-pisos-pero-se-quedaron-sin-indemnizacion-al-no-acreditar-el-coste-de-la-reparacion/",
+   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/demostraron-que-las-obras-agrietaron-tres-pisos-pero-se-quedaron-sin-indemnizacion-al-no-acreditar-el-coste-de-la-reparacion/",
+   "title": "Demostraron que las obras agrietaron tres pisos, pero se quedaron sin indemnización al no acreditar el coste de la reparación",
+   "date_published": "2026-12-30T13:00:44Z",
+   "tags": [
+    "Civil",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.economistjurist.es/actualidad-juridica/el-tsj-de-cataluna-confirma-una-multa-de-37-500-euros-a-endesa-por-anunciar-tarifas-de-luz-sin-impuestos/",
+   "url": "https://www.economistjurist.es/actualidad-juridica/el-tsj-de-cataluna-confirma-una-multa-de-37-500-euros-a-endesa-por-anunciar-tarifas-de-luz-sin-impuestos/",
+   "title": "El TSJ de Cataluña confirma una multa de 37.500 euros a Endesa por anunciar tarifas de luz sin impuestos",
+   "date_published": "2026-12-30T13:00:22Z",
+   "tags": [
+    "Tributario",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
    "id": "https://www.lawyerpress.com/2026/12/30/las-primeras-72-horas-de-un-detenido-en-una-causa-de-la-audiencia-nacional/",
    "url": "https://www.lawyerpress.com/2026/12/30/las-primeras-72-horas-de-un-detenido-en-una-causa-de-la-audiencia-nacional/",
    "title": "Las primeras 72 horas de un detenido en una causa de la Audiencia Nacional",
@@ -389,342 +725,6 @@
    ],
    "_fuente": "Confilegal",
    "_importancia": 4
-  },
-  {
-   "id": "https://confilegal.com/20261230-propiedad-intelectual-inteligencia-artificial-balance-juridico-2026/",
-   "url": "https://confilegal.com/20261230-propiedad-intelectual-inteligencia-artificial-balance-juridico-2026/",
-   "title": "Opinión | Calendario de Propiedad Intelectual 2026: crece la asimetría entre la IA y el autor",
-   "date_published": "2026-12-29T23:30:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://confilegal.com/20261230-libertad-expresion-jueces-imparcialidad-judicial/",
-   "url": "https://confilegal.com/20261230-libertad-expresion-jueces-imparcialidad-judicial/",
-   "title": "Opinión | Cuando el juez se convierte en protagonista: imparcialidad judicial y exposición mediática",
-   "date_published": "2026-12-29T23:30:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://confilegal.com/20261230-reconstruccion-institucional-gobierno-feijoo/",
-   "url": "https://confilegal.com/20261230-reconstruccion-institucional-gobierno-feijoo/",
-   "title": "Opinión | La reconstrucción institucional: el gran desafío del Gobierno de Feijóo",
-   "date_published": "2026-12-29T23:30:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://confilegal.com/20261229-planton-felipe-vi-consultas-investidura/",
-   "url": "https://confilegal.com/20261229-planton-felipe-vi-consultas-investidura/",
-   "title": "Opinión | Plante al Rey",
-   "date_published": "2026-12-29T17:31:40Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://confilegal.com/20261229-el-tc-establece-que-los-pacientes-ingresados-forzosamente-en-un-psiquiatrico-tienen-derecho-a-conocer-sus-pruebas/",
-   "url": "https://confilegal.com/20261229-el-tc-establece-que-los-pacientes-ingresados-forzosamente-en-un-psiquiatrico-tienen-derecho-a-conocer-sus-pruebas/",
-   "title": "El TC establece que los pacientes ingresados forzosamente en un psiquiátrico tienen derecho a conocer sus pruebas",
-   "date_published": "2026-12-29T16:23:19Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://confilegal.com/20261229-ashurst-perkins-coie-nombra-a-ismael-fernandez-anton-nuevo-socio-director-de-su-oficina-de-madrid/",
-   "url": "https://confilegal.com/20261229-ashurst-perkins-coie-nombra-a-ismael-fernandez-anton-nuevo-socio-director-de-su-oficina-de-madrid/",
-   "title": "Ashurst Perkins Coie nombra a Ismael Fernández Antón nuevo socio director de su oficina de Madrid",
-   "date_published": "2026-12-29T16:12:48Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": -2
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWGdRTWh6RTdCMGc4S2FqbUIybUdVc0xmZlRIV1kyV1ZlYmZfS3Vpd0dtcjlndmVmWnFhUkJSWmxOeWVyNTFsSGt2NFdGTzVVWWhldlJDVU1Qcy0ya3c4bjRCaEpUMEtTVmpWdTRTUVpKWTMwVnBnR2h6bW5FY2Z2WlRReUZnQUh5Y3hEM1JjdjVvOWZXNXJHWk1Ua3laSXhRWngxVENjbmxsMFphem9sRGdEcXlFVXlhLVhFZ1BubDJmamI3Qy05R016RXY1S1JFbHc?oc=5",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWGdRTWh6RTdCMGc4S2FqbUIybUdVc0xmZlRIV1kyV1ZlYmZfS3Vpd0dtcjlndmVmWnFhUkJSWmxOeWVyNTFsSGt2NFdGTzVVWWhldlJDVU1Qcy0ya3c4bjRCaEpUMEtTVmpWdTRTUVpKWTMwVnBnR2h6bW5FY2Z2WlRReUZnQUh5Y3hEM1JjdjVvOWZXNXJHWk1Ua3laSXhRWngxVENjbmxsMFphem9sRGdEcXlFVXlhLVhFZ1BubDJmamI3Qy05R016RXY1S1JFbHc?oc=5",
-   "title": "Lanzan una campaña solidaria para impugnar ante el TSXG la posible reapertura de la mina de Touro-O Pino",
-   "date_published": "2026-12-29T14:12:43Z",
-   "tags": [
-    "General",
-    "galicia"
-   ],
-   "_fuente": "Europa Press",
-   "_importancia": 8
-  },
-  {
-   "id": "https://www.economistjurist.es/premium/la-firma/breve-apunte-sobre-el-derecho-a-la-confidencialidad-y-la-proteccion-del-derecho-a-la-intimidad-en-el-marco-de-los-protocolos-de-actuacion-contra-el-acoso-o-agresiones-sexuales/",
-   "url": "https://www.economistjurist.es/premium/la-firma/breve-apunte-sobre-el-derecho-a-la-confidencialidad-y-la-proteccion-del-derecho-a-la-intimidad-en-el-marco-de-los-protocolos-de-actuacion-contra-el-acoso-o-agresiones-sexuales/",
-   "title": "Breve apunte sobre el derecho a la confidencialidad y la protección del derecho a la intimidad, en el marco de los protocolos de actuación contra el acoso o agresiones sexuales.",
-   "date_published": "2026-12-29T13:53:50Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/una-venta-de-cocaina-de-25-euros-y-un-comprador-que-lo-niega-dos-anos-y-tres-meses-de-prision/",
-   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/una-venta-de-cocaina-de-25-euros-y-un-comprador-que-lo-niega-dos-anos-y-tres-meses-de-prision/",
-   "title": "Una venta de cocaína de 25 euros y un comprador que lo niega: dos años y tres meses de prisión",
-   "date_published": "2026-12-29T13:00:34Z",
-   "tags": [
-    "Penal",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.economistjurist.es/znoticia-portada1/un-legal-engineer-nunca-debe-dejar-fuera-del-proceso-al-abogado-senala-omar-puertas-responsable-de-emea-de-legal-innovation-partners-en-harvey-e/",
-   "url": "https://www.economistjurist.es/znoticia-portada1/un-legal-engineer-nunca-debe-dejar-fuera-del-proceso-al-abogado-senala-omar-puertas-responsable-de-emea-de-legal-innovation-partners-en-harvey-e/",
-   "title": "“Un ‘legal engineer’ nunca debe dejar fuera del proceso al abogado”, señala Omar Puertas, responsable de EMEA de ‘Legal Innovation Partners’ en Harvey España",
-   "date_published": "2026-12-29T13:00:20Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/alquiler-con-opcion-de-compra-por-que-no-basta-pagar-para-asegurar-la-adquisicion-de-un-piso/",
-   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/alquiler-con-opcion-de-compra-por-que-no-basta-pagar-para-asegurar-la-adquisicion-de-un-piso/",
-   "title": "Alquiler con opción de compra: por qué no basta pagar para asegurar la adquisición de un piso",
-   "date_published": "2026-12-29T13:00:18Z",
-   "tags": [
-    "Civil",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/compro-un-local-por-86-000-euros-y-encontro-humedades-detras-del-pladur-la-vendedora-debera-devolverle-7-128-euros/",
-   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/compro-un-local-por-86-000-euros-y-encontro-humedades-detras-del-pladur-la-vendedora-debera-devolverle-7-128-euros/",
-   "title": "Compró un local por 86.000 euros y encontró humedades detrás del pladur: la vendedora deberá devolverle 7.128 euros",
-   "date_published": "2026-12-29T13:00:15Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": 1
-  },
-  {
-   "id": "https://confilegal.com/20261229-presion-estados-unidos-cuba-fortalecimiento-castrismo/",
-   "url": "https://confilegal.com/20261229-presion-estados-unidos-cuba-fortalecimiento-castrismo/",
-   "title": "Opinión | Cuba: La quinta premisa",
-   "date_published": "2026-12-29T10:53:17Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/los-organos-judiciales-espanoles-procesaron-a-56-personas-fisicas-y-juridicas-por-delitos-de-corrupcion-entre-julio-y-septiembre-de-2026-2026-12-29/",
-   "url": "https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/los-organos-judiciales-espanoles-procesaron-a-56-personas-fisicas-y-juridicas-por-delitos-de-corrupcion-entre-julio-y-septiembre-de-2026-2026-12-29/",
-   "title": "Los órganos judiciales españoles procesaron a 56 personas físicas y jurídicas por delitos de corrupción entre julio y septiembre de 2026",
-   "date_published": "2026-12-29T10:44:48Z",
-   "tags": [
-    "Penal",
-    "españa"
-   ],
-   "_fuente": "Legal Today",
-   "_importancia": 1
-  },
-  {
-   "id": "https://confilegal.com/20261229-jueces-y-fiscales-progresistas-instan-al-gobierno-a-defender-la-legalidad-internacional-ante-el-ataque-de-eeuu-a-cuba/",
-   "url": "https://confilegal.com/20261229-jueces-y-fiscales-progresistas-instan-al-gobierno-a-defender-la-legalidad-internacional-ante-el-ataque-de-eeuu-a-cuba/",
-   "title": "Jueces y fiscales progresistas instan al Gobierno a defender la legalidad internacional ante el ataque de EEUU a Cuba",
-   "date_published": "2026-12-29T10:05:20Z",
-   "tags": [
-    "Tributario",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/asenza-global-partners-incorpora-legal-army-y-refuerza-su-posicionamiento-en-derecho-tecnologico-e-inteligencia-artificial-2026-12-29/",
-   "url": "https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/asenza-global-partners-incorpora-legal-army-y-refuerza-su-posicionamiento-en-derecho-tecnologico-e-inteligencia-artificial-2026-12-29/",
-   "title": "Asenza Global Partners incorpora Legal Army y refuerza su posicionamiento en derecho tecnológico e inteligencia artificial",
-   "date_published": "2026-12-29T09:42:21Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Legal Today",
-   "_importancia": -3
-  },
-  {
-   "id": "https://www.economistjurist.es/premium/sala-2-0/escrito-de-defensa-en-procedimiento-sumario-ordinario/",
-   "url": "https://www.economistjurist.es/premium/sala-2-0/escrito-de-defensa-en-procedimiento-sumario-ordinario/",
-   "title": "Escrito de defensa en procedimiento sumario ordinario",
-   "date_published": "2026-12-29T09:00:02Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.legaltoday.com/portada-2/portada-1/las-10-sentencias-del-tjue-mas-relevantes-de-2026-en-materia-tributaria-2026-12-29/",
-   "url": "https://www.legaltoday.com/portada-2/portada-1/las-10-sentencias-del-tjue-mas-relevantes-de-2026-en-materia-tributaria-2026-12-29/",
-   "title": "Las 10 sentencias del TJUE más relevantes de 2026 en materia tributaria",
-   "date_published": "2026-12-29T08:02:16Z",
-   "tags": [
-    "Tributario",
-    "españa"
-   ],
-   "_fuente": "Legal Today",
-   "_importancia": 10
-  },
-  {
-   "id": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/el-robo-de-un-rolex-y-un-piguet-acaba-con-una-condena-de-30-000-euros-a-la-aseguradora-no-por-los-relojes-sino-por-danar-el-honor-del-joyero/",
-   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/el-robo-de-un-rolex-y-un-piguet-acaba-con-una-condena-de-30-000-euros-a-la-aseguradora-no-por-los-relojes-sino-por-danar-el-honor-del-joyero/",
-   "title": "El robo de un Rolex y un Piguet acaba con una condena de 30.000 euros a la aseguradora: no por los relojes, sino por dañar el honor del joyero",
-   "date_published": "2026-12-29T08:00:37Z",
-   "tags": [
-    "Penal",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/fallecio-un-mes-despues-de-que-le-diagnosticaran-cancer-pero-el-retraso-medico-no-genera-indemnizacion-si-no-fue-determinante-para-el-resultado/",
-   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/fallecio-un-mes-despues-de-que-le-diagnosticaran-cancer-pero-el-retraso-medico-no-genera-indemnizacion-si-no-fue-determinante-para-el-resultado/",
-   "title": "Falleció un mes después de que le diagnosticaran cáncer, pero el retraso médico no genera indemnización si no fue determinante para el resultado",
-   "date_published": "2026-12-29T08:00:29Z",
-   "tags": [
-    "Civil",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/no-recurrir-una-resolucion-no-convierte-automaticamente-al-abogado-en-responsable-el-cliente-debe-demostrar-que-tenia-posibilidades-reales-de-ganar/",
-   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/no-recurrir-una-resolucion-no-convierte-automaticamente-al-abogado-en-responsable-el-cliente-debe-demostrar-que-tenia-posibilidades-reales-de-ganar/",
-   "title": "No recurrir una resolución no convierte automáticamente al abogado en responsable: el cliente debe demostrar que tenía posibilidades reales de ganar",
-   "date_published": "2026-12-29T08:00:15Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/repsol-fue-condenada-sin-conocer-el-juicio-porque-la-citaron-en-casa-del-demandante-el-tsj-anula-todo-la-economia-procesal-no-opera/",
-   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/repsol-fue-condenada-sin-conocer-el-juicio-porque-la-citaron-en-casa-del-demandante-el-tsj-anula-todo-la-economia-procesal-no-opera/",
-   "title": "Repsol fue condenada sin conocer el juicio porque la citaron en casa del demandante: el TSJ anula todo la economía procesal no opera",
-   "date_published": "2026-12-29T08:00:10Z",
-   "tags": [
-    "Penal",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.legaltoday.com/practica-juridica/derecho-civil/el-supremo-declara-abusiva-la-clausula-que-impide-a-los-pasajeros-ceder-a-terceros-sus-derechos-de-compensacion-por-incidencias-en-los-vuelos-2026-12-29/",
-   "url": "https://www.legaltoday.com/practica-juridica/derecho-civil/el-supremo-declara-abusiva-la-clausula-que-impide-a-los-pasajeros-ceder-a-terceros-sus-derechos-de-compensacion-por-incidencias-en-los-vuelos-2026-12-29/",
-   "title": "El Supremo declara abusiva la cláusula que impide a los pasajeros ceder a terceros sus derechos de compensación por incidencias en los vuelos",
-   "date_published": "2026-12-29T07:17:00Z",
-   "tags": [
-    "Tributario",
-    "españa"
-   ],
-   "_fuente": "Legal Today",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.economistjurist.es/tribuna-joven-jurista/como-se-construye-una-red-profesional-antes-de-colegiarse/",
-   "url": "https://www.economistjurist.es/tribuna-joven-jurista/como-se-construye-una-red-profesional-antes-de-colegiarse/",
-   "title": "¿Cómo se construye una red profesional antes de colegiarse?",
-   "date_published": "2026-12-29T04:00:57Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": 1
-  },
-  {
-   "id": "https://confilegal.com/20261229-hacienda-confirma-que-pagar-una-pension-de-alimentos-a-tus-padres-por-sentencia-judicial-permite-reducir-el-irpf/",
-   "url": "https://confilegal.com/20261229-hacienda-confirma-que-pagar-una-pension-de-alimentos-a-tus-padres-por-sentencia-judicial-permite-reducir-el-irpf/",
-   "title": "Hacienda confirma que pagar una pensión de alimentos a tus padres por sentencia judicial permite reducir el IRPF",
-   "date_published": "2026-12-29T00:04:43Z",
-   "tags": [
-    "Tributario",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 5
-  },
-  {
-   "id": "https://confilegal.com/20261229-10-000e-de-indemnizacion-a-la-familia-de-una-anciana-que-fallecio-por-gripe-a-la-atencion-fue-deficiente-por-ser-navidad/",
-   "url": "https://confilegal.com/20261229-10-000e-de-indemnizacion-a-la-familia-de-una-anciana-que-fallecio-por-gripe-a-la-atencion-fue-deficiente-por-ser-navidad/",
-   "title": "10.000€ de indemnización a la familia de una anciana que falleció por gripe A: la atención fue deficiente por ser Navidad",
-   "date_published": "2026-12-29T00:00:06Z",
-   "tags": [
-    "Civil",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://www.iberley.es/noticias/aepd-ocho-medidas-proteger-los-datos-ciberataques-37447",
-   "url": "https://www.iberley.es/noticias/aepd-ocho-medidas-proteger-los-datos-ciberataques-37447",
-   "title": "AEPD: ocho medidas para proteger los datos ante ciberataques",
-   "date_published": "2026-12-29T00:00:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Iberley",
-   "_importancia": 2
-  },
-  {
-   "id": "https://www.iberley.es/noticias/el-supremo-anula-clausulas-factura-digital-defecto-37443",
-   "url": "https://www.iberley.es/noticias/el-supremo-anula-clausulas-factura-digital-defecto-37443",
-   "title": "El Supremo anula cláusulas de factura digital por defecto",
-   "date_published": "2026-12-29T00:00:00Z",
-   "tags": [
-    "Civil",
-    "españa"
-   ],
-   "_fuente": "Iberley",
-   "_importancia": 2
   }
  ]
 }
