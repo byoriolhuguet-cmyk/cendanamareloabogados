@@ -7,6 +7,138 @@
  "description": "Noticias jurídicas de Galicia y España seleccionadas cada mañana. Cada entrada enlaza a su fuente original.",
  "items": [
   {
+   "id": "https://www.economistjurist.es/premium/sala-2-0/contestacion-con-reconvencion-en-contrato-de-ejecucion-de-obra/",
+   "url": "https://www.economistjurist.es/premium/sala-2-0/contestacion-con-reconvencion-en-contrato-de-ejecucion-de-obra/",
+   "title": "Contestación con reconvención en contrato de ejecución de obra",
+   "date_published": "2027-01-01T09:00:01Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/la-comision-que-acompana-al-interes-es-donde-suele-estar-la-trampa-advierte-diego-cueva-diaz-director-juridico-de-cueva-y-roza-abogados/",
+   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/la-comision-que-acompana-al-interes-es-donde-suele-estar-la-trampa-advierte-diego-cueva-diaz-director-juridico-de-cueva-y-roza-abogados/",
+   "title": "«La comisión que acompaña al interés es donde suele estar la trampa», advierte Diego Cueva Díaz, director jurídico de Cueva y Roza Abogados",
+   "date_published": "2027-01-01T08:00:28Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.economistjurist.es/actualidad-juridica/al-dia/en-el-25-aniversario-de-la-puesta-en-circulacion-del-euro/",
+   "url": "https://www.economistjurist.es/actualidad-juridica/al-dia/en-el-25-aniversario-de-la-puesta-en-circulacion-del-euro/",
+   "title": "En el 25 aniversario de la puesta en circulación del euro",
+   "date_published": "2027-01-01T08:00:13Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/ni-la-herencia-ni-el-divorcio-blindan-la-venta-ficticia-de-un-piso-de-449-283-euros-entre-padre-e-hija/",
+   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/ni-la-herencia-ni-el-divorcio-blindan-la-venta-ficticia-de-un-piso-de-449-283-euros-entre-padre-e-hija/",
+   "title": "Ni la herencia ni el divorcio blindan la venta ficticia de un piso de 449.283 euros entre padre e hija",
+   "date_published": "2027-01-01T08:00:11Z",
+   "tags": [
+    "Civil",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.economistjurist.es/actualidad-juridica/el-constitucional-mantiene-en-suspenso-la-ley-madrilena-de-accion-popular/",
+   "url": "https://www.economistjurist.es/actualidad-juridica/el-constitucional-mantiene-en-suspenso-la-ley-madrilena-de-accion-popular/",
+   "title": "El Constitucional mantiene en suspenso la ley madrileña de acción popular",
+   "date_published": "2027-01-01T08:00:05Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 7
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORWQyM3k1SjN5REE1Z244bEwyOGhQQzduakFiMl80ZTRnek9ZZlhiQmptOXBMWDE0S0xVUkVJMTZrMml4cG1ESXJSZGdBZlRKbGw5LUZkRm5EUmhDY29KcTlpM0VvTVJqNmVVRG8xcjZUc2ZiS2ZUdnlKVHphQklSbExuT09XdXRjMmxHT19RZkFNamtkX1IzeXF3S0FkQnQ5Z0NUUXpHYXRxb05Tc1FUUmdOYV9ISTlobEwxNEtGNEdXZS1CdXptZHptNWRqcEFrTlE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORWQyM3k1SjN5REE1Z244bEwyOGhQQzduakFiMl80ZTRnek9ZZlhiQmptOXBMWDE0S0xVUkVJMTZrMml4cG1ESXJSZGdBZlRKbGw5LUZkRm5EUmhDY29KcTlpM0VvTVJqNmVVRG8xcjZUc2ZiS2ZUdnlKVHphQklSbExuT09XdXRjMmxHT19RZkFNamtkX1IzeXF3S0FkQnQ5Z0NUUXpHYXRxb05Tc1FUUmdOYV9ISTlobEwxNEtGNEdXZS1CdXptZHptNWRqcEFrTlE?oc=5",
+   "title": "El TSXG niega inactividad de la Xunta sobre la balsa de lodos de Alcoa",
+   "date_published": "2027-01-01T04:02:00Z",
+   "tags": [
+    "General",
+    "galicia"
+   ],
+   "_fuente": "La Voz de Galicia",
+   "_importancia": 8
+  },
+  {
+   "id": "https://confilegal.com/20270101-una-asociacion-de-cazadores-sancionada-con-2-000-euros-por-compartir-una-conversacion-privada-de-whatsapp/",
+   "url": "https://confilegal.com/20270101-una-asociacion-de-cazadores-sancionada-con-2-000-euros-por-compartir-una-conversacion-privada-de-whatsapp/",
+   "title": "Una asociación de cazadores, sancionada con 2.000 euros por compartir una conversación privada de WhatsApp",
+   "date_published": "2026-12-31T23:37:00Z",
+   "tags": [
+    "Tributario",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20270101-el-supremo-avala-que-un-padre-se-haga-pasar-por-su-hija-desde-el-movil-para-protegerla-de-una-posible-agresion-sexual/",
+   "url": "https://confilegal.com/20270101-el-supremo-avala-que-un-padre-se-haga-pasar-por-su-hija-desde-el-movil-para-protegerla-de-una-posible-agresion-sexual/",
+   "title": "El Supremo avala que un padre se haga pasar por su hija desde el móvil para protegerla de una posible agresión sexual",
+   "date_published": "2026-12-31T23:36:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20270101-el-dueno-de-la-sirena-se-arriesga-a-4-anos-de-prision-por-construir-presuntamente-una-mansion-en-suelo-protegido/",
+   "url": "https://confilegal.com/20270101-el-dueno-de-la-sirena-se-arriesga-a-4-anos-de-prision-por-construir-presuntamente-una-mansion-en-suelo-protegido/",
+   "title": "El dueño de «La Sirena» se arriesga a 4 años de prisión por construir presuntamente una mansión en suelo protegido",
+   "date_published": "2026-12-31T23:35:00Z",
+   "tags": [
+    "Penal",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20270101-opinion-hacienda-ya-no-puede-cobrar-intereses-por-sus-propios-errores/",
+   "url": "https://confilegal.com/20270101-opinion-hacienda-ya-no-puede-cobrar-intereses-por-sus-propios-errores/",
+   "title": "Opinión| Hacienda ya no puede cobrar intereses por sus propios errores",
+   "date_published": "2026-12-31T23:30:00Z",
+   "tags": [
+    "Tributario",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 5
+  },
+  {
+   "id": "https://confilegal.com/20270101-los-10-nombres-propios-que-pasaran-por-los-tribunales-en-2027/",
+   "url": "https://confilegal.com/20270101-los-10-nombres-propios-que-pasaran-por-los-tribunales-en-2027/",
+   "title": "Los 10 nombres propios que pasarán por los tribunales en 2027",
+   "date_published": "2026-12-31T23:15:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
    "id": "https://www.lawyerpress.com/2026/12/31/un-prospero-ano-2027-y-muchas-noticias-buenas/",
    "url": "https://www.lawyerpress.com/2026/12/31/un-prospero-ano-2027-y-muchas-noticias-buenas/",
    "title": "Un próspero año 2027 y muchas noticias buenas",
@@ -593,138 +725,6 @@
    ],
    "_fuente": "Economist & Jurist",
    "_importancia": 3
-  },
-  {
-   "id": "https://www.economistjurist.es/tribuna-joven-jurista/el-salto-a-las-organizaciones-internacionales-desde-espana/",
-   "url": "https://www.economistjurist.es/tribuna-joven-jurista/el-salto-a-las-organizaciones-internacionales-desde-espana/",
-   "title": "El salto a las organizaciones internacionales desde España",
-   "date_published": "2026-12-30T04:00:37Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.iberley.es/noticias/publicada-orden-modulos-igic-2027-canarias-37450",
-   "url": "https://www.iberley.es/noticias/publicada-orden-modulos-igic-2027-canarias-37450",
-   "title": "Publicada la Orden de módulos del IGIC 2027 para Canarias",
-   "date_published": "2026-12-30T00:00:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Iberley",
-   "_importancia": 2
-  },
-  {
-   "id": "https://www.iberley.es/noticias/publicados-los-nuevos-modelos-232-237-37449",
-   "url": "https://www.iberley.es/noticias/publicados-los-nuevos-modelos-232-237-37449",
-   "title": "Publicados los nuevos modelos 232 y 237",
-   "date_published": "2026-12-30T00:00:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Iberley",
-   "_importancia": 2
-  },
-  {
-   "id": "https://www.iberley.es/noticias/el-tc-anula-ratificacion-un-internamiento-involuntario-37448",
-   "url": "https://www.iberley.es/noticias/el-tc-anula-ratificacion-un-internamiento-involuntario-37448",
-   "title": "El TC anula la ratificación de un internamiento involuntario",
-   "date_published": "2026-12-30T00:00:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Iberley",
-   "_importancia": 2
-  },
-  {
-   "id": "https://www.iberley.es/noticias/el-ts-confirma-responsabilidad-civil-subsidiaria-un-banco-no-comprobar-si-pensionista-vivia-37436",
-   "url": "https://www.iberley.es/noticias/el-ts-confirma-responsabilidad-civil-subsidiaria-un-banco-no-comprobar-si-pensionista-vivia-37436",
-   "title": "El TS confirma la responsabilidad civil subsidiaria de un banco por no comprobar si la pensionista vivía",
-   "date_published": "2026-12-30T00:00:00Z",
-   "tags": [
-    "Civil",
-    "españa"
-   ],
-   "_fuente": "Iberley",
-   "_importancia": 2
-  },
-  {
-   "id": "https://www.iberley.es/noticias/sucesion-empresa-que-version-convenio-se-aplica-37427",
-   "url": "https://www.iberley.es/noticias/sucesion-empresa-que-version-convenio-se-aplica-37427",
-   "title": "Sucesión de empresa: qué versión del convenio se aplica",
-   "date_published": "2026-12-30T00:00:00Z",
-   "tags": [
-    "Mercantil",
-    "españa"
-   ],
-   "_fuente": "Iberley",
-   "_importancia": 2
-  },
-  {
-   "id": "https://www.iberley.es/noticias/despido-procedente-usar-tarjeta-empresa-gastos-personales-37426",
-   "url": "https://www.iberley.es/noticias/despido-procedente-usar-tarjeta-empresa-gastos-personales-37426",
-   "title": "Despido procedente por usar la tarjeta de empresa para gastos personales",
-   "date_published": "2026-12-30T00:00:00Z",
-   "tags": [
-    "Mercantil",
-    "españa"
-   ],
-   "_fuente": "Iberley",
-   "_importancia": 5
-  },
-  {
-   "id": "https://confilegal.com/20261230-las-gafas-inteligentes-a-examen-legal-de-la-prohibicion-en-zaragoza-a-las-advertencias-de-la-aepd/",
-   "url": "https://confilegal.com/20261230-las-gafas-inteligentes-a-examen-legal-de-la-prohibicion-en-zaragoza-a-las-advertencias-de-la-aepd/",
-   "title": "Las gafas inteligentes, a examen legal: de la prohibición en Zaragoza a las advertencias de la AEPD",
-   "date_published": "2026-12-29T23:40:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://confilegal.com/20261230-el-supremo-avala-la-fijeza-de-una-limpiadora-interina-pese-a-aprobar-la-oposicion-sin-plaza/",
-   "url": "https://confilegal.com/20261230-el-supremo-avala-la-fijeza-de-una-limpiadora-interina-pese-a-aprobar-la-oposicion-sin-plaza/",
-   "title": "El Supremo avala la fijeza de una limpiadora interina, pese a aprobar la oposición sin plaza",
-   "date_published": "2026-12-29T23:37:47Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://confilegal.com/20261230-divorcios-herencias-y-vivienda-las-10-resoluciones-juridicas-sobre-familia-que-han-marcado-2026-segun-la-aeafa/",
-   "url": "https://confilegal.com/20261230-divorcios-herencias-y-vivienda-las-10-resoluciones-juridicas-sobre-familia-que-han-marcado-2026-segun-la-aeafa/",
-   "title": "Divorcios, herencias y vivienda: las 10 resoluciones jurídicas sobre familia que han marcado 2026, según la AEAFA",
-   "date_published": "2026-12-29T23:35:00Z",
-   "tags": [
-    "Civil",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 2
-  },
-  {
-   "id": "https://confilegal.com/20261230-alfonso-labella-decano-colegio-abogados-granada/",
-   "url": "https://confilegal.com/20261230-alfonso-labella-decano-colegio-abogados-granada/",
-   "title": "Alfonso Labella asume el Decanato de la Abogacía de Granada con una prioridad: proteger al abogado",
-   "date_published": "2026-12-29T23:34:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Confilegal",
-   "_importancia": 4
   }
  ]
 }
