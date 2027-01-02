@@ -7,6 +7,114 @@
  "description": "Noticias jurídicas de Galicia y España seleccionadas cada mañana. Cada entrada enlaza a su fuente original.",
  "items": [
   {
+   "id": "https://confilegal.com/20270102-jjpd-alerta-reforma-ley-mar-menor-proteccion-ambiental/",
+   "url": "https://confilegal.com/20270102-jjpd-alerta-reforma-ley-mar-menor-proteccion-ambiental/",
+   "title": "Juezas y Jueces para la Democracia alerta de que la reforma de la ley del Mar Menor puede debilitar su protección",
+   "date_published": "2027-01-02T08:34:00Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 7
+  },
+  {
+   "id": "https://confilegal.com/20270102-el-juicio-de-cambises-corrupcion-judicial/",
+   "url": "https://confilegal.com/20270102-el-juicio-de-cambises-corrupcion-judicial/",
+   "title": "El juez corrupto que acabó convertido en el sillón de su hijo",
+   "date_published": "2027-01-02T08:31:09Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20270102-calendario-fiscal-enero-2027-plazos-tributarios/",
+   "url": "https://confilegal.com/20270102-calendario-fiscal-enero-2027-plazos-tributarios/",
+   "title": "Opinión | Enero de 2027: por qué este año hay dos fechas clave para cerrar las declaraciones de 2026",
+   "date_published": "2027-01-02T08:13:01Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/ingreso-dinero-cada-mes-para-la-familia-pero-ahora-debe-2-53643-euros-en-pensiones-atrasadas/",
+   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/ingreso-dinero-cada-mes-para-la-familia-pero-ahora-debe-2-53643-euros-en-pensiones-atrasadas/",
+   "title": "Ingresó dinero cada mes «para la familia», pero ahora debe 2.536,43 euros en pensiones atrasadas",
+   "date_published": "2027-01-02T08:00:54Z",
+   "tags": [
+    "Civil",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/le-cargaron-24989-euros-en-amazon-con-su-tarjeta-y-el-supremo-manda-su-denuncia-a-500-kilometros/",
+   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/le-cargaron-24989-euros-en-amazon-con-su-tarjeta-y-el-supremo-manda-su-denuncia-a-500-kilometros/",
+   "title": "Le cargaron 249,89 euros en Amazon con su tarjeta y el Supremo manda su denuncia a 500 kilómetros",
+   "date_published": "2027-01-02T08:00:52Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://www.economistjurist.es/articulos-juridicos-destacados/derecho-laboral-articulos-juridicos-destacados/las-empresas-deberian-revisar-la-coherencia-entre-la-finalidad-del-incentivo-y-sus-condiciones-alfredo-aspra-socio-de-labormatters-abogados/",
+   "url": "https://www.economistjurist.es/articulos-juridicos-destacados/derecho-laboral-articulos-juridicos-destacados/las-empresas-deberian-revisar-la-coherencia-entre-la-finalidad-del-incentivo-y-sus-condiciones-alfredo-aspra-socio-de-labormatters-abogados/",
+   "title": "«Las empresas deberían revisar la coherencia entre la finalidad del incentivo y sus condiciones», Alfredo Aspra, socio de Labormatters Abogados",
+   "date_published": "2027-01-02T08:00:08Z",
+   "tags": [
+    "Mercantil",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": -3
+  },
+  {
+   "id": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/mercadona-quiso-despedir-a-un-trabajador-por-fallos-en-caja-pero-el-tenia-reduccion-de-jornada-por-su-hijo/",
+   "url": "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/mercadona-quiso-despedir-a-un-trabajador-por-fallos-en-caja-pero-el-tenia-reduccion-de-jornada-por-su-hijo/",
+   "title": "Mercadona quiso despedir a un trabajador por fallos en caja, pero él tenía reducción de jornada por su hijo",
+   "date_published": "2027-01-02T08:00:04Z",
+   "tags": [
+    "Laboral",
+    "españa"
+   ],
+   "_fuente": "Economist & Jurist",
+   "_importancia": 1
+  },
+  {
+   "id": "https://confilegal.com/20270102-derecho-conquista-amenaza-orden-juridico-internacional/",
+   "url": "https://confilegal.com/20270102-derecho-conquista-amenaza-orden-juridico-internacional/",
+   "title": "El derecho de conquista murió en 1945, pero alguien ha olvidado decírselo a las grandes potencias",
+   "date_published": "2027-01-02T07:51:33Z",
+   "tags": [
+    "General",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
+   "id": "https://confilegal.com/20270102-supremo-absuelve-capitan-ejercito-acoso-cinco-soldados/",
+   "url": "https://confilegal.com/20270102-supremo-absuelve-capitan-ejercito-acoso-cinco-soldados/",
+   "title": "El Supremo absuelve a un capitán denunciado por cinco soldados: intentar ligar con ellas no constituye necesariamente un delito de acoso",
+   "date_published": "2027-01-02T07:45:00Z",
+   "tags": [
+    "Penal",
+    "españa"
+   ],
+   "_fuente": "Confilegal",
+   "_importancia": 2
+  },
+  {
    "id": "https://www.economistjurist.es/premium/sala-2-0/contestacion-con-reconvencion-en-contrato-de-ejecucion-de-obra/",
    "url": "https://www.economistjurist.es/premium/sala-2-0/contestacion-con-reconvencion-en-contrato-de-ejecucion-de-obra/",
    "title": "Contestación con reconvención en contrato de ejecución de obra",
@@ -611,114 +719,6 @@
    "url": "https://www.economistjurist.es/articulos-juridicos-destacados/el-olvido-un-lujo-que-la-abogacia-no-puede-permitirse/",
    "title": "El olvido, un lujo que la abogacía no puede permitirse",
    "date_published": "2026-12-30T08:00:22Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": 3
-  },
-  {
-   "id": "https://www.economistjurist.es/actualidad-juridica/actualidad-de-los-despachos/ecija-galardonada-como-el-mejor-despacho-espanol-en-los-premios-forbes-best-lawyers-2026/",
-   "url": "https://www.economistjurist.es/actualidad-juridica/actualidad-de-los-despachos/ecija-galardonada-como-el-mejor-despacho-espanol-en-los-premios-forbes-best-lawyers-2026/",
-   "title": "ECIJA, galardonada como el mejor despacho español en los premios Forbes Best Lawyers 2026",
-   "date_published": "2026-12-30T08:00:16Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": -3
-  },
-  {
-   "id": "https://www.economistjurist.es/noticias-juridicas/los-impagos-cuestan-a-las-pymes-un-sobrecoste-de-1-902-millones-en-el-segundo-trimestre/",
-   "url": "https://www.economistjurist.es/noticias-juridicas/los-impagos-cuestan-a-las-pymes-un-sobrecoste-de-1-902-millones-en-el-segundo-trimestre/",
-   "title": "Los impagos cuestan a las pymes un sobrecoste de 1.902 millones en el segundo trimestre",
-   "date_published": "2026-12-30T08:00:07Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/aranzadi-la-ley-expres-cierre-de-ano-y-legislatura-con-los-ultimos-reales-decretos-leyes-2026-12-30/",
-   "url": "https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/aranzadi-la-ley-expres-cierre-de-ano-y-legislatura-con-los-ultimos-reales-decretos-leyes-2026-12-30/",
-   "title": "Aranzadi LA LEY Exprés: cierre de año y legislatura con los últimos reales decretos leyes",
-   "date_published": "2026-12-30T07:44:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Legal Today",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.legaltoday.com/practica-juridica/derecho-civil/segregar-o-dividir-una-vivienda-como-forma-de-generar-mas-viviendas-parte-i-2026-12-30/",
-   "url": "https://www.legaltoday.com/practica-juridica/derecho-civil/segregar-o-dividir-una-vivienda-como-forma-de-generar-mas-viviendas-parte-i-2026-12-30/",
-   "title": "Segregar o dividir una vivienda como forma de generar más viviendas (Parte I)",
-   "date_published": "2026-12-30T07:14:00Z",
-   "tags": [
-    "Civil",
-    "españa"
-   ],
-   "_fuente": "Legal Today",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.legaltoday.com/actualidad-juridica/revista-aja/las-asesorias-juridicas-protagonistas-de-la-transformacion-empresarial-2026-12-30/",
-   "url": "https://www.legaltoday.com/actualidad-juridica/revista-aja/las-asesorias-juridicas-protagonistas-de-la-transformacion-empresarial-2026-12-30/",
-   "title": "Las asesorías jurídicas, protagonistas de la transformación empresarial",
-   "date_published": "2026-12-30T07:11:00Z",
-   "tags": [
-    "Mercantil",
-    "españa"
-   ],
-   "_fuente": "Legal Today",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.legaltoday.com/opinion/articulos-de-opinion/el-peso-de-los-antecedentes-en-el-ejercicio-de-la-abogacia-2026-12-30/",
-   "url": "https://www.legaltoday.com/opinion/articulos-de-opinion/el-peso-de-los-antecedentes-en-el-ejercicio-de-la-abogacia-2026-12-30/",
-   "title": "El peso de los antecedentes en el ejercicio de la abogacía",
-   "date_published": "2026-12-30T06:58:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Legal Today",
-   "_importancia": 3
-  },
-  {
-   "id": "https://www.legaltoday.com/destacado/legaltech-destacado/directrices-europeas-sobre-el-tratamiento-procesal-de-las-pruebas-generadas-o-manipuladas-mediante-inteligencia-artificial-2026-12-30/",
-   "url": "https://www.legaltoday.com/destacado/legaltech-destacado/directrices-europeas-sobre-el-tratamiento-procesal-de-las-pruebas-generadas-o-manipuladas-mediante-inteligencia-artificial-2026-12-30/",
-   "title": "Directrices Europeas sobre el tratamiento procesal de las pruebas generadas o manipuladas mediante inteligencia artificial",
-   "date_published": "2026-12-30T06:45:00Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Legal Today",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.economistjurist.es/tribuna-joven-jurista/la-primera-toga-no-admite-ensayos/",
-   "url": "https://www.economistjurist.es/tribuna-joven-jurista/la-primera-toga-no-admite-ensayos/",
-   "title": "La primera toga no admite ensayos",
-   "date_published": "2026-12-30T04:00:59Z",
-   "tags": [
-    "General",
-    "españa"
-   ],
-   "_fuente": "Economist & Jurist",
-   "_importancia": 1
-  },
-  {
-   "id": "https://www.economistjurist.es/tribuna-joven-jurista/ingles-juridico-de-merito-diferenciador-a-exigencia-en-la-abogacia-de-los-negocios/",
-   "url": "https://www.economistjurist.es/tribuna-joven-jurista/ingles-juridico-de-merito-diferenciador-a-exigencia-en-la-abogacia-de-los-negocios/",
-   "title": "Inglés jurídico: de mérito diferenciador a exigencia en la abogacía de los negocios",
-   "date_published": "2026-12-30T04:00:57Z",
    "tags": [
     "General",
     "españa"
